@@ -1,0 +1,1236 @@
+Receipt_ID,Txn_Date,Store_City,Store_Region,Register_ID,Shift_Name,Department,Item_SKU,Units_Sold,Unit_Price,Promo_Discount,Tender_Type,Receipt_Status,Cashier_Rating,Checkout_Seconds
+RCP-20958,2025-04-30,Delhi,North,POS-01,evening,Fresh Produce,POS-FP-301,2,,0.2,Credit Card,Refunded,3.7,100
+RCP-20163,2025-04-27,MUMBAI,West,,Afternoon,Fresh Produce,POS-FP-302,1,35.72,99,UPI,SETTLED,3.8,20 sec
+RCP-20569,2025-11-26,Bengaluru,South,POS-01,,Electronics,POS-EL-103,1,111.96,0.2,Store Wallet,HOLD,4.5,20
+RCP-20003,2025-08-03,hyd,,POS-04,Afternoon,Fresh Produce,POS-FP-302,1,37.16,0.05,Debit Card,Settled,4.4,20
+RCP-20898,2025-01-04,Bengaluru,South,POS-03,Afternoon ,Fresh Produce,POS-FP-302,4,36.07,0.15, UPI ,Settled,3.8,130
+RCP-20376,2025-02-04,Pune,West,POS-04,Afternoon,Home Goods,POS-HG-403,1,200.51,0.2,Credit Card,SETTLED,4.9,20 sec
+RCP-20817,,Bengaluru,South, POS-04 ,Evening,Personal Care,POS-PC-503,2,16.75,0.25,Credit Card,voided,4.1,35
+RCP-20858,29/06/2025,Delhi,North,POS-01,Evening,Apparel,POS-AP-202,4,84.92,0.1,Credit Card,Settled,4.6,20
+RCP-20115,2025-01-24,Hyderabad,,,Afternoon,Personal Care,POS-PC-502,10,59.35,0.0,Debit Card,Settled,4.7,20 sec
+RCP-20891,"Nov 12, 2025",Bengaluru,South,POS-03,weekend-peak,Apparel,POS-AP-202,1,80.01,,Credit Card,Settled,3.7,100
+RCP-20545,23/10/2025,New Delhi,North,POS-05,Afternoon,Fresh Produce,POS-FP-301,5,,0.2,UPI,Refunded,4.7,20
+RCP-20906,2025-08-25,Mumbai,West,POS-02,Evening,Electronics,POS-EL-103,2,,0.0,UPI,hold,,165
+RCP-20196,"Jun 02, 2025",MUMBAI,West,POS-01,Afternoon,Electronics,POS-EL-102,3,847.12,0.15,UPI,Settled,5.0,50
+RCP-20088,2025-05-06,Mumbai,West,POS-04,Morning,Electronics,POS-EL-101,1,409.92,0.0,Credit Card,Settled,4.6,50
+RCP-20133,2025-06-13,Pune,West,POS-02,Afternoon,Apparel,POS-AP-202,1,84.49,0.05,Credit Card,SETTLED,4.4,-15
+RCP-21193,21/11/2025,bengaluru,South,POS-07,Evening,Home Goods,POS-HG-403,4,195.59,0.05,CASH,voided,4.3,75
+RCP-20476,14/08/2025,Bengaluru,South,POS-02,Morning,Electronics,POS-EL-101,1,436.06,0.2,UPI,Settled,3.7,75
+RCP-20021,07/11/2025,NEW DELHI,,POS-06,Afternoon,Personal Care,POS-PC-502,3,$56.53,5%,upi,settled,4.7,75
+RCP-20033,"Dec 19, 2025",Delhi,North,POS-04,,Home Goods,POS-HG-403,3,186.65,0.05,Credit Card,settled,3.6,165
+RCP-20148,"Oct 19, 2025",delhi,North,POS-04,Weekend-Peak,Apparel,POS-AP-203,1,31.72,,Debit Card,Settled,4.5,35
+RCP-20774,"Jan 02, 2025",Delhi,North,POS-04,Afternoon,Home Goods,POS-HG-402,8,67.26,0.1,Credit Card,voided,,
+RCP-20169,2025/07/04, hyderabad ,South,POS-08,Evening,Electronics,POS-EL-103,4,115.43,0.2,Credit Card,settled,3.2,165
+RCP-20810,2025-10-25,Delhi,North,POS-05,Evening,APPAREL,POS-AP-203,3,30.69,,Credit Card,Hold,4.4,50
+RCP-20788,2025-06-21,Bengaluru,,POS-04,Evening,Electronics,POS-EL-103,1,115.48,15,Debit Card,Settled,3.8,100
+RCP-20640,2025-07-24,Hyderabad,South, POS-03 ,Evening,Fresh Produce,POS-FP-303,2,9.11,0.25,Store Wallet,Settled,3.7,100
+RCP-20268,2025-11-02,Pune,West,POS-07,Afternoon,Apparel,POS-AP-204,3,111.76,0.0,UPI,Settled,4.5,100
+RCP-21031,2025-11-10,Hyderabad,,POS-02,Evening,Personal Care,POS-PC-501,4,24.64,0.0,Debit Card,Settled,4.8,50
+RCP-20637,2025-04-11,Pune,West,,Afternoon,Home Goods,POS-HG-403,6,198.23,-0.1,Store Wallet,Settled,4.0,75
+RCP-20138,2025-09-10,Hyderabad,,POS-06,Afternoon,Apparel,POS-AP-202,2,,0.2,Credit Card,settled,4.4,20
+RCP-20844,2025-09-08,Pune,West,POS-03,Evening, Electronics ,POS-EL-104,-4,223.41,0.2,,Settled,4.0,35
+RCP-20938,2025-04-01,Bengaluru,South,POS-07,Weekend-Peak,Personal Care,POS-PC-503,3,16.67,,UPI,Settled,,75
+RCP-20100,07/10/2025,New Delhi,,POS-08,Afternoon,Electronics,POS-EL-103,10, 116.46 ,,Debit Card,Settled,4.4,50
+RCP-20255,2025-03-02,Pune,West,POS-03,Weekend-Peak,fresh produce,POS-FP-302,1,35.77,0.0,Credit Card,Settled,4.6,50
+RCP-20436,2025-12-27,pune,West,POS-04,Morning,Home Goods,POS-HG-403,5,194.4,0.15,Credit Card,Settled,4.3,35
+RCP-21033,2025-06-28,Bengaluru,South,POS-06,Evening,Electronics,POS-EL-102,4,850.51,0.1,DC,Settled,4.6,-15
+RCP-20353,2025-08-06, BANGALORE ,South,POS-05,Afternoon,Home goods,POS-HG-401,3,136.65,5%,UPI,Settled,3.4,35
+RCP-20243,2025-05-08,Bengaluru,South,POS-02,Weekend-Peak,Electronics,POS-EL-101,8,399.79,0.05,Cash,Settled,4.2,
+RCP-20142,"Feb 17, 2025",Delhi,North,POS-06, WEEKEND-PEAK,Electronics,POS-EL-102,1,839.56,0.0,Credit Card,Settled,4.4,20
+RCP-20570,2025-10-20,Pune,West,POS-02,,Personal Care,POS-PC-502,1, 55.45 ,0.1, UPI ,Settled,4.8,50
+RCP-20955,2025-10-09,Bangalore,South,POS-06,afternoon,Personal Care,POS-PC-503,1,17.72,0.05,UPI,refunded,3.4,75 sec
+RCP-20941,,Mumbai,West,POS-06,Afternoon,Home Goods,POS-HG-402,1,$68.62,,UPI,Refunded,3.8,130
+RCP-20110,2025-11-08,Pune,West,POS-01,Morning,Apparel,POS-AP-203,4,31.98,0.0,Credit Card,SETTLED,3.8,35
+RCP-20292,2025-05-29,Bengaluru,,POS-02,Morning,Electronics,POS-EL-104,2,236.55,20%,Wallet,Settled,,50
+RCP-20180,"Oct 02, 2025",Delhi,North,POS-03, WEEKEND-PEAK,Personal Care,POS-PC-501,2,$24.23,0.0,UPI,settled,4.3,50
+RCP-21149,"Jun 08, 2025",Hyderabad,South,POS-01,Morning,Home Goods,POS-HG-401,1,132.99,0.1,Credit Card,Settled,,50
+RCP-20525,2025/08/15,Pune,West,POS-07,Afternoon ,home goods,POS-HG-403,1,196.28,0.0,DC,settled,3.0,210
+RCP-20544,2025/12/24,Delhi,North,POS-05,Evening,Apparel,POS-AP-201,3,,0.0,DC,Settled,4.5,
+RCP-21108,"Jul 04, 2025",Delhi,North,POS-01,Morning,Home goods,POS-HG-402,3,,0.0,UPI,Refunded,5.0,
+RCP-20813,2025-10-12,Bengaluru,South,POS-05,Evening,Fresh Produce,POS-FP-301,500,14.63,0.25,Cash,Settled,4.8,50
+RCP-20775,,Hyderabad,South,POS-04,Morning,Personal Care,POS-PC-502,1,56.47,0.1,Credit Card,Settled,2.8,210 sec
+RCP-20465,2025-06-09,Bengaluru,South,POS-08,Weekend-Peak,Fresh Produce,POS-FP-302,2,34.45,0.05,Wallet,settled,4.3,75
+RCP-21114,2025-05-18,Bengaluru,South,POS-04,Afternoon,Personal Care,POS-PC-503,1,18.03,0.05,Credit Card,Settled,3.9,165
+RCP-21045,2025-09-28,Bengaluru,,POS-01, MORNING ,Fresh Produce,POS-FP-302,2,35.29,0.1,Credit Card,Settled,5.0,20
+RCP-20158,28/07/2025,Mumbai,West,,,apparel,POS-AP-204,4,113.5,0.0,Credit Card,Settled,4.3,35
+RCP-20027,25/02/2025,Pune,West,POS-03,Morning,APPAREL,POS-AP-203,3,31.46,-0.1,UPI,settled,4.2,35
+RCP-20464,2025-04-19,Bengaluru,South,POS-01,Evening,personal care,POS-PC-503,1,18.21,0.1,UPI,Settled,4.1,75
+RCP-20502,2025-06-07,Delhi,,POS-04,Weekend-Peak,ELECTRONICS,POS-EL-103,2, 110.34 ,0.1,Credit Card,Settled,4.6,75
+RCP-21197,2025-08-10,Delhi,North,POS-07,Afternoon,apparel,POS-AP-202,3,,0.05,Store Wallet,Settled,,20
+RCP-20715,2025-03-15,Bengaluru,South,POS-05,Afternoon,Home Goods,POS-HG-403,1,,,UPI,Refunded,4.1,35
+RCP-20430,2025-02-20,Bengaluru,South,POS-04,Afternoon,apparel,POS-AP-201,1,49.85,0.05,UPI,Settled,,35
+RCP-20356,"Oct 27, 2025",Mumbai,West,POS-03,Weekend-Peak,Apparel,POS-AP-203,1,32.75,0.15,UPI,Hold,,
+RCP-20514,2025-07-20,Hyderabad,South,POS-02,Evening,Home Goods,POS-HG-403,4,$195.52,0.1,upi,SETTLED,4.5,50
+RCP-20629,"Apr 03, 2025",Pune,West,POS-03,Weekend-Peak,Fresh Produce,POS-FP-302,2,$34.99,10%,UPI,Settled,4.4,20
+RCP-20784,2025-05-05,delhi,North,POS-03,Afternoon,Home Goods ,POS-HG-401,5,134.0,0.15,Debit Card,Hold,3.7,-15
+RCP-20971,2025-08-17,Hyderabad,South,POS-02,Afternoon,Fresh Produce,POS-FP-303,6,9.94,0.1,UPI,Refunded,4.2,75
+RCP-20433,2025/08/15,Mumabi,West, POS-03 ,Evening,Personal Care,POS-PC-503,2,17.53,0.15,Cash,Settled,3.9,100
+RCP-20296,2025-12-29,Pune,West,POS-01,Morning,Apparel,POS-AP-204,3,114.55,150,Store Wallet,Settled,3.7,35
+RCP-20117,04/07/2025,Delhi,North,POS-06,Afternoon,Electronics,POS-EL-103,1,112.35,0.05,Credit Card,Settled,4.6,75
+RCP-21118,2025-04-02,Delhi,,POS-02,weekend-peak,ELECTRONICS,POS-EL-101,8,406.15,0.15,,SETTLED,4.3,
+RCP-21084,2025-10-07, PUNE ,, POS-08 ,,Home Goods,POS-HG-401,4,134.08,0.2,Credit Card,settled,4.5,20
+RCP-21100,2025-06-14,Pune,West, POS-03 ,Weekend-Peak,ELECTRONICS,POS-EL-101,1,-403.54,99,Credit Card,Settled,3.5,130
+RCP-20808,2025-03-06,Mumbai,,POS-05,Afternoon,FRESH PRODUCE,POS-FP-303,2,9.54,0.15,Credit Card,settled,3.6,75
+RCP-21198,2025/09/15,delhi,North,,,Home goods,POS-HG-402,2,64.61,0.0,Credit Card,settled,5.0,20
+RCP-20538,"Feb 13, 2025",Delhi,North,POS-06,Evening,Fresh Produce,POS-FP-301,2,$14.72,0.1,UPI,Settled,3.6,75
+RCP-21042,"Oct 04, 2025",Bengaluru,South,POS-06,afternoon,Fresh Produce,POS-FP-302,3,35.18,0.0,Credit Card,Settled,3.6,210
+RCP-20602,2025-08-16,Mumbai,West,POS-03,Evening,apparel,POS-AP-204,3,110.57,0.15,Cash,settled,,130
+RCP-20588,19/11/2025,Mumbai,West,POS-01,Evening,fresh produce,POS-FP-303,3,9.1,,Debit Card,Settled,6.5,20
+RCP-20326,2025-10-03,Bengaluru,South,POS-04,Morning,Apparel,POS-AP-204,1,114.36,0.25,UPI,Settled,7.5,20
+RCP-20082,11/05/2025,Bengaluru,South,POS-05,EVENING,Home Goods ,POS-HG-401,2,133.81,0.15,Cash,Settled,4.0,100
+RCP-21172,2025-04-14,Delhi,North,POS-04,evening,Electronics,POS-EL-104,5,230.44,0.05,CREDIT CARD,Settled,4.9,20
+RCP-20740,2025-06-06,MUMBAI,West, POS-02 ,Afternoon,Home Goods,POS-HG-402,6,69.05,0.05,Credit Card,Settled,4.6,100
+RCP-20231,"Nov 28, 2025", mumbai ,West, POS-07 ,Afternoon ,Personal Care,POS-PC-502,2,59.17,0.05,Debit Card,Refunded,3.9,75
+RCP-21057,"May 24, 2025",Hyderabad,South,POS-07,,Electronics,POS-EL-101,2,410.1,150,Cash,SETTLED,3.3,210 sec
+RCP-20532,21/11/2025,Delhi,North,POS-01,Morning,Home Goods,POS-HG-401,1,129.72,0.1,Credit Card,Settled,4.6,
+RCP-21178,2025-10-16,Delhi,North,POS-04,Evening,Home Goods,POS-HG-403,1,195.46,0.05,Credit Card,Settled,4.2,100
+RCP-20366,2025-04-07, BANGALORE ,South,POS-05,Morning,Apparel,POS-AP-204,3, 107.70 ,0.05,Store Wallet,SETTLED,3.9,75
+RCP-21155,2025-10-10,Mumabi,,POS-07,,ELECTRONICS,POS-EL-103,1,110.21,0.25,UPI,Settled,4.8,20
+RCP-20211,2025-10-26,Delhi,North,POS-08,Afternoon,Fresh Produce,POS-FP-303,1,9.57,0.1,upi,settled,4.3,100
+RCP-20796,2025-10-18,Bengaluru,South,POS-06,Afternoon ,Personal Care,POS-PC-503,1,16.81,0.2,Debit Card,Settled,4.7,20
+RCP-20210,2025-10-07,Mumbai,West,POS-04,Weekend-Peak, Electronics ,POS-EL-104,1,242.38,99, UPI ,Settled,,35
+RCP-20034,2025-05-07,bengaluru,South,POS-04,Evening,fresh produce,POS-FP-301,0,14.59,0.0,,Settled,4.3,20
+RCP-20992,06/12/2025,Pune,West, POS-01 ,Afternoon,Apparel,POS-AP-201,3,46.85,0.1,Cash,Settled,4.5,75
+RCP-20185,2025-10-22,Pune,West,POS-01,Weekend-Peak,fresh produce,POS-FP-302,4,35.72,0.0,Store Wallet,SETTLED,5.0,50
+RCP-20950,"Jan 09, 2025",Hyderabad,South,POS-07,Weekend-Peak,APPAREL,POS-AP-201,4,48.0,0.1,upi,settled,5.0,50
+RCP-20419,2025-04-13,MUMBAI,West,POS-02,morning,Electronics,POS-EL-102,3,$889.83,0.15,Credit Card,Refunded,4.3,
+RCP-20552,"Nov 01, 2025", mumbai ,West,POS-05,Evening,Electronics,POS-EL-102,2,886.91,0.05,Credit Card,Settled,4.5,35
+RCP-20683,"Jun 29, 2025",New Delhi,North,POS-01,Afternoon,Personal Care,POS-PC-503,1,17.42,0.1,Store Wallet,Hold,5.0,20
+RCP-20032,2025-02-20,Pune,West,POS-05,Morning, Fresh Produce,POS-FP-301,1,15.22,0.0,Credit Card,Settled,4.5,75
+RCP-20483,09/03/2025,Mumbai,West,POS-02,Morning,Apparel,POS-AP-201,2,-45.73,,Store Wallet,Voided,3.2,130
+RCP-21049,2025-02-07,Pune,West,POS-07,afternoon,apparel,POS-AP-203,1,$31.06,,UPI,Settled,4.2,20
+RCP-20964,"Jul 16, 2025",Hyderabad,South,POS-07,Evening,Apparel,POS-AP-201,2,49.12,,Debit Card,Refunded,3.4,130
+RCP-20314,02/07/2025,New Delhi,North,POS-06,Afternoon,Fresh Produce,POS-FP-303,3,9.28,0.1,UPI,Settled,4.0,130
+RCP-20597,"Jun 22, 2025",Mumbai,,POS-05,Morning,Fresh Produce,POS-FP-303,1,9.3,0.1, UPI ,Settled,4.3,50
+RCP-20408,27/12/2025,Pune,,POS-05,evening,Electronics,POS-EL-104,1,225.95,0.0,UPI,settled,3.8,100
+RCP-20771,2025-12-15,Mumbai,West,POS-01,Evening,Apparel,POS-AP-202,1,81.92,0.1,UPI,Settled,4.0,130
+RCP-20385,2025-01-28,MUMBAI,West, POS-04 ,afternoon,Personal Care,POS-PC-501,1,,0.0,CREDIT CARD,Settled,4.1,75
+RCP-20447,2025-11-12,Pune,,POS-04,Evening,personal care,POS-PC-503,1,18.36,0.1,Store Wallet,Refunded,4.5,20
+RCP-20031,2025-09-27, mumbai ,West,POS-05, WEEKEND-PEAK,Fresh Produce,POS-FP-303,2,9.7,0.0,Credit Card,refunded,4.5,20
+RCP-20150,2025-01-04,Bengaluru,South,POS-02,Afternoon,Apparel,POS-AP-201,1,50.05,150,Credit Card,SETTLED,4.8,35
+RCP-20886,2025-12-08,Delhi,North, POS-08 ,EVENING,Fresh Produce,POS-FP-301,1,14.34,0.1,Credit Card,Settled,3.6,130
+RCP-20613,31/12/2025,Bangalore,South,POS-06,Weekend-Peak,Electronics,POS-EL-103,1,118.94,0.2,Credit Card,Refunded,5.0,50
+RCP-21064,2025-06-01,Pune,West,POS-05,evening,Electronics,POS-EL-101, 1 ,413.52,0.1,UPI,Settled,4.3,20
+RCP-20902,2025-02-22,Delhi,North,POS-08,Afternoon,FRESH PRODUCE,POS-FP-301,4,15.02,0.0,UPI,SETTLED,4.4,50
+RCP-20773,2025-02-27,Bengaluru,,POS-01,Afternoon,Fresh Produce,POS-FP-301,5,14.32,,Debit Card,settled,4.0,35
+RCP-20225,2025-10-13,Pune,West,POS-04,Afternoon,Home Goods,POS-HG-401,1,134.5,150,UPI,Settled,4.5,50
+RCP-20631,2025-12-11,Delhi,North,POS-07,morning,Fresh Produce,POS-FP-301,1,14.61,0.1,Debit Card,Settled,2.7,165
+RCP-20494,19/10/2025, BANGALORE ,,POS-04,weekend-peak,Personal Care,POS-PC-503,2,18.18,5%,UPI,Settled,3.6,165
+RCP-20649,"Jul 13, 2025",Hyderabad,South,POS-03,Weekend-Peak,Home Goods,POS-HG-402,3,66.68,0.2,Credit Card,Settled,3.4,
+RCP-20845,2025-01-07,Bengaluru,South,POS-02,Evening,Electronics,POS-EL-102,1,866.51,150,Debit Card,settled,5.0,75
+RCP-20305,INVALID_DATE,Delhi,North,POS-06,Weekend-Peak,personal care,POS-PC-501,8,24.62,0.05,Credit Card,Settled,4.7,35
+RCP-20725,"Sep 16, 2025", mumbai ,West,POS-07,Weekend-Peak,Apparel,POS-AP-201,3, 49.13 ,,UPI,SETTLED,4.2,130
+RCP-20001,18/12/2025,Hyderabad,,POS-04,Evening,Home Goods,POS-HG-401,1,128.59,0.05,Store Wallet,Voided,4.5,50
+RCP-21054,2025-09-28,Hyderabad,South,POS-06,Evening,Apparel,POS-AP-204,1,112.7,0.1,Debit Card,Settled,7.5,75
+RCP-21137,2025-02-02,Pune,West, POS-06 ,Weekend-Peak,Electronics,POS-EL-102,1,868.55,10,UPI,Settled,,165
+RCP-20902,2025-02-22,Delhi,North,POS-08,Afternoon,FRESH PRODUCE,POS-FP-301,4,15.02,0.0,UPI,SETTLED,4.4,50
+RCP-20116,INVALID_DATE, BANGALORE ,South,POS-01,Evening,Apparel,POS-AP-202,1,83.35,0.1,Debit Card,Settled,4.5,35
+RCP-20037,2025-06-08,Bengaluru,South,POS-05,Afternoon,Personal Care,POS-PC-502,2,56.85,0.0,Cash,Settled,4.9,20
+RCP-20901,2025-05-05, BANGALORE ,South,POS-06,EVENING,Home Goods,POS-HG-401,two,129.09,0.0,Credit Card,settled,4.5,100
+RCP-20129,"Dec 16, 2025",Bengaluru,South,POS-04,,Apparel,POS-AP-201,2,48.79,0.2,Credit Card,Refunded,4.5,75
+RCP-21125,2025-03-05,Bengaluru,South,POS-08,Afternoon,Apparel,POS-AP-201,4,49.03,0.15,debit card,settled,3.6,165
+RCP-20460,2025-06-02,hyd,South,POS-01,Evening,Apparel,POS-AP-201,5,45.81,0.15,UPI,settled,4.9,20
+RCP-20847,2025-03-31, BANGALORE ,South,POS-05,,Personal care,POS-PC-501,3,$24.57,0.2,UPI,Settled,4.8,50
+RCP-21076,2025/04/06,pune,West, POS-03 ,Afternoon,Electronics,POS-EL-103,1,113.64,10,UPI,Settled,5.0,50
+RCP-20362,2025/09/30,Mumabi,West,POS-06,Evening,fresh produce,POS-FP-303,3,9.37,-0.1, UPI ,Settled,5.0,20
+RCP-20804,26/08/2025,Delhi,North,POS-05,Evening,Home Goods,POS-HG-402,3,69.75,0.1,Store Wallet,Settled,5.0,35
+RCP-20694,2025-01-29,Mumbai,,POS-08,evening,Electronics,POS-EL-103,2,119.08,0.05,DC,SETTLED,4.1,35
+RCP-20461,2025-04-29,Bengaluru,South,POS-07,Morning,APPAREL,POS-AP-201,4,49.41,0.1,Credit Card,Settled,4.5,35
+RCP-20931,2025-01-07,Pune,West,POS-02,Weekend-Peak,Electronics,POS-EL-101,6,416.87,0.05,Store Wallet,settled,5.0,50
+RCP-20693,2025-04-26,Delhi,North,POS-04, MORNING ,Fresh Produce,POS-FP-303,1,9.58,,Wallet,Hold,3.3,130
+RCP-20321,"Nov 23, 2025",New Delhi,North, POS-06 ,Morning,Apparel,POS-AP-202,1,$80.48,0.25,CC,settled,4.3,50
+RCP-20173,2025-08-19, mumbai ,West,POS-06,Weekend-Peak, Electronics ,POS-EL-102,3,885.75,0.0,Store Wallet,Settled,4.8,20
+RCP-20195,2025-05-02,Pune,West, POS-02 ,Evening,Apparel,POS-AP-201,3,48.93,0.1,CREDIT CARD,Settled,4.5,50
+RCP-20061,2025-09-07,Mumbai,West,POS-04,Evening,Home Goods,POS-HG-401,4,$131.37,0.0,Credit Card,Settled,4.0,75
+RCP-20564,07/12/2025,Pune,West,POS-01,,home goods,POS-HG-401,3,,0.0,UPI,Settled,4.2,50
+RCP-20696,2025-03-09,Delhi,North,POS-01,Evening,Fresh Produce,POS-FP-301,6,14.02,0.0,Credit Card,Settled,4.3,75
+RCP-21025,2025-01-25,Hyderabad,South,POS-07,Weekend-Peak,Apparel,POS-AP-202,1,80.93,0.0,Credit Card,Settled,,35
+RCP-20400,"Aug 22, 2025",Mumbai,West,POS-02,Weekend-Peak,Personal Care,POS-PC-503,4, 18.29 ,0.0,Cash,Hold,4.3,-15
+RCP-20308,2025-03-31,Mumbai,West,POS-03,Afternoon,Apparel,POS-AP-204,4,108.78,5%,Credit Card,Settled,4.2,35
+RCP-20184,26/04/2025,Bangalore,South,POS-01,Weekend-Peak,Personal Care,POS-PC-503,1,$17.54,0.25,Debit Card,Settled,3.6,50
+RCP-20126,2025-02-01,Bengaluru,South,POS-01,Evening,Home Goods,POS-HG-402,8,64.69,0.15,Debit Card,settled,3.2,130 sec
+RCP-21180,2025-05-01,Delhi,North, POS-08 ,Afternoon,Apparel,POS-AP-202,2,80.5,0.0,UPI,Settled,4.9,20
+RCP-20331,2025-09-29, hyderabad ,South,POS-06,Afternoon,Personal Care,POS-PC-503,3,16.66,99,UPI,settled,3.7,130
+RCP-20140,2025/07/25,NEW DELHI,North,POS-06,Evening,Electronics,POS-EL-103,2,118.08,0.0,Debit Card,SETTLED,4.6,75
+RCP-20455,2025/06/05,Pune,West,POS-05,Evening,Electronics,POS-EL-104,8,232.76,0.05,Store Wallet,Settled,,35
+RCP-20237,2025-03-11, PUNE ,West,POS-08,Evening,ELECTRONICS,POS-EL-102,3,873.82,99,debit card,settled,4.4,165
+RCP-20833,13/07/2025,HYDERABAD,South,POS-04, WEEKEND-PEAK,Apparel,POS-AP-202,5, 85.78 ,0.05,CC,Settled,5.0,20 sec
+RCP-21150,2025-11-08,MUMBAI,West,POS-06,evening,Electronics,POS-EL-101,2,435.78,0.05,Debit Card,Settled,4.1,20
+RCP-21174,2025-07-30,Hyderabad,South,POS-08,EVENING,Personal Care,POS-PC-503,1,18.26,0.0,Cash,Settled,6.5,50
+RCP-21069,2025-01-20,pune,West,,Morning,Home Goods,POS-HG-402,1,$69.05,,Debit Card,Settled,4.0,75
+RCP-21032,2025-04-20,bengaluru,South,POS-03,,APPAREL,POS-AP-203,3,33.58,10%,UPI,settled,3.9,75
+RCP-20190,2025-03-02,Mumbai,West,POS-02,Morning,Apparel,POS-AP-204,2,111.19,0.0,Wallet,settled,4.1,35
+RCP-20766,"Jul 15, 2025",Hyderabad,South,POS-08,Evening,ELECTRONICS,POS-EL-104,0,240.15,0.25,Credit Card,settled,,20
+RCP-21123,2025-02-26,pune,West,POS-03,Afternoon,Electronics,POS-EL-102,1,855.02,,UPI,Settled,4.2,100
+RCP-20641,"Jul 30, 2025",Delhi,North,POS-01,evening,Fresh Produce,POS-FP-302,3,35.39,0.15,Cash,Settled,4.3,35
+RCP-20401,2025-12-31,Mumbai,West,POS-03,EVENING,Home Goods,POS-HG-401,10,138.18,20%,Credit Card,settled,2.7,210
+RCP-20848,19/12/2025,Delhi,North,POS-04,afternoon,Personal Care,POS-PC-501,5,,,UPI,Refunded,4.2,35
+RCP-20468,2025-12-23,Pune,West,POS-08,Evening,Personal Care,POS-PC-501,3,22.95,0.05,Debit Card,Settled,4.0,-15
+RCP-20320,2025-12-09,Hyderabad,South,POS-01,Evening,Home Goods,POS-HG-401,3,135.78,0.1,upi,VOIDED,4.1,20
+RCP-20029,"Jun 26, 2025",bengaluru,South,POS-07,Afternoon,Electronics,POS-EL-102,0,858.27,0.25,debit card,Settled,4.7,75
+RCP-20521,2025-04-24,Mumbai,West,POS-06,Evening,Personal care,POS-PC-502,1,60.18,5%,Store Wallet,Settled,4.4,75
+RCP-20250,2025-08-14,Mumbai,West,POS-06,Afternoon,Apparel,POS-AP-201,2,48.57,0.1,CREDIT CARD,Settled,3.9,100
+RCP-20258,2025-06-05,Delhi,North,POS-04,Morning,Personal Care,POS-PC-502,1,59.7,0.15, UPI ,SETTLED,,100
+RCP-20519,2025-06-04,Mumbai,West,POS-04,Weekend-Peak,Apparel,POS-AP-204,1,107.14,0.1,cash,voided,4.1,50
+RCP-20186,2025-01-18,MUMBAI,West, POS-04 ,Evening,Personal Care,POS-PC-502,1,57.38,0.1,Store Wallet,Settled,5.0,20
+RCP-20652,2025-05-26,Mumabi,West,POS-01,Afternoon,APPAREL,POS-AP-203,6,31.59,0.2,debit card,Settled,4.6,100
+RCP-20450,2025-01-09, PUNE ,West,POS-01, MORNING ,Home Goods,POS-HG-401,1,131.84,0.0,UPI,Refunded,4.7,20
+RCP-21138,2025-11-21,delhi,North,POS-05,Evening,Home Goods,POS-HG-401,2,135.48,0.0,Store Wallet,Settled,4.5,50
+RCP-20994,2025-11-21,Bengaluru,,POS-08,Afternoon,Apparel,POS-AP-202,2,85.83,0.1,Store Wallet,settled,4.8,20
+RCP-21078,2025-12-18, hyderabad ,South,POS-07,Afternoon,Personal Care,POS-PC-501,1,24.07,0.15,UPI,Refunded,,
+RCP-20837,2025-05-11,Mumbai,West,POS-08,Evening,Personal Care,POS-PC-502,1,60.7,,Credit Card,Settled,3.7,100
+RCP-20248,2025-12-15,Hyderabad,, POS-08 ,Afternoon,Fresh Produce,POS-FP-301,4,14.49,0.2,Store Wallet,SETTLED,3.9,165
+RCP-21199,2025-03-24,Mumbai,West,,Evening,Apparel,POS-AP-201,2,,0.05,UPI,Settled,,100
+RCP-20717,2025-02-10,bengaluru,South,POS-07,Morning,Home Goods,POS-HG-403,2,201.21,0.0,Credit Card,Settled,4.6,35
+RCP-20534,08/02/2025,Mumbai,West,POS-08,Weekend-Peak,Fresh Produce,POS-FP-302,2,$36.24,0.0,Debit Card,Refunded,3.8,50
+RCP-20025,01/08/2025,Bengaluru,South,POS-08,Afternoon,Electronics,POS-EL-104,10,232.62,0.1,Credit Card,Refunded,3.7,100
+RCP-20183,05/09/2025,Mumbai,West,POS-08,Morning,apparel,POS-AP-202,1,82.38,0.05,Debit Card,SETTLED,3.5,210
+RCP-20794,2025-05-11,Mumbai,West,POS-04,,Apparel,POS-AP-203,2,31.6,0.1,UPI,Settled,4.6,75
+RCP-21144,"May 25, 2025",Delhi,North,,Afternoon,Electronics,POS-EL-101,2,402.69,,DC,Settled,4.7,50
+RCP-20516,14/04/2025,MUMBAI,West,POS-01,Afternoon,apparel,POS-AP-203,2,31.78,0.15,UPI,Settled,,20
+RCP-20128,12/07/2025,Mumbai,West,POS-04,morning,Personal care,POS-PC-502,3,$58.02,0.05,Cash,settled,3.4,50
+RCP-20411,2025/09/30,Mumbai,West,POS-04,Evening,Personal Care,POS-PC-501,2,22.95,0.1,UPI,settled,3.7,100
+RCP-20073,2025-07-06,Bengaluru,South,POS-07, MORNING ,Home goods,POS-HG-402,3,70.63,,UPI,Settled,4.4,35
+RCP-20453,02/01/2025,Pune,West,,Weekend-Peak,Personal Care,POS-PC-501,1,24.76,0.25,UPI,Settled,3.3,75
+RCP-20219,"Jun 16, 2025",Pune,West,POS-05,Afternoon,Personal Care,POS-PC-502,2,59.83,0.05,Cash,Settled,3.9,
+RCP-20805,,Bangalore,South,POS-03,morning,Fresh Produce,POS-FP-301,2,14.51,0.0,Debit Card,Voided,4.8,50
+RCP-20396,,pune,West,POS-03,evening,personal care,POS-PC-503,1,16.98,0.15,Debit Card,VOIDED,5.0,50
+RCP-20334,24/05/2025,Mumbai,West,POS-03,Evening,Electronics,POS-EL-101,1,406.84,0.0,Cash,Settled,5.0,35
+RCP-20894,2025/09/19,NEW DELHI,North,POS-02,Morning,Fresh Produce,POS-FP-301,1,14.75,0.0,UPI,Refunded,4.9,20
+RCP-20795,"May 13, 2025",delhi,North,POS-07,Evening,Apparel,POS-AP-204,5,113.1,0.0, UPI ,Settled,5.0,35
+RCP-20584,31/05/2025,Mumabi,West, POS-07 ,Evening,Apparel,POS-AP-202,1,83.41,0.25,upi,Settled,4.2,35
+RCP-21096,,Mumbai,West,POS-01,Evening,Fresh Produce,POS-FP-303,1,9.05,0.2,UPI,Refunded,3.9,100
+RCP-20963,2025-09-08,Pune,West, POS-07 ,Afternoon, Fresh Produce,POS-FP-303,6,9.38,0.0,CASH,Settled,4.6,20
+RCP-20571,2025-04-22,NEW DELHI,North, POS-08 ,Afternoon ,Apparel,POS-AP-203,1,$31.36,0.0,UPI,refunded,3.3,100
+RCP-20374,2025-06-02,hyd,South,POS-08,Afternoon,Fresh Produce,POS-FP-301,4,$14.08,0.15,UPI,Settled,4.4,75
+RCP-20101,13/05/2025,Mumbai,West,POS-07,Evening, Electronics ,POS-EL-104,3,233.03,0.25,Store Wallet,Voided,4.2,50
+RCP-20860,2025/02/01,NEW DELHI,North, POS-04 ,Evening,Electronics,POS-EL-104,3,243.18,0.2,upi,Refunded,4.2,50
+RCP-20716,2025-10-10,Mumbai,West,POS-02,Afternoon,Apparel ,POS-AP-202,1,84.81,,Credit Card,settled,3.7,130
+RCP-20013,2025-11-13,Delhi,North,POS-05,Morning,Home Goods ,POS-HG-402,1,67.85,0.1,UPI,Settled,4.3,50
+RCP-20586,14/07/2025,Hyderabad,South,POS-03,Morning,apparel,POS-AP-203,1,31.7,10%,UPI,settled,4.7,35
+RCP-21102,2025-11-11,MUMBAI,West,,Morning,Fresh Produce,POS-FP-301,1,14.33,0.0,Credit Card,Settled,4.1,50
+RCP-20587,2025/08/21,Mumbai,West,,Morning,Electronics,POS-EL-102,2,850.18,0.05,Credit Card,settled,4.4,20
+RCP-20035,10/11/2025,Mumbai,West, POS-01 ,Evening,Home Goods ,POS-HG-402,1,67.87,0.05,UPI,REFUNDED,3.7,100
+RCP-20594,2025-03-09, BANGALORE ,South,,Morning,Electronics,POS-EL-102,4,857.45,0.0,Debit Card,Settled,4.1,20
+RCP-20257,2025-11-23,Bangalore,South,POS-03,Morning,Electronics,POS-EL-103,2,113.48,150,UPI,Settled,4.8,35
+RCP-20119,2025-05-27,Mumbai,West,POS-06,Afternoon,Electronics,POS-EL-102,2,869.92,0.05,Credit Card,settled,4.1,35
+RCP-20838,2025-06-06,Pune,West,POS-08,Morning,Apparel,POS-AP-203,1,32.77,0.0,Cash,Settled,3.6,75
+RCP-20620,2025-05-12, BANGALORE ,South, POS-04 ,Weekend-Peak,Electronics,POS-EL-104,1,245.68,0.0,UPI,Settled,3.6,75
+RCP-20422,"Feb 27, 2025",Mumbai,West,,Morning,Home Goods,POS-HG-402,2,65.29,0.1,Credit Card,Settled,4.6,20
+RCP-20644,2025-12-10,Mumbai,West, POS-05 ,Afternoon,Electronics,POS-EL-101,2,,0.0, UPI ,Settled,4.4,35
+RCP-20949,2025-11-30,bengaluru,South,POS-06,Morning,Electronics,POS-EL-104,4,245.3,0.0,Debit Card,Settled,5.0,35
+RCP-20487,2025-01-29,Mumbai,West,POS-01,Weekend-Peak,Apparel,POS-AP-201,3,45.8,0.0,Credit Card,Settled,5.0,20
+RCP-21060,26/07/2025,Pune,West,POS-02,Evening,Electronics,POS-EL-101,4,$434.83,,Debit Card,voided,4.0,50
+RCP-20019,2025-09-08,Pune,West, POS-05 ,Morning,Apparel,POS-AP-201,4,$48.30,0.1,Credit Card,settled,4.7,50
+RCP-20549,2025-11-14,Hyderabad,South,POS-08,Afternoon ,Electronics,POS-EL-101,2,418.89,0.15,UPI,Settled,3.7,130
+RCP-20701,2025-09-14,Hyderabad,South,POS-02,Evening, Electronics ,POS-EL-101,6,413.95,0.1,UPI,SETTLED,3.9,75
+RCP-20490,"Aug 01, 2025",Bengaluru,South,POS-05,morning,Electronics,POS-EL-102,1,841.17,0.15,UPI,settled,4.3,-15
+RCP-20375,"Sep 13, 2025",Bengaluru,,POS-05,Morning,Apparel,POS-AP-203,3,,0.2,,SETTLED,3.4,130
+RCP-20754,2025-07-09,delhi,North,POS-08,Weekend-Peak,ELECTRONICS,POS-EL-103,3,113.4,0.2,DC,refunded,4.1,20
+RCP-20324,2025-05-15,Delhi,North,POS-01,Morning,Fresh Produce,POS-FP-301,6,14.64,20,Credit Card,Refunded,5.0,50
+RCP-20338,2025-03-26,MUMBAI,West,POS-08,,Apparel ,POS-AP-204,2,114.17,,store wallet,Settled,6.5,-15
+RCP-20989,2025-11-20, BANGALORE ,South,POS-04,Afternoon ,Personal Care,POS-PC-501,8,23.81,0.05,UPI,refunded,4.8,35
+RCP-21167,16/03/2025,Mumbai,West,,Afternoon,Apparel,POS-AP-203,1,$33.43,0.0,Credit Card,settled,4.0,130
+RCP-20301,2025-10-14,Mumbai,West, POS-08 ,Morning,personal care,POS-PC-503,3,18.21,0.0,Credit Card,settled,4.5,50
+RCP-20565,"Apr 02, 2025",Pune,West,POS-06,Evening,Apparel,POS-AP-202,1,80.47,0.15,UPI,Settled,4.8,35
+RCP-21130,2025-09-04,Pune,West,POS-02,Weekend-Peak, Fresh Produce,POS-FP-303,2,9.85,0.25,CREDIT CARD,Settled,4.6,35
+RCP-20653,2025-08-18,Mumabi,West,POS-05,Evening,Electronics,POS-EL-104,5,246.11,,UPI,Settled,3.9,50
+RCP-20982,09/09/2025,Bengaluru,South,,Evening,Apparel ,POS-AP-201,1,46.99,0.1,cash,voided,4.6,75
+RCP-21048,"Sep 19, 2025",Pune,,POS-03, WEEKEND-PEAK,Electronics,POS-EL-101,2,436.68,0.0,UPI,Refunded,4.7,35
+RCP-20755,"Jan 07, 2025",Delhi,North, POS-06 ,Evening,Personal Care,POS-PC-502,3,55.11,0.05,upi,settled,3.7,35
+RCP-20758,2025-08-20,Bengaluru,South,POS-07,Evening,Electronics,POS-EL-104,2, 229.61 ,0.25,UPI,Voided,4.8,50
+RCP-21047,"Aug 27, 2025",Delhi,North,POS-07,Afternoon,Electronics,POS-EL-104,3,236.63,,,settled,4.1,50
+RCP-20355,2025-10-11,Bengaluru,,POS-01,Morning,Personal Care,POS-PC-501,3,24.86,0.1, UPI ,Settled,3.3,165
+RCP-20304,2025-06-23,Pune,West, POS-02 ,Afternoon,Personal Care,POS-PC-502,2,56.25,0.0,Credit Card,Settled,4.3,75
+RCP-20253,2025/01/05,Pune,West, POS-03 ,Weekend-Peak,Personal Care,POS-PC-503,1,17.46,15%,Cash,Voided,0.0,
+RCP-20966,2025/07/15,Mumbai,West, POS-06 ,,Personal care,POS-PC-501,1,23.91,0.2,Debit Card,Settled,4.8,50
+RCP-20135,"Mar 16, 2025",Pune,West,POS-01,Afternoon,Home Goods,POS-HG-402,3,$66.28,0.0,DC,settled,4.0,75
+RCP-20654,24/11/2025,Bengaluru,South,POS-05,evening,Electronics,POS-EL-101,1,,0.0,upi,Settled,4.5,50
+RCP-20803,2025-11-07,Delhi,North,POS-05,EVENING,electronics,POS-EL-104,1,232.51,0.15,Debit Card,SETTLED,,35
+RCP-20291,"Jun 01, 2025",Pune,West, POS-04 ,Evening,Home Goods,POS-HG-403,1,$204.32,0.0,debit card,Settled,3.7,50
+RCP-20007,2025-02-05,Hyderabad,South,POS-08,EVENING,Home Goods,POS-HG-401,4,132.34,0.0,Store Wallet,Settled,4.8,20
+RCP-20286,"Dec 26, 2025",Bengaluru,South,POS-08,morning,Fresh Produce,POS-FP-301,8,15.06,0.05,UPI,Settled,4.5,100
+RCP-20661,06/02/2025, BANGALORE ,South,POS-04,Afternoon,Home goods,POS-HG-403,1,204.21,15,credit card,Hold,4.4,
+RCP-20380,17/10/2025,Mumbai,West,POS-01,Afternoon,Electronics,POS-EL-101,2,402.99,0.15,Credit Card,Settled,4.2,-15
+RCP-20091,2025/03/12,Mumbai,West, POS-07 ,Evening,personal care,POS-PC-501,3,22.84,0.0,Debit Card,Settled,4.3,100
+RCP-20830,2025-08-07,Pune,West,POS-05,Morning,Personal Care,POS-PC-501,4,24.82,0.05,UPI,Settled,4.4,20
+RCP-20854,"Apr 24, 2025",Pune,West,POS-07,Morning,Apparel,POS-AP-203,4,31.33,150,UPI,settled,3.6,75
+RCP-20613,31/12/2025,Bangalore,South,POS-06,Weekend-Peak,Electronics,POS-EL-103,5,118.94,0.2,Credit Card,Refunded,5.0,50
+RCP-20988,2025-05-27,MUMBAI,West, POS-05 ,Evening,Personal Care,POS-PC-501,2,22.9,99,UPI,settled,5.0,20
+RCP-20841,2025-04-03,Mumabi,West,POS-02,weekend-peak,Home Goods,POS-HG-403,2,204.38,0.25,UPI,Refunded,4.2,100
+RCP-20285,02/01/2025,Bangalore,South,POS-06,Afternoon,Electronics,POS-EL-104,1,$232.67,0.0,Debit Card,Settled,5.0,50
+RCP-21159,17/08/2025,Mumbai,West,POS-05,Evening,Fresh Produce,POS-FP-302,2,36.28,20%,UPI,Settled,,50
+RCP-20596,2025/01/03,MUMBAI,West,POS-05,Evening,Fresh Produce,POS-FP-302,3,35.6,0.0,Credit Card,Settled,3.3,210
+RCP-21081,30/12/2025,Mumbai,West,POS-03,,Electronics,POS-EL-103,2,114.59,5,Store Wallet,Settled,4.7,20
+RCP-21036,2025-12-13,Mumbai,West,POS-06,Afternoon,Personal care,POS-PC-501,3,23.35,0.05,UPI,Settled,4.4,75
+RCP-20458,2025-05-15,Pune,West,POS-07,Morning,home goods,POS-HG-402,6,67.85,0.25,Debit Card,Settled,2.9,165
+RCP-20905,2025-11-29,Delhi,North,POS-04,Morning,Electronics,POS-EL-103,4,116.02,0.15,Cash,Hold,4.7,
+RCP-21112,2025/03/01,Hyderabad,South,POS-08,Afternoon,Apparel,POS-AP-203,2,30.93,0.0,CREDIT CARD,Settled,4.1,75
+RCP-20086,2025-05-10,Bengaluru,South,POS-01,Morning,Home Goods,POS-HG-402,1,68.24,0.05,,Settled,3.5,75
+RCP-20057,2025-05-05,Delhi,North,POS-01,Evening,ELECTRONICS,POS-EL-102,2,845.43,0.0,debit card,refunded,4.6,20
+RCP-20270,"Jul 14, 2025",Bengaluru,South,POS-04,Morning,Fresh Produce,POS-FP-303,1,9.13,,UPI,settled,,75
+RCP-20361,2025-06-22,Mumbai,West,POS-06,Weekend-Peak,Electronics,POS-EL-103,1,$116.22,0.05,UPI,settled,4.4,50
+RCP-20038,2025-01-17,Pune,West, POS-04 ,Morning,Fresh Produce,POS-FP-303,3,9.81,0.1,Credit Card,Voided,3.7,165
+RCP-20261,2025-02-23,Delhi,North,POS-03, MORNING ,FRESH PRODUCE,POS-FP-301,3,14.32,0.05,Debit Card,Settled,3.6,165
+RCP-20368,10/08/2025,HYDERABAD,South,POS-01,Weekend-Peak,Personal Care,POS-PC-501,2,23.92,,Debit Card,Settled,4.1,35
+RCP-20666,"Jan 19, 2025",Delhi,North,POS-02,evening,Personal Care,POS-PC-502,1,57.43,0.15,UPI,Settled,5.0,
+RCP-20122,2025-10-31,Bangalore,South,POS-04,morning,Apparel,POS-AP-201,2,$45.76,0.05,credit card,Settled,4.0,100 sec
+RCP-21175,"Aug 09, 2025",hyd,South,POS-07,Evening,Apparel,POS-AP-202,8,83.61,15,debit card,Settled,4.6,35
+RCP-20687,"Dec 08, 2025",Delhi,North,POS-01,afternoon,Fresh Produce,POS-FP-303,2,9.15,0.1,Credit Card,Hold,4.7,35
+RCP-20665,25/09/2025,Bengaluru,South,POS-02,Afternoon ,Home Goods ,POS-HG-402,3,70.13,0.05,Debit Card,Settled,4.3,20
+RCP-20008,2025-07-30,Hyderabad,South,POS-04,Afternoon,Personal Care,POS-PC-502,5,56.8,,upi,Settled,4.5,50
+RCP-20078,2025-07-18,Bengaluru,South,POS-08,,Apparel,POS-AP-203,3,31.81,0.15,Debit Card,SETTLED,3.8,130
+RCP-20721,2025-11-14,Mumbai,West,POS-01,afternoon,personal care,POS-PC-501,3,23.45,0.0,Credit Card,Settled,3.1,165
+RCP-20051,2025-01-01,Mumbai,West,POS-04,Morning,Fresh Produce,POS-FP-303,1,9.04,0.05,Cash,Settled,4.2,75
+RCP-20123,"Apr 04, 2025",MUMBAI,West,POS-07,Weekend-Peak,Fresh Produce,POS-FP-303,2,9.12,0.1,UPI,Hold,4.1,75
+RCP-20340,"Jul 15, 2025",Mumbai,West, POS-08 ,Weekend-Peak,apparel,POS-AP-204,1,114.64,0.0,,Settled,4.0,35
+RCP-20141,2025-12-02,Delhi,North, POS-07 ,Weekend-Peak,Personal Care,POS-PC-501,3,22.85,0.0,Store Wallet,Settled,3.1,210
+RCP-20075,"May 29, 2025",Delhi,North,POS-04,Morning,Personal Care,POS-PC-502,5,57.58,0.1,UPI,Voided,4.2,
+RCP-20288,25/11/2025,Pune,West,POS-03,afternoon,Home Goods,POS-HG-402,6,71.1,0.0,Debit Card,Refunded,3.9,50
+RCP-20238,2025-12-22,Pune,West,POS-07,,APPAREL,POS-AP-201,6,46.53,0.2,Credit Card,Settled,4.9,35
+RCP-20636,2025-02-20,Bengaluru,South,POS-04,Evening,Apparel,POS-AP-204,1,106.2,0.15,Cash,SETTLED,5.0,50
+RCP-21136,19/01/2025,Mumabi,West,POS-04,Evening,Personal Care,POS-PC-501,2, 23.32 ,0.2,UPI,Settled,4.1,
+RCP-20849,2025-03-20,Bengaluru,South,POS-06,Morning,Electronics,POS-EL-101,2,426.66,0.1,UPI,Settled,4.9,50
+RCP-20056,2025-11-22,Pune,West,POS-05,Morning,Apparel,POS-AP-201,1,49.78,,upi,Settled,3.4,130
+RCP-20348,2025-02-14,Bengaluru,South,POS-02,Morning,APPAREL,POS-AP-203,3,32.79,,Credit Card,Settled,4.4,20
+RCP-20831,2025-01-07,Bengaluru,South,POS-04,Evening,Apparel,POS-AP-204,1,111.71,0.0,Credit Card,Settled,0.0,35
+RCP-20759,2025-07-07,Delhi,North,POS-08,,fresh produce,POS-FP-303,2,9.47,0.0,UPI,SETTLED,3.1,210
+RCP-21148,2025-06-23, mumbai ,West,POS-04,Evening,Personal care,POS-PC-502,1,55.34,0.05,Store Wallet,Settled,,50
+RCP-20916,2025-02-13,Pune,West,POS-07, MORNING , Fresh Produce,POS-FP-301,1,14.89,0.1,Cash,settled,4.0,100
+RCP-21000,2025-07-12,Mumbai,,POS-03,,Electronics,POS-EL-101,3,416.61,0.2,CREDIT CARD,Refunded,4.6,50
+RCP-20862,2025-02-07,pune,West,POS-05,Afternoon,Electronics,POS-EL-103,1,114.59,0.0,Debit Card,settled,,130 sec
+RCP-20714,2025-07-10,Hyderabad,South,POS-06,Afternoon,Fresh Produce,POS-FP-303,2,9.03,0.05,UPI,Settled,4.5,20
+RCP-20880,19/01/2025,Delhi,North,POS-01,Afternoon,personal care,POS-PC-503,3,17.49,0.0,Cash,Settled,4.1,100
+RCP-21038,16/01/2025,HYDERABAD,South,POS-03,Evening,Personal Care,POS-PC-501,3,,0.15,Cash,Refunded,4.3,100
+RCP-21015,2025-07-05,pune,West, POS-04 ,EVENING,Home Goods,POS-HG-403,1,188.94,0.0,Credit Card,Voided,,35
+RCP-20062,2025-05-30,Mumbai,West, POS-04 ,,Electronics,POS-EL-104,5,230.55,0.1,Store Wallet,Settled,4.2,50
+RCP-20877,2025-12-18,Mumbai,West,,Morning,Electronics,POS-EL-102,2,822.32,0.05,UPI,SETTLED,4.6,50
+RCP-20136,2025-02-01,Mumbai,West,POS-04,Afternoon,Personal Care,POS-PC-503,4,$17.40,0.25,Debit Card,settled,4.5,35
+RCP-20409,2025-10-31, PUNE ,West,POS-08,Weekend-Peak, Fresh Produce,POS-FP-303,2,9.52,0.1,Credit Card,Settled,4.6,35
+RCP-20104,2025-02-30,Bengaluru,South,POS-04,,Personal Care,POS-PC-503,3,16.96,0.1,,Refunded,-1.0,100
+RCP-20825,2025-10-31,MUMBAI,,POS-01,,FRESH PRODUCE,POS-FP-302,1,37.59,0.05,Debit Card,settled,3.9,210
+RCP-21195,2025-11-07,Hyderabad,South,POS-05,morning,Apparel,POS-AP-204,1,107.0,0.0,Store Wallet,Voided,4.5,75
+RCP-20727,15/09/2025,Pune,West,POS-03,Afternoon,Fresh Produce,POS-FP-301,1,14.51,0.0,Debit Card,Settled,7.5,100
+RCP-20828,2025-06-07,Delhi,North, POS-05 ,Weekend-Peak,Fresh Produce,POS-FP-301,4,14.21,0.2,Debit Card,Settled,4.6,50
+RCP-20176,"Oct 30, 2025",Hyderabad,South,POS-04,Weekend-Peak,Personal Care,POS-PC-502,two,56.5,0.25,Cash,settled,5.0,
+RCP-20337,2025-04-02,Hyderabad,South,POS-07, MORNING ,home goods,POS-HG-401,2,128.71,0.0,UPI,Settled,4.2,130
+RCP-20607,2025-04-26,Pune,West,POS-02,Afternoon,Fresh Produce,POS-FP-303,1,$9.35,0.25,debit card,settled,4.1,50
+RCP-20670,30/03/2025,Pune,West, POS-03 ,Morning,Electronics,POS-EL-103,two,115.61,0.25,Credit Card,Voided,4.7,35
+RCP-20275,,Hyderabad,South,POS-03,Evening,Electronics,POS-EL-102,1,848.33,0.1,DC,Settled,,20
+RCP-20546,2025-09-27,Pune,West,POS-08,Evening, Fresh Produce,POS-FP-302,1,$35.92,0.0,UPI,Settled,,75
+RCP-20471,2025-09-13,Mumabi,West, POS-07 ,,personal care,POS-PC-501,3,24.23,15,Credit Card,Settled,4.4,
+RCP-20615,"Dec 29, 2025",Bengaluru,South, POS-01 ,evening,Personal Care,POS-PC-503,3,16.65,0.1,debit card,Hold,4.3,75
+RCP-20069,"Apr 14, 2025",Mumbai,West, POS-01 ,weekend-peak,ELECTRONICS,POS-EL-103,1,113.62,0.1,DC,Settled,4.0,75
+RCP-20354,19/01/2025,hyd,South,POS-02,Afternoon,Home Goods,POS-HG-402,2,65.97,0.0,Credit Card,Settled,3.6,130
+RCP-20510,"May 10, 2025",Delhi,North,POS-08,Afternoon,Home Goods,POS-HG-401,3,131.12,0.05,Credit Card,Settled,4.8,20
+RCP-20888,2025-09-23,Mumbai,West,POS-05,Afternoon,Home Goods,POS-HG-401,3,-138.24,0.1, UPI ,settled,3.7,75
+RCP-20112,2025-01-07,Hyderabad,South, POS-08 ,Afternoon,Personal Care,POS-PC-502,1,,0.2,UPI,Settled,4.3,50
+RCP-20247,"Jul 27, 2025",Mumbai,West,POS-01,Afternoon,Fresh Produce,POS-FP-301,2,-14.78,0.0,Credit Card,Settled,4.8,20
+RCP-20679,2025-04-29,Mumbai,West,POS-01,,Fresh Produce,POS-FP-303,1,9.63,0.0,Debit Card,Voided,4.4,20
+RCP-20202,15/12/2025,Pune,West,POS-03, WEEKEND-PEAK,Personal Care,POS-PC-501,2,24.04,0.2,upi,Settled,4.3,20
+RCP-20997,2025-03-22,Mumbai,West, POS-08 ,Afternoon,Apparel,POS-AP-204,1,110.46,0.0,Credit Card,Settled,3.4,130
+RCP-20476,14/08/2025,Bengaluru,South,POS-02,Morning,Electronics,POS-EL-101,4,436.06,0.2,UPI,Settled,3.7,75
+RCP-21021,"Oct 22, 2025",Mumbai,West,POS-06,Evening,Fresh Produce,POS-FP-303,2,9.17,0.0,credit card,settled,4.8,50
+RCP-20630,06/01/2025,Bengaluru,South,POS-06,Evening,Apparel,POS-AP-203,3,33.09,5%,UPI,settled,4.4,
+RCP-20489,19/12/2025,Delhi,North,POS-07, WEEKEND-PEAK,Fresh Produce,POS-FP-303,5,9.33,0.2,Credit Card,Settled,5.0,50
+RCP-20533,06/09/2025,pune,,POS-03,Evening,Apparel ,POS-AP-204,3,106.13,0.0,Credit Card,settled,4.6,
+RCP-20648,2025-04-20,Mumbai,West,,Afternoon,Fresh Produce,POS-FP-302,2,36.1,0.1,,Settled,4.4,50
+RCP-20066,,Delhi,,POS-01,Morning,apparel,POS-AP-203,2,32.48,0.15,UPI,settled,4.1,50
+RCP-20043,2025-07-01,Bengaluru,South,POS-02,Evening,Apparel,POS-AP-201,2,50.12,0.15,,Settled,5.0,35
+RCP-20556,"Dec 19, 2025",Mumbai,West,POS-07,Evening,Electronics,POS-EL-103,2,118.73,0.1,UPI,Settled,4.2,50
+RCP-20017,2025-01-16,Mumbai,West,POS-06,Weekend-Peak,Electronics,POS-EL-101,4,428.26,0.0,UPI,Settled,4.8,50
+RCP-20899,2025-12-07,MUMBAI,West,POS-06,Evening,Home Goods,POS-HG-402,1,69.01,0.05,UPI,settled,4.5,20 sec
+RCP-20662,2025-10-27,Pune,West,,Afternoon,Home goods,POS-HG-401,5,134.24,0.15,Cash,Settled,4.0,
+RCP-20783,2025/01/31,Mumbai,,POS-06,Afternoon,Electronics,POS-EL-101,1,400.63,0.2,Store Wallet,Settled,3.2,130
+RCP-20623,23/03/2025,Hyderabad,South,POS-05,Morning,Electronics,POS-EL-103,4,117.63,0.0,UPI,Settled,4.5,-15
+RCP-20632,22/03/2025,bengaluru,South,POS-08,Evening,Electronics,POS-EL-102,3,890.53,0.0,Cash,Voided,5.0,35
+RCP-20598,30/08/2025,Mumbai,West,POS-08,Morning,Personal Care,POS-PC-503,5,$16.71,0.0,credit card,Settled,3.9,50
+RCP-20127,2025-09-01,Mumabi,West,POS-03,Evening,Fresh Produce,POS-FP-301,3,13.99,0.1,Credit Card,settled,4.1,165
+RCP-20498,29/12/2025,Mumbai,West,POS-06,Evening,Fresh Produce,POS-FP-302,2,35.71,0.1,UPI,SETTLED,4.8,20
+RCP-20703,,Hyderabad,South,POS-01,Afternoon,Home Goods,POS-HG-402,2,69.57,0.0,upi,REFUNDED,6.5,50
+RCP-20382,2025-01-01,Mumbai,West,POS-05,Morning,Electronics,POS-EL-101,3,$410.81,0.05,UPI,Settled,4.5,35
+RCP-20979,"Dec 23, 2025",delhi,North,POS-02,Afternoon ,Home Goods,POS-HG-401,3,136.61,0.0,UPI,Settled,3.9,100
+RCP-20213,2025-05-07,Hyderabad,South,POS-06,Weekend-Peak,Home Goods,POS-HG-403,2,193.22,0.1,upi,Settled,3.9,100
+RCP-20729,2025-10-18,Delhi,North,POS-03,Weekend-Peak,Apparel,POS-AP-201,5,50.1,0.05,Cash,Settled,3.6,165
+RCP-20945,31/07/2025,Delhi,North,POS-08,Afternoon ,Apparel,POS-AP-201,6,47.75,0.0,,VOIDED,4.2,50
+RCP-20049,"Jun 27, 2025",Mumbai,,POS-05,Weekend-Peak,APPAREL,POS-AP-204,3,107.18,0.0,Debit Card,settled,4.5,20
+RCP-20472,25/09/2025,Delhi,North,POS-03,Weekend-Peak,Home Goods,POS-HG-403,2,,0.0,Credit Card,settled,4.0,75
+RCP-20394,05/01/2025,Bengaluru,South,POS-06,Morning,Apparel,POS-AP-201,1,47.23,0.0,debit card,SETTLED,5.0,20
+RCP-20699,2025-10-30, PUNE ,West,POS-06,Evening,apparel,POS-AP-203,1,33.3,0.1,upi,settled,3.5,165
+RCP-20152,"May 03, 2025",MUMBAI,West,POS-06,Morning,Apparel,POS-AP-201,2,$48.48,0.05,UPI,Settled,4.6,20
+RCP-20480,2025-11-05,Pune,West,POS-02,Afternoon,Electronics,POS-EL-101,2,434.19,0.0,UPI,Refunded,4.5,50
+RCP-20328,2025-03-21,Pune,West, POS-02 ,Evening,Apparel,POS-AP-201,3,48.66,,Cash,Settled,4.3,20
+RCP-20242,2025/07/22,Hyderabad,,POS-07,Morning,Electronics,POS-EL-103,2,113.57,0.0,UPI,Settled,4.3,50
+RCP-20332,"Jun 09, 2025",bengaluru,South,POS-08,Afternoon,Personal care,POS-PC-503,2,17.46,0.15,Credit Card,settled,4.5,100
+RCP-20874,2025-05-29,Mumbai,West,POS-03,Evening,Personal Care,POS-PC-502,4,55.66,0.0,Credit Card,Settled,4.6,50
+RCP-21072,2025-11-18,Bengaluru,South,POS-01,Morning,APPAREL,POS-AP-204,1,106.83,0.15,UPI,settled,2.6,210
+RCP-20827,2025-04-12,Mumbai,West, POS-04 ,Morning,Electronics,POS-EL-101,1,430.0,0.0,Debit Card,settled,4.1,75
+RCP-20108,2025-08-29,Pune,West,POS-05,Afternoon,Personal Care,POS-PC-503,8,17.09,0.05,Store Wallet,refunded,5.0,35
+RCP-21147,2025-08-09,Delhi,North,POS-01,Afternoon,Electronics,POS-EL-104,2,234.86,0.05,Credit Card,Refunded,3.6,210
+RCP-21061,"Oct 24, 2025",Mumbai,,POS-03,,Electronics,POS-EL-104,1,241.03,0.05,UPI,Settled,4.1,75
+RCP-20669,"May 23, 2025",Mumbai,West,POS-05,Evening,Personal Care,POS-PC-503,4,17.17,0.0,DC,settled,4.3,100
+RCP-20139,02/09/2025,pune,West,POS-08,Morning,Apparel ,POS-AP-204,1,109.75,0.15,Credit Card,settled,4.0,35
+RCP-20299,2025-03-10,Bengaluru,South,POS-06,Weekend-Peak,Fresh Produce,POS-FP-301,3,13.86,0.0,Credit Card,Hold,3.9,100
+RCP-20063,21/03/2025, PUNE ,,POS-04,Weekend-Peak,Apparel,POS-AP-202,3,,,UPI,Settled,3.0,210
+RCP-20421,12/07/2025,hyd,South,POS-04,Morning,Fresh Produce,POS-FP-302,1,34.31,0.0,Credit Card,Settled,5.0,35
+RCP-20799,2025-07-27,Pune,West,POS-08,Weekend-Peak,Personal Care,POS-PC-503,8,$17.52,0.25,Credit Card,Settled,7.5,75 sec
+RCP-20806,2025-12-17,delhi,North,POS-06, WEEKEND-PEAK,Home Goods,POS-HG-401,3,130.63,0.0,upi,Settled,4.2,130
+RCP-20232,2025-10-02,delhi,North,POS-05,Morning,Personal Care,POS-PC-503,2,$17.08,0.1,UPI,Refunded,4.6,35
+RCP-20750,2025-12-20,Delhi,North,POS-05,Afternoon,Electronics,POS-EL-102,3,887.1,150,credit card,settled,4.4,50
+RCP-21103,2025-08-10,Delhi,North,POS-04,Morning,Electronics,POS-EL-102,2,877.56,0.1,Debit Card,voided,3.9,50
+RCP-20484,2025-12-03,Delhi,North, POS-07 ,Evening,Home Goods,POS-HG-403,1,197.17,0.2,CASH,settled,4.4,75
+RCP-20099,"Oct 01, 2025",Mumbai,West,POS-06,Morning,Personal Care,POS-PC-502,5,58.11,0.0,UPI,Refunded,3.2,210
+RCP-20064,29/01/2025,Delhi,North,POS-03,EVENING,Apparel,POS-AP-203,1,31.79,0.15,UPI,Settled,3.5,130
+RCP-20622,2025-06-07,Hyderabad,South,POS-01,Weekend-Peak,Apparel,POS-AP-204, 10 ,106.52,0.2,Store Wallet,Settled,4.5,20
+RCP-21120,2025-04-02,Pune,West,,Afternoon,apparel,POS-AP-202,1,85.38,0.1,Debit Card,Settled,4.9,50 sec
+RCP-20754,2025-07-09,delhi,North,POS-08,Weekend-Peak,ELECTRONICS,POS-EL-103,3,113.4,0.2,DC,refunded,4.1,20
+RCP-20819,10/07/2025,Bengaluru,South,POS-02,afternoon,Personal Care,POS-PC-503,2,17.34,0.0,Credit Card,Settled,4.1,50
+RCP-20986,2025-07-03,Mumbai,West,POS-03,Weekend-Peak,Apparel,POS-AP-204,2,,0.0,UPI,Settled,4.4,35
+RCP-21092,26/01/2025,Bengaluru,South,POS-08,Morning,Apparel,POS-AP-201,1,48.11,99, UPI ,Refunded,2.4,210
+RCP-21151,"Oct 14, 2025",Delhi,North,POS-04,Morning,Electronics,POS-EL-104,2,245.02,0.1,UPI,Settled,4.0,100
+RCP-20836,2025-09-15,Bengaluru,South,POS-03,,Home Goods,POS-HG-401,1,139.22,0.05,Debit Card,Settled,4.5,20
+RCP-20977,2025-05-04,Mumbai,West,POS-01,Evening,Fresh Produce,POS-FP-301,1,15.2,0.2,UPI,Refunded,4.9,35
+RCP-20529,"Jun 09, 2025",Hyderabad,South,POS-04,Weekend-Peak,Fresh Produce,POS-FP-302,1,35.93,5%,,settled,4.5,50
+RCP-20815,"May 05, 2025",Mumbai,West,POS-01,Morning,Home Goods,POS-HG-402,1,68.58,0.0,UPI,Voided,4.6,
+RCP-20944,"Apr 05, 2025",Delhi,North,POS-08, MORNING ,Personal Care,POS-PC-501,4,$24.00,-0.1,Debit Card,Settled,4.4,20
+RCP-20790,"Jan 01, 2025",Pune,West,POS-05,Evening,Personal Care,POS-PC-501,1,24.97,0.0,Store Wallet,Settled,4.0,50
+RCP-21169,2025-09-14,Hyderabad,South,POS-07,weekend-peak,Apparel,POS-AP-201,1,50.18,0.0,cash,Settled,4.7,20
+RCP-20777,"Nov 23, 2025",Pune,West,POS-04,Afternoon,Apparel,POS-AP-201,4,48.42,0.1,Debit Card,settled,3.9,75
+RCP-21140,24/01/2025,Delhi,North,POS-05,Afternoon,Fresh Produce,POS-FP-302,1,36.93,0.1,UPI,Settled,4.0,50
+RCP-20762,2025-07-17,Mumbai,West,POS-08,Evening,Home Goods,POS-HG-402,8,71.26,0.25,Debit Card,settled,4.0,50
+RCP-20226,,Delhi,North,POS-08,Evening,Electronics,POS-EL-104,1,238.69,0.0,Credit Card,settled,3.1,130
+RCP-20347,"Jan 17, 2025", hyderabad ,,,Weekend-Peak,Apparel,POS-AP-204,1,112.28,0.0,UPI,settled,3.7,130
+RCP-20107,"Nov 16, 2025",MUMBAI,West,POS-03,Evening,Personal Care,POS-PC-503,4,17.54,,Credit Card,settled,3.1,75
+RCP-20780,2025-12-31,Pune,West,POS-06, MORNING ,Personal Care,POS-PC-503,2,$17.63,0.05,UPI,Settled,4.1,50
+RCP-20010,2025-10-24, mumbai ,West,POS-02,Morning,Home Goods,POS-HG-403,1,201.97,0.1,Store Wallet,Settled,,50
+RCP-20181,09/12/2025,Mumbai,West,POS-03,Evening, Fresh Produce,POS-FP-301,1,14.43,0.15,Cash,Refunded,4.3,-15
+RCP-21019,2025-13-45, PUNE ,,POS-07,Evening,Personal care,POS-PC-501,1,24.24,-0.1,Credit Card,settled,3.8,100
+RCP-20307,2025-11-01,Mumabi,West,POS-02,Morning,Home Goods,POS-HG-403,2,192.18,0.1,UPI,Settled,4.4,35
+RCP-20753,17/04/2025,Mumbai,West,POS-05,Evening,Apparel,POS-AP-204,1,115.2,99,UPI,REFUNDED,4.3,35 sec
+RCP-20976,2025-07-16,Hyderabad,South, POS-06 ,Afternoon,Fresh Produce,POS-FP-301,1,14.27,0.1,Cash,Settled,3.8,50
+RCP-20879,2025-07-17,Mumbai,West,POS-02,Evening,Home Goods,POS-HG-403,3,200.82,0.1,UPI,Settled,,50
+RCP-20723,2025-07-17,NEW DELHI,,POS-04,Weekend-Peak,Apparel,POS-AP-203,1,32.63,0.1,credit card,Settled,3.8,50
+RCP-20172,2025-09-23,Mumbai,,POS-04,Afternoon,Fresh Produce,POS-FP-301,2,14.85,0.05, UPI ,Settled,3.9,50
+RCP-20942,02/03/2025,Bengaluru,South,POS-01,Morning,personal care,POS-PC-501,2,22.86,0.2,UPI,Settled,-1.0,100
+RCP-20205,2025/08/03,Pune,,POS-08,Evening,Personal Care,POS-PC-502,5,57.99,0.2,upi,settled,4.7,20
+RCP-21020,2025/05/20,delhi,North, POS-08 ,EVENING,Fresh Produce,POS-FP-303,2,9.52,0.0,UPI,REFUNDED,4.0,20
+RCP-21109,"Nov 20, 2025",pune,West,POS-08,EVENING,Home Goods,POS-HG-403,1,187.84,99,UPI,Settled,4.1,50
+RCP-20953,2025-03-19, PUNE ,West, POS-03 ,Morning,Fresh Produce,POS-FP-302,3,36.13,99,Credit Card,Settled,4.8,50
+RCP-20608,2025-02-01,Mumbai,,POS-07,Morning,Apparel,POS-AP-204,1,113.63,0.05,Debit Card,SETTLED,3.5,50 sec
+RCP-20418,2025-07-07,Bengaluru,South,POS-04,Morning,Fresh Produce,POS-FP-301,1,14.7,,UPI,Settled,,50
+RCP-20867,"Jul 28, 2025",Bengaluru,South,,Afternoon,APPAREL,POS-AP-203,5,,0.0,CREDIT CARD,settled,4.2,20
+RCP-20947,2025-12-19,Pune,,POS-04,Afternoon,personal care,POS-PC-502,1,59.26,0.0,upi,Settled,3.6,210
+RCP-20756,2025-02-15,Pune,West,POS-04,Afternoon,Apparel,POS-AP-202,1,82.02,0.15,Credit Card,Refunded,5.0,20
+RCP-20496,01/12/2025,Mumbai,West,POS-05,Afternoon,Electronics,POS-EL-103,4,114.38,150,UPI,refunded,4.0,75
+RCP-20993,2025-11-10,Bengaluru,South, POS-04 ,Weekend-Peak,Fresh Produce,POS-FP-303,1,9.76,,Store Wallet,Settled,4.9,35
+RCP-20009,2025-03-21,Bengaluru,South,POS-04,Morning,Home Goods ,POS-HG-402,2,68.82,0.05,Credit Card,refunded,4.1,75
+RCP-20614,2025-04-30,Hyderabad,South, POS-01 ,Weekend-Peak,Home Goods,POS-HG-401,2,135.61,0.05,Credit Card,HOLD,4.7,20
+RCP-20720,2025-11-04,Mumbai,,POS-05,Evening,Apparel,POS-AP-202,2,82.33,0.0,Store Wallet,Settled,3.9,50
+RCP-20883,,Hyderabad,South,POS-08,Weekend-Peak,Apparel,POS-AP-201,2,50.2,, UPI ,Settled,4.2,50
+RCP-20367,,Mumbai,West,POS-05,Afternoon,Personal Care,POS-PC-502,5,$57.29,0.0,UPI,Voided,0.0,75
+RCP-20335,2025-03-20,Bengaluru,South, POS-04 ,Afternoon,Personal Care,POS-PC-501,2,24.2,0.05,Credit Card,settled,3.9,130
+RCP-21105,2025-06-23,Bengaluru,South,POS-02,Morning,Electronics,POS-EL-104,2,225.26,0.0,Cash,Hold,4.4,50
+RCP-20241,2025/05/25,Mumbai,West,POS-08,Evening,Personal Care,POS-PC-503,6,18.0,0.0,Credit Card,Hold,,35
+RCP-21141,2025/04/02, PUNE ,West,POS-02,afternoon,Personal Care,POS-PC-503,1,17.69,15%,Credit Card,Settled,5.0,35
+RCP-21094,"Dec 25, 2025",Delhi,North,POS-07,,Home Goods,POS-HG-403,8, 189.95 ,0.0,Credit Card,Settled,3.7,165 sec
+RCP-20217,"Jan 22, 2025",Hyderabad,South,POS-03,evening,Electronics,POS-EL-103,2,112.14,0.0,UPI,voided,3.4,165 sec
+RCP-21170,"Apr 29, 2025",Bengaluru,South,POS-08,Afternoon ,Fresh Produce,POS-FP-302,3,35.66,15,UPI,Settled,2.9,165 sec
+RCP-20846,2025-08-30,Bengaluru,South, POS-02 ,Morning,apparel,POS-AP-204,1,110.12,0.2,UPI,Settled,3.6,75
+RCP-20671,2025-07-06,Hyderabad,South,POS-06,evening,Electronics,POS-EL-102,2,851.84,0.1,UPI,Settled,5.0,20
+RCP-20024,2025-01-02,Pune,West,POS-01, MORNING ,Home Goods,POS-HG-401,2,134.88,0.05,Credit Card,VOIDED,3.1,75
+RCP-20292,2025-05-29,Bengaluru,,POS-02,Morning,Electronics,POS-EL-104,2,236.55,20%,Wallet,Settled,,50
+RCP-21097,2025-05-28,Mumbai,West,,Afternoon,Apparel,POS-AP-204,3,111.46,0.1,Cash,Settled,4.5,75
+RCP-20124,2025/08/11,Bangalore,South,POS-05,evening,Fresh Produce,POS-FP-302,1,35.78,0.1,CREDIT CARD,settled,4.0,20
+RCP-20726,2025-12-25,Bangalore,South,POS-02,Morning,Fresh Produce,POS-FP-303,1,9.39,0.1,UPI,settled,3.6,75
+RCP-20143,09/10/2025, PUNE ,West,POS-06,Afternoon,Personal Care,POS-PC-502,3,58.09,0.0,Credit Card,Settled,4.7,20
+RCP-21027,13/01/2025,Delhi,North,POS-03,afternoon,Apparel,POS-AP-201,1,$49.58,0.0,,Settled,4.6,35
+RCP-20611,"Jun 21, 2025",Bengaluru,South,POS-08,EVENING,Home Goods,POS-HG-403,4,187.01,0.0,Debit Card,Settled,4.6,20
+RCP-21004,"Jan 14, 2025",Pune,West,POS-02,afternoon,Apparel ,POS-AP-204,1,105.04,0.1,Credit Card,Settled,4.6,100
+RCP-20109,2025/04/07, mumbai ,West,POS-02,Morning,Apparel,POS-AP-201,10,$50.32,0.0,Store Wallet,Settled,3.8,100
+RCP-20440,2025-01-17,Mumbai,West,POS-08,Weekend-Peak,Apparel,POS-AP-201,1,49.6,0.0,UPI,Settled,4.8,20
+RCP-20821,"Jan 12, 2025",Delhi,North,POS-08,Weekend-Peak,Electronics,POS-EL-101,6, 405.78 ,0.15,UPI,Settled,4.4,20
+RCP-20913,2025-06-22,Delhi,North,POS-08,Evening,Electronics,POS-EL-101,2,415.72,0.05,UPI,settled,4.6,75
+RCP-20469,2025/03/31,Delhi,North,POS-02,Evening,Fresh Produce,POS-FP-302,1,35.33,150,Debit Card,REFUNDED,4.6,50
+RCP-20871,2025/07/26,Mumabi,West,POS-08,Afternoon,Personal Care,POS-PC-502,4,55.23,10%,Debit Card,Settled,6.5,20
+RCP-20722,2025-04-29,Hyderabad,South,POS-07,weekend-peak,APPAREL,POS-AP-202,3,82.65,0.0,Credit Card,Settled,3.7,50
+RCP-20921,2025-05-29,Bangalore,South,POS-01,Weekend-Peak,Fresh Produce,POS-FP-303,1,9.53,0.1,Credit Card,settled,4.7,20
+RCP-20282,"Feb 25, 2025",Bangalore,South,POS-08,Weekend-Peak,Personal care,POS-PC-501,2,24.2,0.0,UPI,Settled,4.6,20
+RCP-20319,27/01/2025,Bengaluru,South,POS-08,Evening,Electronics,POS-EL-104,1, 246.59 ,, UPI ,voided,4.0,50
+RCP-20414,2025-03-29,Delhi,North,POS-06,Afternoon,Fresh Produce,POS-FP-302,4,34.72,0.2,Store Wallet,Settled,3.8,20
+RCP-20919,15/07/2025,Hyderabad,South,POS-07,EVENING,apparel,POS-AP-204,4,$110.58,0.05,Debit Card,Refunded,-1.0,35
+RCP-20748,"Feb 27, 2025",Delhi,North,POS-01,Afternoon ,Home Goods,POS-HG-402,1,$67.96,0.05,CASH,SETTLED,4.7,50
+RCP-20390,29/01/2025, mumbai ,West,POS-05,morning,Fresh Produce,POS-FP-301,4,15.17,0.1,UPI,settled,5.0,50
+RCP-20336,2025-02-21,Bengaluru,South, POS-05 ,evening,Personal Care,POS-PC-503,2,$18.27,0.2,Credit Card,Settled,4.3,50
+RCP-20599,"Mar 15, 2025",Bengaluru,South,POS-04,Afternoon,Apparel,POS-AP-202,3,$83.63,0.2,Cash,Settled,3.6,75
+RCP-20188,2025-05-22,Hyderabad,South,POS-04,Afternoon,Apparel,POS-AP-204,2,$110.79,0.05,upi,Settled,4.3,50
+RCP-20192,2025-01-29,Bengaluru,South,POS-08,Evening,Apparel,POS-AP-202,1,82.91,0.15,UPI,Settled,5.0,20
+RCP-20501,2025-03-19,Pune,West, POS-06 ,Weekend-Peak,Home Goods ,POS-HG-402,2,66.27,,Store Wallet,Settled,5.0,50
+RCP-20266,2025-05-11,Delhi,,POS-02,Afternoon,Electronics,POS-EL-101,5,431.76,0.05,Debit Card,hold,3.6,210
+RCP-20100,07/10/2025,New Delhi,,POS-08,Afternoon,Electronics,POS-EL-103,10, 116.46 ,,Debit Card,Settled,4.4,50
+RCP-21093,2025-10-18,Mumbai,West, POS-01 ,Morning, Electronics ,POS-EL-104,1,237.53,0.0,UPI,Settled,4.3,
+RCP-20417,,Pune,West,,Evening, Electronics ,POS-EL-104,5,243.31,15,UPI,settled,4.6,35
+RCP-20436,2025-12-27,pune,West,POS-04,Morning,Home Goods,POS-HG-403,5,194.4,0.15,Credit Card,Settled,4.3,35
+RCP-20187,2025-03-03,Delhi,North,POS-02,Weekend-Peak,Electronics,POS-EL-102,3,833.73,5%,UPI,Settled,3.9,75
+RCP-20724,2025-03-29,Mumbai,West, POS-08 ,Morning,Apparel,POS-AP-202,1,,,UPI,refunded,,35
+RCP-20377,2025-11-08,Bengaluru,South, POS-02 ,Afternoon ,ELECTRONICS,POS-EL-102,3,840.28,0.0,UPI,Voided,,75
+RCP-20511,2025-09-07,Pune,West,POS-03,Weekend-Peak,Electronics,POS-EL-103,2,111.64,0.15,Debit Card,Settled,3.4,165
+RCP-21079,2025-12-06, hyderabad ,South,POS-07,Evening,Fresh Produce,POS-FP-302,3,35.74,0.0,UPI,settled,4.4,50
+RCP-20424,01/03/2025,Pune,West,POS-07,,Personal Care,POS-PC-502,5,57.66,0.0,Credit Card,Settled,4.2,130
+RCP-20769,30/09/2025,Mumbai,West,POS-03,morning,ELECTRONICS,POS-EL-103,6,118.42,0.05,Credit Card,SETTLED,3.5,100
+RCP-21050,"Jan 14, 2025",Delhi,North,POS-05,Afternoon,Home Goods,POS-HG-401,8,129.66,0.2,UPI,Settled,4.2,75
+RCP-21179,2025-07-29,Mumbai,West,POS-04,Morning,Apparel,POS-AP-204,1, 106.75 ,0.0,Cash,Refunded,4.2,35
+RCP-20300,2025-03-10,Mumbai,West,POS-04,Weekend-Peak,apparel,POS-AP-201,1,$46.04,0.2,UPI,settled,5.0,20
+RCP-20881,2025-12-05,Delhi,North,POS-01,Weekend-Peak,fresh produce,POS-FP-301,10,14.99,0.0,Cash,Refunded,4.9,
+RCP-20105,2025-09-19, PUNE ,West,POS-07,Morning,ELECTRONICS,POS-EL-102,1,,0.1,Debit Card,settled,4.6,20
+RCP-20793,12/10/2025,Mumbai,West, POS-08 ,Weekend-Peak,Apparel,POS-AP-202,2,84.86,0.05,Store Wallet,settled,5.0,20
+RCP-21059,"Apr 23, 2025",pune,West,POS-08,Morning,Home Goods,POS-HG-403,1, 201.36 ,,UPI,SETTLED,4.0,35
+RCP-20162,04/01/2025,Bengaluru,South,POS-07,Morning,Electronics,POS-EL-104,1,233.49,0.05,Cash,Settled,3.5,165
+RCP-20606,2025-09-27,Delhi,North,POS-01, MORNING ,Home goods,POS-HG-402,1,66.31,0.05,UPI,Refunded,4.0,50
+RCP-20684,20/02/2025,Delhi,North,POS-01,Morning,Fresh Produce,POS-FP-301,1,14.46,0.15,Cash,Hold,4.5,50
+RCP-20911,26/08/2025,Pune,West,POS-01,Afternoon,Apparel,POS-AP-201,two,48.1,5,,Settled,4.5,35 sec
+RCP-20577,2025-11-15,Hyderabad,South,POS-07,Evening,Electronics,POS-EL-102,3,$890.28,0.1,Credit Card,Refunded,4.6,75
+RCP-20936,2025-11-14,Mumbai,West,POS-01,Afternoon,Apparel,POS-AP-202,1,-83.61,0.0,Cash,Settled,4.3,35
+RCP-20990,12/09/2025,Bengaluru,South,POS-04,Weekend-Peak,Personal care,POS-PC-503,1,18.28,0.0,Store Wallet,Settled,4.7,20
+RCP-21131,"Apr 08, 2025",Delhi,North,POS-07,Evening,Personal Care,POS-PC-502,three,56.28,15%,Debit Card,settled,3.1,130
+RCP-20199,2025-11-09,Hyderabad,South,POS-02,morning,Fresh Produce,POS-FP-303,2,9.61,0.0,UPI,Settled,,50
+RCP-20903,2025-11-26,Delhi,North,POS-01,Morning,APPAREL,POS-AP-203,3,$30.88,0.1,Cash,Settled,3.3,165
+RCP-20413,18/12/2025,Bengaluru,South,POS-06,Evening,Home Goods,POS-HG-403,4,188.94,,Credit Card,Voided,3.9,50
+RCP-20492,12/12/2025,Mumbai,West,,,Home Goods,POS-HG-403,3,200.84,,,Settled,3.7,50
+RCP-20175,2025-08-12,Mumbai,West, POS-01 ,Morning,Apparel,POS-AP-203,1,32.03,0.1,CC,Settled,,35
+RCP-21111,2025-12-20,HYDERABAD,South,POS-02,Afternoon,Apparel,POS-AP-202,3,79.33,0.1,UPI,Settled,4.5,50
+RCP-20735,2025-11-27,Bengaluru,South,POS-02,Morning,Personal Care,POS-PC-503,1,17.63,0.1,UPI,Settled,4.6,50
+RCP-20760,2025-10-21,Mumbai,West,POS-07,Weekend-Peak,Fresh Produce,POS-FP-303,2,9.06,0.2,Credit Card,Voided,4.4,50
+RCP-20269,2025-08-23,delhi,North,POS-01,Evening,Fresh Produce,POS-FP-302,1,37.57,0.0,Credit Card,settled,3.9,100
+RCP-20229,2025-10-14,Bengaluru,South,POS-03,Evening,Fresh Produce,POS-FP-303,1,$9.25,0.2,Store Wallet,Settled,3.9,35
+RCP-20642,2025-11-18,Bengaluru,South,POS-01, WEEKEND-PEAK,Electronics,POS-EL-104,3,236.87,0.05,Credit Card,Settled,4.1,130
+RCP-21196,2025/01/14,Pune,West, POS-04 ,Morning,Home Goods,POS-HG-402,2,,0.1,UPI,settled,2.4,210
+RCP-21039,2025-12-28, mumbai ,West,POS-07,Morning,Personal Care,POS-PC-503,1,17.94,0.15,Credit Card,Settled,4.6,50
+RCP-21036,2025-12-13,Mumbai,West,POS-06,Afternoon,Personal care,POS-PC-501,1,23.35,0.05,UPI,Settled,4.4,75
+RCP-20915,05/02/2025,Bengaluru,South,POS-05,Weekend-Peak,Apparel,POS-AP-201,0,46.46,0.15,Credit Card,Settled,4.7,75
+RCP-20779,2025-06-22,Mumbai,West,POS-06,Weekend-Peak,Apparel,POS-AP-203,1,30.98,0.1,UPI,Refunded,4.1,75 sec
+RCP-20926,2025-06-02,delhi,North,POS-01,Evening,Apparel,POS-AP-202,3,78.85,0.0,UPI,SETTLED,3.9,
+RCP-20206,2025/12/10,Bengaluru,South,POS-05,Weekend-Peak,personal care,POS-PC-501,3,23.21,150,Credit Card,Settled,4.9,35
+RCP-20904,07/09/2025,Bengaluru,South,POS-08,Morning,Electronics,POS-EL-103,8,113.4,15,Credit Card,settled,4.7,35
+RCP-20404,2025-10-02,Bangalore,South, POS-03 ,Morning, Electronics ,POS-EL-102,2,859.98,0.1,Debit Card,Settled,3.7,50
+RCP-20131,2025-04-21,Mumbai,West, POS-05 ,Morning,Apparel,POS-AP-202,2,83.04,0.0, UPI ,refunded,4.3,50
+RCP-20776,2025-03-12,Pune,West,POS-04,weekend-peak,Home Goods,POS-HG-403,1,197.32,0.15,UPI,Refunded,,50
+RCP-20446,2025-09-28, PUNE ,West,POS-06,Afternoon,Fresh Produce,POS-FP-302,1,-35.16,0.0,UPI,Settled,4.0,35 sec
+RCP-20574,2025-05-01,Pune,West,POS-06,Afternoon,Electronics,POS-EL-102,4,841.8,0.15,,Settled,,35
+RCP-20626,13/12/2025,Bengaluru,South,POS-01,Weekend-Peak,Apparel,POS-AP-201,5,49.68,0.1,Debit Card,Settled,4.6,35
+RCP-20627,2025-04-05,Mumbai,West, POS-04 , MORNING ,Electronics,POS-EL-102,4,835.51,10%,Debit Card,Settled,3.8,165
+RCP-20938,2025-04-01,Bengaluru,South,POS-07,Weekend-Peak,Personal Care,POS-PC-503,3,16.67,,UPI,Settled,,75
+RCP-20342,14/06/2025,NEW DELHI,North,POS-02,Evening,Home Goods,POS-HG-401,3, 130.30 ,,UPI,settled,0.0,100
+RCP-20835,24/05/2025,Mumbai,West,POS-08,Weekend-Peak,FRESH PRODUCE,POS-FP-302,1,35.69,0.0,Cash,Settled,4.3,35
+RCP-20456,2025-08-09,MUMBAI,West,POS-07,,Apparel,POS-AP-201,2,47.91,0.25,Debit Card,Settled,4.4,50
+RCP-20553,2025-04-25,Hyderabad,South,POS-03,Afternoon,electronics,POS-EL-102,2,840.65,0.0,Cash,settled,4.7,50
+RCP-20156,2025-07-20, PUNE ,West,POS-05,,ELECTRONICS,POS-EL-103,3,120.23,0.05,Credit Card,Settled,7.5,165
+RCP-20518,2025-08-17, PUNE ,West,POS-07,Morning,Home Goods,POS-HG-402,3,,0.05,Debit Card,Hold,3.7,100
+RCP-21091,"Oct 29, 2025",Delhi,North,POS-05,Afternoon,Apparel ,POS-AP-204,2,108.56,0.0,debit card,settled,3.8,130
+RCP-20960,2025-07-17,Delhi,North,POS-08, WEEKEND-PEAK,fresh produce,POS-FP-303,3,9.13,0.1,Store Wallet,Hold,4.2,50
+RCP-20309,22/06/2025,Bengaluru,, POS-06 ,Afternoon,Fresh Produce,POS-FP-302,5,37.34,0.0,Debit Card,SETTLED,,100
+RCP-20535,2025-10-27,Delhi,North,POS-05,Evening,Personal Care,POS-PC-501,3,23.11,0.0,credit card,Settled,4.9,20
+RCP-21005,11/03/2025,Delhi,North, POS-03 , MORNING ,Home Goods,POS-HG-402,2,65.44,0.0,UPI,Refunded,3.4,130
+RCP-20768,2025-01-25,Pune,West,POS-05,,Apparel,POS-AP-202,2,81.66,0.0,Store Wallet,SETTLED,4.8,50
+RCP-20155,2025-01-16,Pune,West,POS-04,afternoon,Apparel,POS-AP-202,500,$81.37,25%,UPI,Settled,5.0,20
+RCP-20095,2025-05-26,Bengaluru,South,POS-04,Evening,Home Goods,POS-HG-403,3,187.4,0.05,UPI,Settled,4.6,50
+RCP-20580,10/08/2025,Mumabi,,POS-01,Evening,personal care,POS-PC-502,2,56.03,0.0,UPI,settled,4.9,75
+RCP-21001,"Oct 23, 2025", mumbai ,West,POS-08,Afternoon,Apparel ,POS-AP-201,1,48.77,0.05,UPI,settled,3.6,130
+RCP-20149,2025-01-22, mumbai ,West,POS-05,Afternoon,Fresh Produce,POS-FP-301,4,-13.9,0.15,Cash,Settled,4.1,
+RCP-21043,2025-05-22,Mumbai,West,POS-05,Evening,Home Goods,POS-HG-401,1,131.94,0.05,Store Wallet,Settled,4.6,100
+RCP-20920,"May 09, 2025",bengaluru,South,POS-07,Morning,Personal Care,POS-PC-502,1,55.13,15,Store Wallet,REFUNDED,4.5,75
+RCP-20449,2025/09/19,Bengaluru,South,POS-01,Evening,Apparel,POS-AP-204,2,110.06,0.05,Credit Card,settled,4.6,
+RCP-20700,14/01/2025,pune,West,POS-06, WEEKEND-PEAK,Apparel,POS-AP-202,1,85.99,0.2,Debit Card,Settled,4.1,75
+RCP-20523,2025/05/02,Pune,West,POS-07,Afternoon,Home Goods ,POS-HG-402,1,69.19,10,Debit Card,Refunded,4.8,35
+RCP-20660,2025-05-20,Bengaluru,South,POS-01,Evening,Fresh Produce,POS-FP-301,8,14.62,0.15,Credit Card,Settled,4.2,165
+RCP-21126,2025-07-09,Hyderabad,South,POS-04,Morning,FRESH PRODUCE,POS-FP-302,8,35.01,0.05,UPI,VOIDED,3.6,50
+RCP-20792,,Bengaluru,,POS-02,Afternoon,Apparel,POS-AP-201,1,46.39,0.0,UPI,Settled,,50
+RCP-21010,16/10/2025,Hyderabad,South,POS-01,Evening, Fresh Produce,POS-FP-303,1,9.45,0.0,Credit Card,SETTLED,4.9,35
+RCP-20214,2025-05-16, mumbai ,West,POS-08,Morning,fresh produce,POS-FP-301,1,14.66,0.0,CASH,settled,4.0,35
+RCP-20927,2025-02-11,Bengaluru,South,POS-08,Afternoon ,Apparel,POS-AP-204,6,109.22,0.0,Cash,settled,0.0,20
+RCP-20203,2025/02/28, PUNE ,West, POS-05 ,EVENING,Electronics,POS-EL-102,2,820.56,0.1,CC,Settled,,35
+RCP-20695,2025-11-29,Pune,,POS-04,afternoon,Fresh Produce,POS-FP-302,500,37.12,0.2,Store Wallet,Settled,5.0,20
+RCP-20114,2025-10-07,Mumbai,West,POS-03,,Apparel,POS-AP-202,6,79.69,0.15,Cash,Settled,4.0,100
+RCP-20939,2025-08-14,Mumabi,West,POS-05,weekend-peak,Apparel,POS-AP-204,3,105.68,0.1,Credit Card,Settled,4.3,130
+RCP-20915,05/02/2025,Bengaluru,South,POS-05,Weekend-Peak,Apparel,POS-AP-201,0,46.46,0.15,Credit Card,Settled,4.7,75
+RCP-20028,2025-11-06,Bengaluru,,POS-02,Weekend-Peak,Fresh Produce,POS-FP-302,5,$35.23,0.0,Store Wallet,Settled,5.0,75
+RCP-21160,12/07/2025,Hyderabad,South,POS-06,Evening,Fresh Produce,POS-FP-303,2,9.81,0.1,Cash,Settled,4.8,50
+RCP-20507,"Dec 10, 2025",Pune,West,POS-08,Evening,Electronics,POS-EL-104,1,235.15,0.05,Credit Card,Settled,4.4,20
+RCP-20869,"Dec 19, 2025", mumbai ,West,POS-07,Weekend-Peak,ELECTRONICS,POS-EL-101,-2,415.04,0.1,UPI,Settled,5.0,20
+RCP-20738,2025-07-21,Hyderabad,South, POS-07 ,Afternoon,Apparel,POS-AP-204,4,106.07,0.15,DC,Settled,3.4,100
+RCP-20995,28/04/2025,Mumabi,West,POS-05,Evening,Personal Care,POS-PC-503,1,16.82,,Credit Card,Settled,5.0,35
+RCP-20568,2025-02-10,Hyderabad,South,POS-05,weekend-peak,Fresh Produce,POS-FP-303,3,$9.40,0.0,Debit Card,Settled,4.7,75
+RCP-20973,2025-08-08,New Delhi,North,POS-05,weekend-peak,Apparel,POS-AP-203,1,33.57,0.0, UPI ,Settled,4.9,35
+RCP-20791,2025-09-18,Delhi,,POS-07,Afternoon,Personal Care,POS-PC-501,2,24.58,,UPI,Settled,2.6,210
+RCP-20371,2025-01-02,pune,West,POS-02,Weekend-Peak,APPAREL,POS-AP-201,1,49.9,0.0,Debit Card,SETTLED,4.2,35
+RCP-20434,2025-07-04,Hyderabad,South,POS-01,Weekend-Peak,Fresh Produce,POS-FP-301,1,15.14,,,hold,4.0,
+RCP-20681,2025-02-18,Delhi,North,POS-06,EVENING,Personal Care,POS-PC-501,3,25.16,15%,UPI,SETTLED,5.0,20
+RCP-20168,2025-09-19,Mumbai,West,POS-05,Evening,Apparel,POS-AP-203,5,30.42,0.05,Debit Card,Settled,4.7,20
+RCP-20728,2025-08-16,Delhi,North,POS-01,Afternoon ,Personal Care,POS-PC-503,1,17.96,0.0,Debit Card,Settled,5.0,20
+RCP-20524,2025-10-02, mumbai ,West,POS-07,Evening,Electronics,POS-EL-102,1,868.38,0.0,debit card,Settled,3.8,100
+RCP-20389,2025-02-21,Pune,West,POS-02,afternoon,Fresh Produce,POS-FP-303,1,9.5,0.1,UPI,Settled,4.6,50
+RCP-20228,2025-04-02,Hyderabad,South,POS-06,Afternoon,Home Goods,POS-HG-401,1,$137.00,,CREDIT CARD,Refunded,3.8,35
+RCP-20462,02/01/2025,Hyderabad,South,POS-08,Evening,Fresh Produce,POS-FP-301,2,14.59,0.2,UPI,Settled,3.3,165
+RCP-21008,2025/05/12,Pune,West, POS-02 ,Afternoon,Fresh Produce,POS-FP-301,2,14.2,0.0,UPI,Settled,7.5,130
+RCP-21152,2025-04-23,Pune,,POS-02,Weekend-Peak,Fresh Produce,POS-FP-302,2,34.75,150,Debit Card,Settled,4.3,-15
+RCP-20426,2025-02-22,Pune,West, POS-05 ,Afternoon,Personal Care,POS-PC-502,6,60.39,0.0,Store Wallet,Settled,4.9,20
+RCP-20619,11/08/2025,New Delhi,North, POS-08 ,Evening,Electronics,POS-EL-104,1,$224.15,0.15,Credit Card,Settled,4.7,50
+RCP-21164,05/11/2025,Pune,West,POS-03,Afternoon,Home Goods,POS-HG-403,1,192.61,0.15,UPI,settled,4.4,35
+RCP-21090,2025-11-26,MUMBAI,West, POS-03 ,Evening,Fresh Produce,POS-FP-301,4,14.1,0.05,UPI,settled,3.3,130
+RCP-20289,"Jun 20, 2025",Hyderabad,South,, MORNING ,Electronics,POS-EL-103,6,113.07,0.15,Debit Card,settled,3.8,50
+RCP-20978,,Mumbai,,POS-03,Morning,Personal Care,POS-PC-501,6,24.41,0.1,Credit Card,Settled,3.7,165
+RCP-20295,23/02/2025,Bengaluru,South,POS-03,Evening,Home Goods,POS-HG-403,1,199.06,0.0,UPI,Settled,4.7,75
+RCP-20557,2025-10-23,Delhi,North, POS-07 ,Evening,Apparel,POS-AP-204,4,110.44,, UPI ,Settled,,75
+RCP-20910,27/08/2025,Delhi,North,POS-07,afternoon,Apparel,POS-AP-202,2,$79.96,0.0,CREDIT CARD,Settled,4.5,50
+RCP-20369,2025-10-05,Mumabi,West,POS-08,Evening,Fresh Produce,POS-FP-302,0,36.5,0.0,Cash,Refunded,4.1,100
+RCP-21044,2025-05-22,Bengaluru,South,POS-04,Morning,Fresh Produce,POS-FP-301,1,14.69,,UPI,Settled,4.3,75
+RCP-20085,2025-04-19,Mumbai,West,POS-03,Afternoon ,ELECTRONICS,POS-EL-101,2,$409.10,0.0,upi,Settled,3.0,210
+RCP-20537,2025-05-03,Bengaluru,South,POS-08,Morning,Personal Care,POS-PC-503,2,17.19,0.15,CREDIT CARD,Settled,4.3,50
+RCP-20935,2025-04-23,Hyderabad,South,POS-07,Morning,Home Goods,POS-HG-401,6, 137.58 ,0.15,Store Wallet,Settled,4.6,50
+RCP-20859,2025-06-28,delhi,North,POS-03,Weekend-Peak,Personal Care,POS-PC-502,3,55.21,0.0,store wallet,Settled,5.0,35
+RCP-21116,29/03/2025,Hyderabad,South,POS-07,Evening,Apparel,POS-AP-202,10,79.2,15,UPI,Refunded,4.9,75
+RCP-20090,2025-09-30,Pune,West,POS-02,Afternoon ,Apparel,POS-AP-202,5,81.66,0.05,Credit Card,Settled,4.6,35
+RCP-20364,17/11/2025,bengaluru,South,POS-08,Evening,Home Goods,POS-HG-401,3,141.16,99,Debit Card,Settled,3.5,130
+RCP-20197,"Jun 22, 2025",Mumbai,,,EVENING,Apparel,POS-AP-201,3,46.09,0.05,Credit Card,Settled,4.1,75
+RCP-20257,2025-11-23,Bangalore,South,POS-03,Morning,Electronics,POS-EL-103,2,113.48,150,UPI,Settled,4.8,35
+RCP-20084,06/08/2025,Pune,West,POS-08,Morning,Fresh Produce,POS-FP-302,2,36.32,-0.1,Store Wallet,settled,4.7,100
+RCP-20259,27/04/2025,Delhi,,,Morning,APPAREL,POS-AP-201,3,47.95,0.15,UPI,Settled,4.6,50
+RCP-20235,17/09/2025, mumbai ,West,POS-08,Weekend-Peak,Fresh Produce,POS-FP-301,4,14.44,0.1,Credit Card,settled,4.8,50
+RCP-20689,2025-02-22,Delhi,,,Evening,Home Goods,POS-HG-403,10,197.22,0.25,Debit Card,SETTLED,4.3,35
+RCP-20731,2025/10/20,Mumbai,West,POS-03,Afternoon ,Electronics,POS-EL-103,1,,0.0,UPI,settled,4.1,50
+RCP-20474,"Feb 17, 2025",Delhi,North,POS-08,Afternoon,Home Goods,POS-HG-402,8,70.4,0.1,UPI,Settled,3.7,75
+RCP-20651,"Apr 03, 2025",Bengaluru,South,POS-01,Evening,Home goods,POS-HG-401,2,134.02,0.0,CASH,Settled,3.7,130
+RCP-20918,25/04/2025,Bengaluru,South,POS-06,Evening,Electronics,POS-EL-104,2,233.3,0.0,UPI,Settled,4.4,
+RCP-20707,2025-02-13,Delhi,,POS-04,afternoon,Home Goods,POS-HG-402,5, 69.45 ,0.1,UPI,Settled,5.0,20 sec
+RCP-20933,2025-11-02,Pune,West,POS-06,Evening,Home Goods,POS-HG-401,2,136.88,0.0,Debit Card,Settled,4.5,35
+RCP-20787,2025-12-06,Bengaluru,South,POS-02,Weekend-Peak,Home Goods,POS-HG-403,6,204.39,0.0,Cash,Voided,4.2,20
+RCP-20515,2025-09-04,hyd,South,POS-06,Morning,Apparel ,POS-AP-204,1,,0.0,Debit Card,settled,,35
+RCP-20782,30/09/2025, BANGALORE ,South,POS-03,evening,Apparel,POS-AP-203,10,31.68,,Debit Card,SETTLED,4.6,75
+RCP-20563,2025-04-28,New Delhi,North,,Afternoon,Electronics,POS-EL-104,two,226.89,150,Store Wallet,Refunded,4.8,50
+RCP-20477,2025-08-09,Bengaluru,South,POS-04,Weekend-Peak,Apparel,POS-AP-202,2,84.38,0.05,Cash,SETTLED,,75
+RCP-20690,02/10/2025,Hyderabad,South,POS-07,Morning,Apparel,POS-AP-201,4,46.57,0.05,DC,Hold,4.1,50
+RCP-20040,21/03/2025, mumbai ,,POS-05,Morning,Home Goods,POS-HG-401,2,131.11,0.1,Credit Card,Settled,4.5,
+RCP-20517,2025-04-09,Bengaluru,South,POS-04,Evening,Personal Care,POS-PC-502,1,60.43,-0.1,debit card,Settled,3.4,210
+RCP-20691,2025-09-01,Delhi,North, POS-01 ,Evening,home goods,POS-HG-401,3,138.61,,Debit Card,Settled,3.5,165
+RCP-20435,2025-04-24,Pune,West,,Morning,APPAREL,POS-AP-201,2,46.37,0.05,Store Wallet,Settled,4.6,50
+RCP-20322,2025-07-28,Mumbai,West,POS-07,Morning,Apparel,POS-AP-203,2,30.86,0.0,Wallet,Settled,4.8,50 sec
+RCP-20392,2025-06-12, BANGALORE ,South,POS-06,Afternoon,Fresh Produce,POS-FP-303,three,9.17,0.05,UPI,Settled,4.7,20
+RCP-21200,2025-06-05,Bangalore,South,POS-08,Evening,ELECTRONICS,POS-EL-102,3,820.5,,Credit Card,settled,,100
+RCP-21052,10/06/2025,Delhi,North,,Evening,Personal Care,POS-PC-502,2,58.73,0.0,CREDIT CARD,settled,3.0,210
+RCP-20482,2025/02/26,Delhi,North,,Afternoon ,Apparel,POS-AP-201,2,47.04,20%,UPI,Settled,4.1,75
+RCP-20741,2025-09-22,Mumbai,West,POS-07,Evening,Electronics,POS-EL-102,3,874.02,0.05,Store Wallet,refunded,4.8,50
+RCP-20863,2025-04-30,HYDERABAD,South,POS-01,Afternoon,Electronics,POS-EL-102,4,876.82,0.15,Store Wallet,Settled,,-15
+RCP-20323,2025-12-13,Delhi,North,POS-04,Morning,Electronics,POS-EL-104,2,244.45,0.15, UPI ,Settled,,35
+RCP-21182,2025-04-05,bengaluru,South,POS-02,Evening,ELECTRONICS,POS-EL-101,1,428.56,0.05,debit card,Settled,3.1,210
+RCP-20267,2025-12-26,bengaluru,South,POS-08,Evening,Fresh Produce,POS-FP-303,8,9.27,0.05,Credit Card,settled,,75
+RCP-20800,2025-09-09,Pune,, POS-03 ,Evening,home goods,POS-HG-401,2,138.67,0.0,debit card,settled,4.4,20
+RCP-20767,2025-01-09,Delhi,North,POS-05,Weekend-Peak,Home Goods,POS-HG-401,3,132.28,0.0,Credit Card,SETTLED,5.0,35
+RCP-20065,2025-01-02,Delhi,North, POS-08 ,Morning,Apparel,POS-AP-201,1,$47.21,0.0,Credit Card,Settled,5.0,20
+RCP-20572,2025/04/08,pune,West,POS-07,Weekend-Peak,Home Goods,POS-HG-403,3,191.41,0.0,Credit Card,settled,4.3,100
+RCP-20641,"Jul 30, 2025",Delhi,North,POS-01,evening,Fresh Produce,POS-FP-302,3,35.39,0.15,Cash,Settled,4.3,35
+RCP-20189,, BANGALORE ,South,POS-02,Afternoon,Home Goods,POS-HG-401,10,137.74,0.0,Debit Card,Settled,4.2,50
+RCP-20030,29/04/2025,Delhi,North,POS-06,Evening,Personal Care,POS-PC-501,3,23.76,0.0,Credit Card,hold,4.6,50
+RCP-20763,2025-08-18,Bengaluru,South, POS-07 ,Afternoon,Apparel,POS-AP-204,two,104.77,0.1,UPI,settled,4.9,20
+RCP-21164,05/11/2025,Pune,West,POS-03,Afternoon,Home Goods,POS-HG-403,1,192.61,0.15,UPI,settled,4.4,35
+RCP-20957,16/07/2025,bengaluru,South,POS-04,Evening,Apparel,POS-AP-201,2,47.92,0.0,UPI,settled,3.9,35
+RCP-21082,2025-09-20,Delhi,North,POS-01,Morning,Personal Care,POS-PC-502,2,58.66,0.1,UPI,Settled,,20
+RCP-21181,2025-07-24,Delhi,,POS-07,Afternoon,Apparel,POS-AP-204,1,105.65,0.15,CASH,Settled,3.0,165
+RCP-20558,2025-03-08,Mumbai,West,,morning,Electronics,POS-EL-102,3,829.88,0.05,Store Wallet,Settled,4.3,50
+RCP-20778,2025-01-07,Mumbai,West,,Afternoon ,APPAREL,POS-AP-203,4,32.16,0.25,UPI,Settled,,130
+RCP-20280,2025-09-29,Delhi,North,POS-02,Weekend-Peak,Personal Care,POS-PC-502,2,60.45,0.2,Debit Card,Settled,,210
+RCP-20120,"Jan 19, 2025",Bengaluru,South,POS-03,Afternoon,Fresh Produce,POS-FP-301,2,14.55,0.2,UPI,Settled,3.9,100
+RCP-20873,2025-11-14,Delhi,North,POS-05,Evening,Electronics,POS-EL-103,4,120.15,0.1,Credit Card,settled,4.9,20
+RCP-20531,12/11/2025,Hyderabad,South,POS-07,Afternoon,Apparel,POS-AP-203,3,-32.76,99,upi,Settled,3.3,165
+RCP-20327,2025-03-27,Bengaluru,South,POS-05,,Home Goods,POS-HG-403,3,192.09,0.0, UPI ,Settled,3.2,165
+RCP-20005,2025-05-18,Hyderabad,South,POS-08,Afternoon,ELECTRONICS,POS-EL-103,4,113.79,0.1,Credit Card,Settled,3.7,75
+RCP-20315,2025-07-17,Hyderabad,South,POS-01,Morning,FRESH PRODUCE,POS-FP-302,1,36.98,0.2,UPI,Settled,4.5,50
+RCP-20943,"Mar 04, 2025",Bengaluru,,POS-06,Evening,Apparel ,POS-AP-202,1,-80.59,0.0, UPI ,SETTLED,4.3,50
+RCP-20586,14/07/2025,Hyderabad,South,POS-03,Morning,apparel,POS-AP-203,1,31.7,10%,UPI,settled,4.7,35
+RCP-20070,2025-02-30,Mumbai,West,POS-02,morning,Personal Care,POS-PC-503,8,17.09,0.15,UPI,Settled,4.2,100
+RCP-20573,,Bengaluru,South,POS-03,Weekend-Peak,Apparel,POS-AP-204,1,115.14,0.0,Cash,Settled,4.8,35
+RCP-20207,28/06/2025,MUMBAI,West,POS-05,morning,APPAREL,POS-AP-204,2,111.69,0.0,Credit Card,Settled,3.8,35
+RCP-20765,2025-02-01, BANGALORE ,South,POS-06,Evening,Electronics,POS-EL-102,3,879.6,0.1,Debit Card,Settled,3.8,-15
+RCP-20643,2025-07-18,Mumbai,West,POS-02,Weekend-Peak,Electronics,POS-EL-104,5,230.8,0.25,store wallet,Settled,4.2,100
+RCP-20561,2025-08-21,Delhi,North,POS-01,Afternoon,Apparel,POS-AP-204,2,108.03,-0.1,CREDIT CARD,settled,4.6,100
+RCP-21056,2025-08-13,Pune,West,POS-04,Morning,Personal care,POS-PC-501,2,23.48,0.0,UPI,settled,4.1,75
+RCP-20147,INVALID_DATE,Mumbai,West,POS-07,Afternoon,fresh produce,POS-FP-302,1,34.9,0.0,Cash,Settled,3.6,210
+RCP-20016,19/09/2025,Pune,West,,Evening, Electronics ,POS-EL-101,2,415.88,0.2,UPI,Settled,4.2,35
+RCP-20407,2025-08-01,Mumbai,West,POS-02,Weekend-Peak,APPAREL,POS-AP-204,1,,0.0,Debit Card,settled,4.3,75
+RCP-20530,,Mumbai,West,POS-04,EVENING,Apparel,POS-AP-201,3,46.44,0.0,Cash,Settled,3.8,130
+RCP-20296,2025-12-29,Pune,West,POS-01,Morning,Apparel,POS-AP-204,3,114.55,150,Store Wallet,Settled,3.7,35
+RCP-21107,2025-07-30, PUNE ,,POS-08,Morning,ELECTRONICS,POS-EL-103,1,$116.79,0.0,UPI,refunded,4.9,50
+RCP-20174,"Feb 10, 2025",Bengaluru,South,POS-03,afternoon,Personal Care,POS-PC-503,4,17.34,0.0,store wallet,Settled,5.0,20
+RCP-21013,,Mumbai,West,POS-04,Afternoon,Apparel,POS-AP-203,4,31.04,0.15,UPI,Settled,4.1,75
+RCP-20736,2025-02-18,Bengaluru,South,POS-08,Evening,fresh produce,POS-FP-303,4,$9.83,0.25,Cash,Settled,4.4,50
+RCP-21188,2025-08-21, BANGALORE ,South, POS-02 ,,Fresh Produce,POS-FP-301,2,14.15,0.25,Debit Card,VOIDED,4.8,20
+RCP-21063,2025-03-21,Bengaluru,,POS-03,EVENING,Fresh Produce,POS-FP-303,4,9.59,0.0,UPI,refunded,,20
+RCP-20585,2025-01-02,Pune,West,POS-05,Weekend-Peak,Fresh Produce,POS-FP-302,4,37.64,0.15,CASH,Settled,,50
+RCP-20865,,Hyderabad,South,POS-08,Afternoon,apparel,POS-AP-203,two,32.36,0.1,Debit Card,Settled,5.0,35
+RCP-20970,2025/01/23,Bangalore,South,POS-08,Morning,Apparel,POS-AP-202,1,,-0.1,CREDIT CARD,settled,3.4,165
+RCP-20059,2025-04-22,Delhi,North,POS-03,Weekend-Peak,Personal Care,POS-PC-502,1,59.37,0.15,,Settled,4.3,100
+RCP-20876,2025-06-26,Pune,West,POS-07,EVENING,Home Goods,POS-HG-402,1,65.92,0.1,Credit Card,Settled,4.8,50
+RCP-20273,2025-01-23,delhi,North,POS-06,Afternoon,Personal care,POS-PC-502,2,60.55,,CC,Settled,4.8,20
+RCP-20081,2025/08/17,Mumbai,West,POS-05,Morning,Home goods,POS-HG-402,1,68.45,0.0,Cash,settled,3.9,100 sec
+RCP-21037,2025/01/20,Mumbai,,POS-01,Weekend-Peak,Fresh Produce,POS-FP-302,1,35.16,0.2,Credit Card,Settled,4.4,100
+RCP-20249,2025-06-11,Mumbai,West,POS-05,Afternoon,Personal Care,POS-PC-501,6,24.54,0.05,Credit Card,Settled,4.2,100
+RCP-21183,2025-12-31,Delhi,North,POS-02,Morning,Electronics,POS-EL-104,3,231.99,0.1,Cash,Settled,4.6,20
+RCP-20234,2025-07-15,hyd,South,POS-06,Afternoon,Fresh Produce,POS-FP-303,1,9.1,0.1,Credit Card,SETTLED,4.7,35
+RCP-21176,2025-06-15,Delhi,North,POS-04,Evening,APPAREL,POS-AP-201,1, 49.39 ,0.25,Cash,settled,5.0,75
+RCP-20575,2025-08-16,Mumbai,West,POS-04,Evening,Electronics,POS-EL-102,3,812.64,,Credit Card,Settled,4.4,20
+RCP-20930,"Jun 19, 2025",HYDERABAD,South,POS-02,Weekend-Peak,Personal Care,POS-PC-501,2,$23.88,,Debit Card,Settled,3.1,130
+RCP-20491,16/07/2025,Pune,West,POS-03,Morning,personal care,POS-PC-501,1,24.59,0.0,Debit Card,Hold,4.0,100
+RCP-20129,"Dec 16, 2025",Bengaluru,South,POS-04,,Apparel,POS-AP-201,2,48.79,0.2,Credit Card,Refunded,4.5,75
+RCP-21085,11/01/2025,Hyderabad,South,POS-08,Evening,Fresh Produce,POS-FP-302,6,36.98,0.15,Credit Card,Settled,5.0,20
+RCP-20443,2025-05-01,Delhi,North,,Evening,Apparel,POS-AP-204,5,114.71,0.15,Credit Card,SETTLED,3.0,-15
+RCP-21040,12/03/2025,Mumbai,West,POS-05,Afternoon,Home goods,POS-HG-401,2,$128.96,0.05,Credit Card,Settled,4.9,35
+RCP-20806,2025-12-17,delhi,North,POS-06, WEEKEND-PEAK,Home Goods,POS-HG-401,3,130.63,0.0,upi,Settled,4.2,130
+RCP-20265,2025-10-10,Delhi,North,POS-02,Evening,Personal Care,POS-PC-501,4,,0.2,Debit Card,Settled,4.9,35
+RCP-20339,24/08/2025,Mumbai,West,POS-07,Morning,Personal Care,POS-PC-502,2, 58.37 ,0.15,Credit Card,Refunded,4.2,50
+RCP-21177,2025-10-30,Mumbai,West, POS-05 ,Afternoon,Fresh Produce,POS-FP-302,4,37.26,150,UPI,Settled,5.0,20
+RCP-20583,2025-02-05,Mumbai,West,POS-08,Afternoon ,Home Goods,POS-HG-403,2,201.3,0.15,Debit Card,Settled,4.7,50
+RCP-20987,2025-13-45,Mumbai,West,POS-06,Weekend-Peak,home goods,POS-HG-403,2,199.04,0.05,upi,Voided,3.0,210
+RCP-21117,15/07/2025,Mumbai,West,, WEEKEND-PEAK,personal care,POS-PC-502,1,57.66,0.1,UPI,SETTLED,3.9,100
+RCP-20054,2025-05-08, BANGALORE ,South,POS-01,Morning,Electronics,POS-EL-101,3,414.48,0.0,Store Wallet,Settled,,50
+RCP-20730,"Feb 21, 2025",Pune,West,POS-08,EVENING,Apparel ,POS-AP-204,3,110.0,0.0,Credit Card,settled,4.8,35
+RCP-20393,2025-07-14,MUMBAI,West,POS-07,Evening,electronics,POS-EL-104,1,242.32,0.0,Store Wallet,Hold,3.8,130
+RCP-20923,2025-05-23,pune,West,POS-07,Afternoon,Fresh Produce,POS-FP-301,6,15.02,0.0,Store Wallet,settled,4.9,35
+RCP-20087,"Apr 21, 2025",Bengaluru,South,POS-01,evening,Electronics,POS-EL-102,1,814.85,,Debit Card,SETTLED,,
+RCP-20442,14/03/2025,Pune,West,POS-02,Weekend-Peak,Electronics,POS-EL-102,2,866.33,0.25,UPI,Refunded,4.9,20
+RCP-20621,"Jan 29, 2025",Mumbai,West,POS-06,Evening,Personal Care,POS-PC-502,2,$56.69,0.1,UPI,Settled,3.8,75
+RCP-21095,19/04/2025,Mumbai,West,POS-03,Weekend-Peak,Electronics,POS-EL-101,1,,0.0,Cash,Settled,4.1,35
+RCP-20463,2025-02-30, BANGALORE ,South,POS-02,Weekend-Peak,home goods,POS-HG-402,10,68.79,0.15,Store Wallet,Settled,2.3,210
+RCP-20746,2025-09-02,Delhi,North,POS-01, WEEKEND-PEAK,Apparel,POS-AP-201,2,49.03,0.05,Store Wallet,Settled,3.9,35
+RCP-20177,26/12/2025, BANGALORE ,South,POS-03,Evening,Home goods,POS-HG-403,6,201.65,0.0,CREDIT CARD,Settled,4.1,
+RCP-20566,2025-10-02,Mumabi,West,POS-05,Evening,Apparel,POS-AP-204,2,111.75,0.05,Store Wallet,Refunded,4.8,20
+RCP-20118,2025-13-45,Delhi,North,POS-05,Weekend-Peak,Electronics,POS-EL-101,6,433.27,0.05,UPI,settled,5.0,35
+RCP-20417,,Pune,West,,Evening, Electronics ,POS-EL-104,1,243.31,15,UPI,settled,4.6,35
+RCP-20329,2025/10/24,Bengaluru,South,POS-05,Weekend-Peak,Fresh Produce,POS-FP-303,1,9.79,0.1,,settled,,35
+RCP-20125,2025-02-28,Hyderabad,South,POS-03,Afternoon,Apparel,POS-AP-201,1,45.97,5,UPI,Settled,3.6,130
+RCP-20962,2025-05-28,Mumbai,West,POS-04,,fresh produce,POS-FP-302,3,37.43,0.1,Cash,settled,0.0,35
+RCP-20039,"May 25, 2025",Pune,West,POS-06,Evening,Electronics,POS-EL-101,1,432.87,0.05,Store Wallet,Settled,,50
+RCP-20770,2025-03-12, PUNE ,West,POS-08,Afternoon,Apparel,POS-AP-201,2,46.87,0.15,Cash,Settled,3.7,35
+RCP-20526,28/03/2025,NEW DELHI,North,POS-06,Morning, Electronics ,POS-EL-101,4, 411.01 ,0.05,Cash,settled,4.3,75 sec
+RCP-20425,2025-08-16,Bengaluru,South,POS-07,Evening,Apparel,POS-AP-202,1,80.0,0.0,Debit Card,SETTLED,3.8,75
+RCP-20928,2025-11-02,Pune,West,POS-06,Afternoon,Apparel,POS-AP-202,2,82.41,0.0,,Settled,4.5,20
+RCP-20121,2025-12-06, mumbai ,West,POS-03,Weekend-Peak,Home Goods,POS-HG-403,3,186.03,0.0,Cash,Settled,4.7,20
+RCP-21098,2025-12-17,Mumbai,West,POS-06,Evening,Apparel,POS-AP-203,0,31.12,0.15,Credit Card,Settled,5.0,35
+RCP-20467,"Feb 17, 2025",Pune,West,POS-01,Afternoon,Electronics,POS-EL-104,2,$246.12,0.1,Credit Card,SETTLED,4.3,130
+RCP-20686,2025-09-16,NEW DELHI,,POS-07,morning,Electronics,POS-EL-102,2,864.31,,CASH,Settled,4.8,50
+RCP-20294,2025-01-18, mumbai ,West,POS-02,Weekend-Peak,Electronics,POS-EL-102,3,841.32,0.2,Debit Card,Hold,4.0,20
+RCP-20914,20/01/2025,Mumbai,West,POS-02,Evening,Fresh Produce,POS-FP-302,5,35.82,0.0,upi,Settled,,50
+RCP-20042,2025-12-28,Delhi,North,POS-04,Weekend-Peak,Personal Care,POS-PC-503,4,17.23,15%,Store Wallet,Settled,4.0,50
+RCP-21073,2025-08-20,Bengaluru,South, POS-01 ,EVENING,Electronics,POS-EL-104,0,225.61,0.1,Debit Card,refunded,4.4,75
+RCP-20165,2025-10-28,Hyderabad,South,POS-04,Weekend-Peak,Apparel,POS-AP-201,5,47.09,0.05,Credit Card,Settled,4.3,
+RCP-21029,04/07/2025,Pune,West, POS-05 ,Weekend-Peak,Fresh Produce,POS-FP-303,6,9.94,0.05,upi,settled,,75
+RCP-21003,2025-08-06,Bengaluru,South,POS-05,morning,Electronics,POS-EL-101,3,413.63,0.25,UPI,Settled,,20
+RCP-20132,2025-10-06, mumbai ,West, POS-07 ,Evening,Home Goods,POS-HG-401,1,128.71,0.1,Cash,Settled,5.0,20
+RCP-20055,2025-05-10,Bengaluru,South,POS-07,Evening,Personal Care,POS-PC-501,6,23.0,0.1, UPI ,Settled,3.3,100
+RCP-20459,2025-06-03,Hyderabad,South,POS-04,Morning,Apparel,POS-AP-203,3,30.88,150,UPI,Settled,3.6,50
+RCP-21110,2025-02-15,Mumbai,West,POS-06,,Home Goods,POS-HG-403,1,186.3,0.1,store wallet,refunded,4.2,35
+RCP-20824,07/05/2025,Hyderabad,South,POS-03,Afternoon,Fresh Produce,POS-FP-301,8,15.05,,UPI,settled,2.6,210
+RCP-20668,2025-11-15,HYDERABAD,South,POS-05,Evening,Electronics,POS-EL-103,1,115.88,0.15,Debit Card,Settled,4.1,50
+RCP-20688,28/09/2025,Delhi,North,POS-04,Afternoon,Personal Care,POS-PC-502,1,58.59,0.0,UPI,SETTLED,3.5,165
+RCP-21163,2025-03-21,Mumbai,West,POS-07,EVENING,Personal Care,POS-PC-502,2,60.13,0.1,Store Wallet,voided,3.0,130
+RCP-20067,"Jul 31, 2025",Pune,West,POS-01,evening,Personal Care,POS-PC-503,2,17.7,, UPI ,settled,4.8,20
+RCP-20802,,Delhi,North, POS-04 ,Evening,Apparel,POS-AP-204,1,114.03,0.0,Credit Card,Settled,4.2,35
+RCP-20262,2025-07-25,Hyderabad,,POS-05,Afternoon,Personal Care,POS-PC-502,1,56.75,99,Credit Card,Settled,7.5,50
+RCP-21187,2025-01-16,Hyderabad,,POS-07,Afternoon,Home Goods,POS-HG-403,4,190.97,0.0,UPI,SETTLED,4.0,50
+RCP-20818,2025-08-12,Bengaluru,South,POS-01,Evening,Apparel ,POS-AP-203,2,31.31,0.05,Wallet,Settled,3.5,210
+RCP-20264,2025-02-07, BANGALORE ,South,,Afternoon,Electronics,POS-EL-102,8,813.18,0.15,upi,Refunded,4.0,130
+RCP-20161,2025-04-13,Mumabi,West,POS-07,morning,Fresh Produce,POS-FP-303,4,9.04,0.1,UPI,Settled,4.5,35
+RCP-20260,16/01/2025,Delhi,North,POS-08,Evening,home goods,POS-HG-401,1,130.58,0.15,DC,Settled,4.1,35
+RCP-20999,2025-09-04,Bengaluru,South,POS-05,Weekend-Peak,Home Goods,POS-HG-403,4,$201.87,0.0,Cash,settled,,50
+RCP-20333,2025-12-18,Delhi,North,POS-02,Weekend-Peak,Fresh Produce,POS-FP-303,3,$9.19,0.1,Store Wallet,Settled,3.5,20
+RCP-20439,2025-05-05,Mumabi,West,POS-05,Evening,Apparel,POS-AP-202,2,85.84,0.15,,settled,4.6,75
+RCP-20429,2025-02-18,bengaluru,South,POS-07,weekend-peak,Personal Care,POS-PC-503,1,18.09,5%,Cash,Settled,5.0,20
+RCP-21062,2025-11-14,Bengaluru,South,POS-06,Evening,Home Goods,POS-HG-402,1,70.34,,Credit Card,Settled,4.2,35
+RCP-20387,2025-07-26,Mumbai,West,POS-01,Morning,Personal Care,POS-PC-502,3,58.05,,CC,Settled,4.0,75
+RCP-20475,2025-10-06,Hyderabad,South,POS-06,Evening,Home Goods,POS-HG-403,1,195.49,25%,,Settled,4.5,75
+RCP-20984,2025-02-06,Mumbai,West,POS-02,EVENING,Electronics,POS-EL-103,6,117.28,25,Credit Card,SETTLED,4.4,35
+RCP-20486,2025-03-02,Mumbai,West,POS-08,Evening,Fresh Produce,POS-FP-301,3,14.49,0.2,Credit Card,Settled,4.2,
+RCP-20365,18/02/2025,Bengaluru,South,POS-06,Afternoon,Electronics,POS-EL-102,2,833.85,0.15,Credit Card,SETTLED,3.8,165
+RCP-20551,30/09/2025,Hyderabad,South,POS-06,Morning,Electronics,POS-EL-101,0,432.07,0.1,Credit Card,refunded,4.8,100
+RCP-20617,2025-03-01,Pune,West,POS-07,Evening,Apparel,POS-AP-202,4,$78.68,0.2,Credit Card,Settled,5.0,50
+RCP-20934,2025-11-01,Bengaluru,South,POS-01,Evening,Electronics,POS-EL-104,1,243.11,25%,Store Wallet,Settled,,35
+RCP-21190,"Jul 30, 2025",Mumbai,West,POS-02,Evening,Apparel,POS-AP-204,4,105.49,0.1,Cash,Settled,6.5,210 sec
+RCP-20279,2025-03-09,Bengaluru,South,POS-03,weekend-peak,Home Goods,POS-HG-403,4,185.53,0.05,UPI,SETTLED,4.9,20
+RCP-20179,2025-02-30,Delhi,,POS-01,Afternoon,Home Goods,POS-HG-403,1,186.46,0.0,Cash,Voided,3.8,50
+RCP-20402,2025-08-08,bengaluru,South, POS-05 ,Weekend-Peak,Fresh Produce,POS-FP-303,3,9.04,0.0,cash,settled,3.8,75
+RCP-20504,,Pune,West,POS-05,Evening,electronics,POS-EL-103,5,112.53,0.15,CC,settled,7.5,20
+RCP-20749,2025-01-25,Delhi,,POS-06,weekend-peak,Fresh Produce,POS-FP-301,4,13.79,0.0,Store Wallet,Settled,4.1,75
+RCP-20548,2025-01-16,bengaluru,South,POS-01,Afternoon,Personal Care,POS-PC-502,2,56.49,0.15,UPI,Hold,4.0,75
+RCP-20398,2025/08/15,Delhi,North,POS-05,Evening,ELECTRONICS,POS-EL-101,4,405.24,0.0,UPI,settled,4.2,50
+RCP-20965,2025-03-10,Pune,West,POS-06,Weekend-Peak,ELECTRONICS,POS-EL-101,6,426.32,,UPI,refunded,4.4,75
+RCP-20058,2025-10-11,Delhi,,POS-02,EVENING,personal care,POS-PC-501,8,-23.85,5%,CASH,Settled,3.9,50
+RCP-21113,"Mar 02, 2025",Delhi,North,POS-04,Evening,Apparel,POS-AP-204,2,110.05,0.1,Debit Card,Hold,4.4,35
+RCP-20842,07/04/2025,Mumbai,West,,Evening,Home Goods,POS-HG-403,2,$199.21,0.05,Credit Card,settled,,35
+RCP-20160,2025-02-19,Mumbai,West,POS-08,Evening,Fresh Produce,POS-FP-303,1,9.09,0.0,Store Wallet,settled,4.2,35
+RCP-20423,2025-10-10,Delhi,,POS-03,,Home Goods,POS-HG-403,2,187.75,0.0,Store Wallet,Settled,4.2,75
+RCP-20133,2025-06-13,Pune,West,POS-02,Afternoon,Apparel,POS-AP-202,1,84.49,0.05,Credit Card,SETTLED,4.4,-15
+RCP-20946,14/02/2025,Hyderabad,South,POS-06, MORNING ,APPAREL,POS-AP-204,2,109.2,0.2,Credit Card,Settled,3.7,75 sec
+RCP-20889,17/01/2025,Delhi,,POS-06,Morning,Apparel,POS-AP-203,3,31.18,0.25,Credit Card,Settled,3.0,165
+RCP-20834,30/01/2025,Mumbai,West,POS-04,Evening,Personal Care,POS-PC-501,1,24.86,0.15,Store Wallet,Settled,4.3,35
+RCP-21147,2025-08-09,Delhi,North,POS-01,Afternoon,Electronics,POS-EL-104,2,234.86,0.05,Credit Card,Refunded,3.6,210
+RCP-20781,2025-05-21,Mumabi,West,POS-05,Morning,Apparel,POS-AP-201,4,47.65,0.0,Credit Card,Voided,4.6,75
+RCP-20318,2025-11-06,Delhi,North, POS-05 ,Evening,Personal Care,POS-PC-501,1,25.18,0.1,UPI,Settled,4.1,75
+RCP-20737,2025-02-25,Hyderabad,South,POS-01,Afternoon ,Fresh Produce,POS-FP-302,4,36.77,0.0,Debit Card,Hold,4.9,35
+RCP-20539,2025/04/15,Delhi,North,POS-01,evening,Apparel,POS-AP-204,6,,0.2,Debit Card,Settled,4.6,20
+RCP-20256,05/02/2025,Mumbai,West,POS-05,Weekend-Peak,Home Goods,POS-HG-403,1,191.03,0.05,Store Wallet,Refunded,4.5,50
+RCP-20618,"Oct 17, 2025",Delhi,North,POS-02,Afternoon ,Apparel,POS-AP-203,1,32.27,0.0,Debit Card,Settled,4.5,75
+RCP-20869,"Dec 19, 2025", mumbai ,West,POS-07,Weekend-Peak,ELECTRONICS,POS-EL-101,-2,415.04,0.1,UPI,Settled,5.0,20
+RCP-21070,30/09/2025,Pune,West,POS-01,Morning,Electronics,POS-EL-102,1,834.91,0.05,UPI,settled,4.0,75
+RCP-20797,2025-07-15,Hyderabad,South,POS-05,Evening,Home Goods,POS-HG-403,1,201.24,0.1,Debit Card,Settled,4.4,75
+RCP-20801,07/08/2025,Delhi,North,POS-06,Afternoon,Personal Care,POS-PC-503,1,18.19,0.0,Store Wallet,Settled,3.7,35
+RCP-20625,2025-06-14,Mumbai,West,POS-03,Morning,Home Goods,POS-HG-402,4,66.7,0.0,UPI,Settled,4.6,35 sec
+RCP-20448,22/03/2025,Bengaluru,South,POS-02,Evening,Personal Care,POS-PC-502,1,-60.4,,UPI,Settled,4.7,
+RCP-20718,"Oct 20, 2025",Pune,West,POS-02,Morning,Electronics,POS-EL-101,3,407.91,0.0,UPI,voided,4.2,50
+RCP-20386,2025-06-20, BANGALORE ,South,POS-07,Afternoon ,Home Goods,POS-HG-401,2,140.05,0.05,,Settled,5.0,50
+RCP-20020,INVALID_DATE,Pune,West,POS-05,Morning,Electronics,POS-EL-103,4,114.22,0.1,CC,Settled,4.4,75
+RCP-20604,"Jun 06, 2025",Pune,West,POS-02,EVENING,Fresh Produce,POS-FP-302,2,36.51,0.0,CASH,settled,3.7,210
+RCP-20352,2025-04-16,Delhi,North,POS-07,Morning,Electronics,POS-EL-103,1,114.04,0.1,UPI,Settled,,50
+RCP-20656,2025-10-11,Pune,West,POS-08,Evening,Electronics,POS-EL-104,1,246.05,0.05,Cash,Settled,4.3,20
+RCP-20343,06/03/2025,Bengaluru,South,POS-02,morning,Apparel,POS-AP-202,1,82.64,0.2,Credit Card,Settled,4.2,75
+RCP-21066,2025/09/01,Bengaluru,South,POS-01,afternoon,Electronics,POS-EL-102,6,-869.36,0.0,Credit Card,settled,4.6,20
+RCP-21034,"Aug 01, 2025", BANGALORE ,South,POS-06,morning,Electronics,POS-EL-103,4,116.46,0.0,upi,hold,5.0,20
+RCP-20932,2025-05-18,Bangalore,South,POS-01,Afternoon,Apparel ,POS-AP-203,5,31.12,5, UPI ,Refunded,4.1,20
+RCP-20657,2025-01-02,Hyderabad,,POS-04,Afternoon ,Home Goods,POS-HG-403,2,197.36,,Store Wallet,Settled,4.0,165
+RCP-20157,25/08/2025,Pune,West,POS-03,Weekend-Peak,Home Goods,POS-HG-401,2,131.49,0.0,UPI,Settled,4.3,50
+RCP-20674,2025-04-30,Mumbai,West,,Morning,Fresh Produce,POS-FP-301,1,13.96,0.2,Cash,Settled,3.3,210
+RCP-20868,2025-08-22,Bengaluru,South,POS-07,Evening,Electronics,POS-EL-104,999,244.45,0.2,UPI,Settled,4.5,100
+RCP-20764,07/08/2025,Pune,West,POS-06,EVENING,Home Goods,POS-HG-401,1,$141.53,0.05,Cash,Refunded,4.1,75 sec
+RCP-20346,26/07/2025,Mumbai,West,POS-05,Morning,electronics,POS-EL-104,2,240.15,0.05,Cash,Settled,,100
+RCP-20578,2025-07-28,Bengaluru,South,POS-05,Evening,Apparel,POS-AP-203,5,32.71,0.0,UPI,Settled,4.5,20
+RCP-21157,2025-05-05, PUNE ,West,POS-04,Afternoon,Home Goods,POS-HG-403,3,187.99,0.0,upi,refunded,3.5,130 sec
+RCP-20283,2025-03-22,Bengaluru,,POS-02,Afternoon ,APPAREL,POS-AP-202,3,81.41,0.0,Cash,Settled,4.3,35
+RCP-20302,2025-03-29,Delhi,North,POS-02,,Fresh Produce,POS-FP-301,0,14.21,0.25,UPI,settled,4.5,75
+RCP-20713,2025/09/13,Delhi,,POS-06,EVENING,Personal Care,POS-PC-503,2,,10%,UPI,Hold,3.6,130
+RCP-21106,2025-03-12,Delhi,North,POS-03,Weekend-Peak,Home Goods,POS-HG-403,1, 185.85 ,10%,UPI,Refunded,4.4,20
+RCP-20287,2025-02-15,Mumbai,West,POS-01,Evening,Electronics,POS-EL-103,3, 114.47 ,0.0,Debit Card,settled,3.6,100
+RCP-20981,"Jul 23, 2025",Pune,West,POS-08,Afternoon,Apparel ,POS-AP-202,2,79.47,0.1,DC,Settled,4.9,50
+RCP-20370,2025-04-06,Bengaluru,South,POS-02,Weekend-Peak,Home Goods,POS-HG-402,1, 65.66 ,0.1,Store Wallet,Settled,4.9,50 sec
+RCP-20451,2025-06-29,delhi,North,POS-08,Afternoon,Apparel ,POS-AP-203,5,32.54,0.25,DC,Refunded,2.9,165
+RCP-20975,2025-10-13, PUNE ,,POS-01,Morning,ELECTRONICS,POS-EL-103,1,110.1,0.05,Credit Card,Settled,4.4,20
+RCP-20166,07/02/2025,Pune,West, POS-01 ,Evening,APPAREL,POS-AP-204,4,114.56,0.05,Cash,Settled,4.3,100
+RCP-20887,2025-10-24,Delhi,North,POS-08,weekend-peak,Home Goods,POS-HG-402,2,65.14,0.05,UPI,settled,,
+RCP-20313,06/02/2025,Bengaluru,South,, MORNING ,Home Goods,POS-HG-403,1,,0.0,Debit Card,Settled,4.6,35
+RCP-21065,"May 02, 2025",Hyderabad,South,POS-05,Evening,Apparel,POS-AP-202,1,80.22,0.1,CC,Settled,4.6,20
+RCP-20473,2025-06-25,Bengaluru,South,POS-06,EVENING,APPAREL,POS-AP-203,2,30.8,0.1,Store Wallet,Settled,2.7,210
+RCP-20373,"Jul 26, 2025",Pune,West,POS-04,evening,Personal Care,POS-PC-502,4,56.9,0.2,Debit Card,Settled,4.6,50 sec
+RCP-20415,2025-10-01,Mumbai,West,POS-07,Afternoon,Home Goods,POS-HG-401,4,,10%,Debit Card,Settled,4.1,50
+RCP-20940,2025-01-20,Pune,West,POS-06,Weekend-Peak,Apparel,POS-AP-204,1,115.11,0.05,UPI,settled,4.5,35
+RCP-20167,21/03/2025,Delhi,North,POS-03,Afternoon,Electronics,POS-EL-104,3,235.23,0.1,CC,Settled,3.8,75
+RCP-20991,2025-03-19,bengaluru,South, POS-04 , MORNING ,Home Goods,POS-HG-403,8,187.69,0.05,Debit Card,Settled,3.7,130
+RCP-20325,2025/08/19,HYDERABAD,South,POS-04,Evening,Electronics,POS-EL-104,1,$243.88,0.1,UPI,Settled,4.4,35
+RCP-20284,2025-11-18,Pune,West,POS-06,Evening,Electronics,POS-EL-102,3,844.64,0.0,UPI,Settled,3.3,210
+RCP-20527,10/04/2025,Delhi,North,POS-06,Evening,Fresh Produce,POS-FP-303,3,9.09,0.15,Cash,Settled,4.2,130
+RCP-20875,2025-07-05,Hyderabad,South, POS-01 ,Afternoon,Personal Care,POS-PC-501,2,22.91,0.1,Store Wallet,Settled,4.7,50
+RCP-20182,2025-03-10, PUNE ,West,POS-02,Morning,Apparel,POS-AP-202,1,81.19,0.05,UPI,Settled,3.9,35
+RCP-20968,2025-05-22,Pune,West,POS-04,Morning,Home Goods,POS-HG-402,1,68.5,0.05,upi,Settled,4.4,35
+RCP-20079,2025/01/04,Bengaluru,South,POS-05,Morning,Apparel,POS-AP-203,4,$32.20,15%,Credit Card,Refunded,4.4,35
+RCP-21088,2025-01-04,New Delhi,North,POS-03,Evening,Electronics,POS-EL-103,1,117.33,0.1,Credit Card,Hold,4.2,50
+RCP-20383,"Oct 21, 2025",Mumbai,West,POS-07,Morning,apparel,POS-AP-203,2, 32.24 ,0.0,Debit Card,Settled,3.6,35
+RCP-21139,2025-02-30,Mumbai,West,POS-05,Morning,Personal Care,POS-PC-501,1,24.05,,Cash,SETTLED,3.4,100
+RCP-20850,2025/09/10,Mumabi,West,POS-01,Morning,Home Goods,POS-HG-401,1,139.91,0.05,UPI,Refunded,4.5,35
+RCP-20870,"Nov 30, 2025",Mumabi,West,POS-03,Weekend-Peak,Personal Care,POS-PC-501,1,24.67,0.0,UPI,Settled,4.6,20
+RCP-20428,2025-02-04, BANGALORE ,South,POS-07,Afternoon,personal care,POS-PC-501,2,22.87,0.0,Credit Card,Settled,4.3,100
+RCP-20096,2025-09-08,Bengaluru,South,POS-01,Afternoon,Electronics,POS-EL-102,3,856.73,99,store wallet,Settled,4.2,50
+RCP-21173,2025-08-11,Mumbai,West,POS-06, WEEKEND-PEAK,Fresh Produce,POS-FP-301,2,$14.36,0.25,upi,Settled,5.0,35
+RCP-20350,07/06/2025,Hyderabad,South,POS-06,afternoon,Personal Care,POS-PC-503,-1,16.95,0.0,Credit Card,Settled,4.2,20
+RCP-20900,2025-10-06,Mumbai,West,POS-02,Evening,Fresh Produce,POS-FP-302,-10,36.47,0.0,UPI,Settled,4.1,20
+RCP-20634,2025-07-20,NEW DELHI,,POS-04,Weekend-Peak,Home Goods,POS-HG-401,4,130.29,0.0,Credit Card,Settled,3.7,100
+RCP-21017,2025-10-31,Hyderabad,South,POS-06,morning,Apparel,POS-AP-202,8,$79.23,0.0,Store Wallet,settled,3.6,165
+RCP-20682,2025-06-28,Bengaluru,South,POS-07,Morning,Personal Care,POS-PC-503,1,17.32,0.0,upi,Settled,4.6,50
+RCP-21067,2025-12-21,Pune,, POS-08 ,Weekend-Peak,Personal Care,POS-PC-502,2,60.25,-0.1,Credit Card,Refunded,4.1,50 sec
+RCP-20601,2025-02-05, PUNE ,West,POS-06,evening,Home Goods,POS-HG-403,2,188.95,0.0,UPI,settled,3.4,100
+RCP-20959,"Oct 16, 2025",Delhi,North,POS-02,evening,Electronics,POS-EL-104,2,227.2,0.0,Debit Card,settled,4.5,20 sec
+RCP-20702,2025-11-05,MUMBAI,West,POS-05,,fresh produce,POS-FP-302,1,35.56,0.05,CASH,Settled,4.4,75
+RCP-20757,2025-07-17,bengaluru,South, POS-07 ,Evening,Personal care,POS-PC-501,2,24.56,0.0,UPI,Settled,4.7,35 sec
+RCP-20171,2025-07-27,Delhi,North,POS-06,Afternoon,Apparel,POS-AP-202,1,78.69,0.15,,Settled,4.3,35
+RCP-20528,2025-02-17,Mumbai,West,POS-01,Evening,Fresh Produce,POS-FP-302,3,35.63,0.05,UPI,Hold,4.4,35
+RCP-20384,2025-10-07,Mumbai,, POS-05 ,afternoon,Fresh Produce,POS-FP-303,3,9.24,0.05,Store Wallet,Settled,3.2,210
+RCP-20807,2025-04-21,Bengaluru,South,POS-03,Evening,Electronics,POS-EL-104,4,242.71,,,Settled,3.2,210
+RCP-20638,2025-07-03,Hyderabad,,POS-03,Afternoon,Personal Care,POS-PC-503,1,17.45,,Debit Card,Settled,4.7,50
+RCP-21071,"Dec 21, 2025",Pune,West, POS-03 ,Weekend-Peak,Fresh Produce,POS-FP-302,2,34.58,99,Cash,SETTLED,3.8,100 sec
+RCP-20823,2025/02/27,Bengaluru,South,POS-02,Afternoon,Home Goods,POS-HG-403,1,197.06,0.0,Cash,Voided,4.6,35
+RCP-20692,2025-10-16,Bengaluru,South,POS-03,Afternoon,Apparel,POS-AP-201,10,46.52,0.05,Credit Card,Settled,,130
+RCP-20092,2025-01-23,Pune,West, POS-06 ,EVENING,Apparel,POS-AP-203,2,$32.89,0.2,store wallet,SETTLED,4.0,75
+RCP-21002,2025-05-22,Mumbai,West,POS-08,Evening,Electronics,POS-EL-101,2,$404.61,0.1,UPI,Settled,3.6,50
+RCP-20861,"Sep 25, 2025",Mumbai,West, POS-06 ,Morning,Apparel,POS-AP-201,3,49.79,0.1,Credit Card,Settled,3.8,75
+RCP-20826,"Nov 23, 2025",Delhi,North,POS-04,EVENING, Fresh Produce,POS-FP-301,2,14.61,0.25,UPI,settled,,75
+RCP-20277,2025-12-13,Pune,West,POS-06,Weekend-Peak,Electronics,POS-EL-104,3,238.7,0.2,UPI,Settled,4.4,20
+RCP-20605,2025-09-26,Delhi,North,POS-02,Evening,Electronics,POS-EL-103,4,113.37,0.0,,Refunded,4.9,20
+RCP-20493,"Sep 04, 2025",Mumbai,,,evening,Personal Care,POS-PC-502,1,$56.44,0.1,CREDIT CARD,Settled,3.3,130
+RCP-20582,"Feb 28, 2025",Delhi,North,POS-07,Afternoon,Home Goods,POS-HG-402,2,70.02,0.0,UPI,Settled,4.6,20
+RCP-21068,"May 20, 2025", BANGALORE ,South,POS-07,Afternoon,Personal Care,POS-PC-502,2,57.73,0.0,Cash,Settled,2.6,210
+RCP-20708,"Dec 12, 2025",Bengaluru,,,,Home Goods,POS-HG-402,999,,0.1,CC,Settled,4.2,50
+RCP-20857,"Mar 29, 2025",Bengaluru,,POS-08,,Apparel,POS-AP-204,3,114.87,0.0,upi,settled,5.0,
+RCP-20201,"Oct 18, 2025",Bengaluru,South, POS-08 ,Evening,Apparel ,POS-AP-204,3, 106.59 ,99,UPI,settled,3.7,100
+RCP-21158,2025-10-21,New Delhi,North,POS-02,Morning,Electronics,POS-EL-102,2,$819.69,0.1,Debit Card,Settled,4.5,20
+RCP-20554,"Dec 08, 2025",New Delhi,North,POS-07,Weekend-Peak,Home Goods,POS-HG-402,3,66.75,0.0,Cash,Settled,2.9,210
+RCP-20071,2025-01-26,Bengaluru,South,POS-02,Afternoon,Fresh Produce,POS-FP-302,1,34.63,,Credit Card,Settled,3.8,75
+RCP-21024,2025-05-24,Delhi,North,POS-05,Morning,Fresh Produce,POS-FP-303,999, 9.50 ,0.05,Cash,settled,4.4,100
+RCP-20579,04/03/2025,Mumbai,West,POS-04,Afternoon,Personal care,POS-PC-502,2,,0.2,UPI,Refunded,4.0,50
+RCP-20044,2025/06/07, mumbai ,West, POS-06 ,Weekend-Peak,Electronics,POS-EL-104,1,225.45,0.0,UPI,Settled,2.7,165 sec
+RCP-20293,2025-06-03,Bengaluru,South, POS-06 ,Afternoon,Home Goods,POS-HG-403,3,$186.49,0.05,UPI,Settled,,35
+RCP-20732,2025-01-05,Mumabi,West, POS-02 ,Morning,Apparel,POS-AP-202,3,84.07,0.1,Credit Card,Settled,4.1,75
+RCP-20200,2025-04-22,Delhi,North,POS-03,Afternoon ,Fresh Produce,POS-FP-303,4,9.11,0.0,UPI,Settled,4.5,20
+RCP-20971,2025-08-17,Hyderabad,South,POS-02,Afternoon,Fresh Produce,POS-FP-303,6,9.94,0.1,UPI,Refunded,4.2,75
+RCP-20550,2025-06-21,Delhi,North,POS-04,Evening,Home Goods,POS-HG-401,1,130.68,0.0,UPI,Settled,3.5,130
+RCP-20956,2025-04-28,delhi,North,POS-07,Afternoon,Electronics,POS-EL-103,5,112.71,10%,debit card,Settled,,35
+RCP-20427,05/12/2025,Bengaluru,South,POS-08,evening,Electronics,POS-EL-104,1,237.72,0.05,Debit Card,settled,4.8,
+RCP-20297,2025-02-25,Pune,West,POS-05,afternoon,Electronics,POS-EL-104,1,242.77,0.0,UPI,Settled,4.4,75
+RCP-20144,2025-09-02,Delhi,North,POS-02,Afternoon,Home Goods,POS-HG-401,1,$131.76,0.2,,Settled,4.4,35
+RCP-20676,2025-09-24, BANGALORE ,South,POS-06,Evening,Apparel,POS-AP-202,1,80.83,0.0,UPI,Settled,,100
+RCP-20441,04/06/2025,Bengaluru,South,POS-07,weekend-peak,Fresh Produce,POS-FP-302,2,37.05,0.0,Cash,SETTLED,4.7,75
+RCP-20752,14/07/2025,Delhi,North,POS-08,evening,Personal Care,POS-PC-503,-2,18.32,0.15,UPI,SETTLED,4.4,50
+RCP-20678,"Sep 18, 2025",NEW DELHI,North, POS-01 ,Evening,Apparel,POS-AP-204,1,115.28,0.1,Store Wallet,Settled,5.0,50
+RCP-20134,2025-09-04,Bangalore,South,POS-05,Afternoon,Apparel,POS-AP-202,1,81.12,0.1,Debit Card,Settled,5.0,
+RCP-20330,2025-06-15,Bengaluru,South,POS-07,Weekend-Peak,Personal Care,POS-PC-501,1,24.44,0.0,Debit Card,Settled,4.0,35
+RCP-21089,2025-02-25, mumbai ,West,POS-06,Evening,Home Goods,POS-HG-402,2,71.16,,UPI,settled,4.5,20
+RCP-20822,2025-08-10,Bengaluru,South,,Evening,Personal Care,POS-PC-503,4,18.22,0.1,Debit Card,Settled,4.7,20
+RCP-20843,2025/10/10,Mumbai,West,POS-08,Weekend-Peak,Home Goods ,POS-HG-402,1,65.96,0.25,UPI,settled,4.2,20
+RCP-21143,2025-04-23,Mumbai,,POS-02,Afternoon,Fresh Produce,POS-FP-303,4,9.6,150,Debit Card,Settled,4.4,35
+RCP-20052,"Dec 16, 2025",Bengaluru,South,POS-08,Afternoon,Personal care,POS-PC-501,3,24.99,0.2,UPI,Settled,4.2,20
+RCP-20645,"Aug 14, 2025",Delhi,North,POS-04,afternoon,Fresh Produce,POS-FP-303,2,9.58,99,UPI,Refunded,4.7,50
+RCP-20045,28/04/2025,Delhi,North,POS-06,Evening,Personal Care,POS-PC-501,2,24.13,0.05,Debit Card,Settled,,165
+RCP-20378,"Jul 29, 2025",Mumbai,West,POS-04,Weekend-Peak,Fresh Produce,POS-FP-301,two,$15.17,0.0,Cash,Settled,4.0,35
+RCP-21074,2025-04-23,Pune,,POS-02,Evening,Home Goods,POS-HG-401,1,137.96,0.0,Credit Card,Settled,,35
+RCP-21166,2025-11-04,hyd,South, POS-07 ,Afternoon ,Electronics,POS-EL-103,2,113.6,0.0,UPI,Voided,,20
+RCP-20316,2025-10-22,Mumabi,West,POS-03,Evening,Electronics,POS-EL-104,4,238.21,0.1,UPI,SETTLED,3.9,
+RCP-20786,2025-04-27,Bangalore,South,POS-05,Afternoon,Home Goods,POS-HG-403,2,201.11,0.0,Store Wallet,Settled,4.9,
+RCP-20853,15/04/2025,Mumbai,West,POS-02,Evening,Personal Care,POS-PC-503,two,16.85,0.25,Store Wallet,Settled,,210
+RCP-20628,2025-03-26,Bangalore,South,POS-05,Evening,Fresh Produce,POS-FP-302,2,35.88,0.0,Wallet,Settled,4.9,50
+RCP-20244,"Dec 04, 2025",Bengaluru,South,POS-04,Evening,Personal Care,POS-PC-502,1,$56.61,0.2,Store Wallet,settled,4.4,-15
+RCP-21133,"Jan 02, 2025",Bengaluru,South,POS-02,Evening,Home goods,POS-HG-402,4,65.55,0.05, UPI ,Settled,4.5,35
+RCP-21129,14/07/2025,Bengaluru,South,POS-02, MORNING ,Apparel,POS-AP-201,1,46.64,0.05,Store Wallet,Settled,4.5,50
+RCP-20667,"Jan 03, 2025",Mumbai,,POS-01,Afternoon,Apparel,POS-AP-201,2,46.16,0.1,UPI,Settled,4.4,130
+RCP-20412,2025-01-24,Bengaluru,South,POS-08,Evening,Personal Care,POS-PC-503,3,17.58,0.05,Credit Card,SETTLED,5.0,35
+RCP-20925,10/10/2025,Mumbai,West,POS-03,Evening,Apparel,POS-AP-201,1,50.12,0.1,Store Wallet,REFUNDED,3.2,210
+RCP-21156,21/12/2025,Mumbai,West,POS-01,Morning,Home Goods,POS-HG-401,4,129.9,0.2,Cash,settled,4.5,
+RCP-20646,2025-11-30,Pune,West,POS-01,,Electronics,POS-EL-103,-3,109.56,0.0,DC,voided,,50
+RCP-20505,2025-12-24,Mumbai,West,POS-01,Morning,Apparel,POS-AP-204,2,111.88,0.1,Debit Card,Settled,4.9,35
+RCP-20675,,Pune,West,POS-03,afternoon,Personal Care,POS-PC-503,1,18.35,0.05,Debit Card,Refunded,,50
+RCP-20851,2025-12-27, PUNE ,West,POS-08,Afternoon,Home Goods,POS-HG-401,8,135.43,0.1,Credit Card,Settled,,35 sec
+RCP-20194,2025-12-30,Bengaluru,South,POS-02,Evening,Electronics,POS-EL-103,2,117.42,0.15,Store Wallet,Refunded,4.9,75
+RCP-20223,2025-09-25, PUNE ,West,POS-03,Weekend-Peak,Home Goods,POS-HG-403,4,198.63,0.15,Cash,settled,3.9,100
+RCP-21041,2025-01-21,Pune,West,POS-05,Morning,Personal care,POS-PC-503,4,17.8,0.15,Wallet,Settled,5.0,20
+RCP-20221,2025-09-10,Mumabi,West,POS-07,Afternoon,Apparel,POS-AP-201,500,46.74,0.0,Debit Card,Settled,4.2,100
+RCP-20272,17/06/2025, PUNE ,West,POS-04,Afternoon,Personal care,POS-PC-503,two,$17.21,0.15,UPI,Settled,4.7,20
+RCP-20711,2025-01-30,Bengaluru,South,POS-05,Evening,Electronics,POS-EL-104,8,227.21,,UPI,Voided,3.9,
+RCP-20014,2025-11-15,Pune,West, POS-07 ,Morning,Electronics,POS-EL-103,1,109.64,0.25,UPI,Settled,5.0,20
+RCP-20432,"Apr 05, 2025",Mumbai,West,POS-02,,Fresh Produce,POS-FP-302,4,34.84,150, UPI ,Hold,4.5,35
+RCP-20745,2025-10-13,Bengaluru,South,POS-04,Afternoon,Personal Care,POS-PC-501,3,$24.91,0.15,UPI,Settled,4.2,50
+RCP-21187,2025-01-16,Hyderabad,,POS-07,Afternoon,Home Goods,POS-HG-403,4,190.97,0.0,UPI,SETTLED,4.0,50
+RCP-20744,2025/02/04,Bengaluru,South,POS-02,Morning,Fresh Produce,POS-FP-302,3,35.63,5%,Credit Card,Refunded,4.8,20
+RCP-20866,2025-04-05,Bengaluru,,POS-02,Afternoon,Electronics,POS-EL-104,1,226.7,0.15,Cash,Settled,4.6,75
+RCP-21153,2025-05-02,Bengaluru,South,POS-04,Evening,Home goods,POS-HG-403,8,189.42,0.2,Cash,settled,,50
+RCP-20212,2025-05-03,Hyderabad,South,POS-04,EVENING,Electronics,POS-EL-102,1,-838.4,10%,UPI,Settled,3.6,100
+RCP-20673,2025-04-06,Mumbai,West,POS-06,Weekend-Peak,Home Goods,POS-HG-401,1,134.05,0.25,Debit Card,Settled,3.8,165
+RCP-20018,2025-02-20,Bengaluru,South,POS-06,Afternoon,Home Goods,POS-HG-401,3,139.8,0.2,UPI,Settled,4.9,35
+RCP-20809,13/06/2025,Pune,West,POS-07,Morning,ELECTRONICS,POS-EL-101,8,439.46,0.2,Credit Card,Settled,4.4,50
+RCP-20154,"May 15, 2025",Bengaluru,South,,Weekend-Peak,ELECTRONICS,POS-EL-101,2,410.91,0.05,credit card,voided,3.8,130
+RCP-20743,26/08/2025,hyd,South,POS-03,Morning,Home goods,POS-HG-401,1,131.37,0.0,Cash,SETTLED,,75
+RCP-21121,2025-02-03,Pune,West, POS-07 ,Afternoon ,Personal Care,POS-PC-503,10,17.9,5%,DC,Voided,3.7,50
+RCP-21134,2025-12-19,Delhi,North,POS-01,Evening,Home Goods ,POS-HG-401,2,137.19,0.05,UPI,settled,3.5,50
+RCP-20015,2025-11-05,Mumbai,West,POS-07,Afternoon ,Home Goods,POS-HG-403,4,199.34,0.0,Credit Card,Settled,4.3,50
+RCP-20855,2025-02-09,Bengaluru,South, POS-01 ,Morning,Apparel,POS-AP-204,6,$110.72,99,UPI,Settled,4.3,50
+RCP-20074,2025-07-08,MUMBAI,West,POS-01,Evening,Apparel ,POS-AP-204,2,104.94,,Wallet,Settled,5.0,20
+RCP-20882,2025/07/18,Mumbai,West, POS-07 ,Evening,Electronics,POS-EL-104,1,236.1,0.25,Credit Card,settled,6.5,35
+RCP-20003,2025-08-03,hyd,,POS-04,Afternoon,Fresh Produce,POS-FP-302,1,37.16,0.05,Debit Card,Settled,4.4,20
+RCP-21132,,Bengaluru,South,POS-08,Morning,Electronics,POS-EL-101,1,412.46,150,DC,Settled,3.8,35
+RCP-20444,2025/02/08,Bengaluru,South,POS-08,Afternoon,Apparel ,POS-AP-204,4,108.69,0.1,Store Wallet,Settled,4.1,50
+RCP-20878,20/04/2025,Bengaluru,South,POS-05,Weekend-Peak, Electronics ,POS-EL-103,4,114.3,0.1,Store Wallet,Settled,4.1,20
+RCP-21028,"Nov 14, 2025",Mumbai,West,POS-08,Weekend-Peak,Apparel,POS-AP-202,-1,82.6,0.0,Credit Card,Refunded,2.8,210
+RCP-20709,"Feb 17, 2025", mumbai ,West,POS-07, WEEKEND-PEAK,Home Goods,POS-HG-401,4,$129.87,0.0,,Settled,3.7,100
+RCP-20952,"Mar 04, 2025",Mumbai,West,POS-04,Afternoon,Home Goods,POS-HG-403,1,202.14,0.1,upi,Settled,4.6,50
+RCP-20094,"Dec 14, 2025",Pune,West, POS-03 ,EVENING,Personal Care,POS-PC-502,3,60.42,0.15,cash,Hold,4.5,35
+RCP-20077,2025-02-13,Mumbai,West,POS-03,Evening,personal care,POS-PC-502,1,$60.75,0.2,Debit Card,Settled,4.3,50
+RCP-20345,2025-12-13,Pune,West, POS-07 ,Evening,Electronics,POS-EL-102,3,871.66,0.2,Debit Card,Settled,4.3,35
+RCP-21104,2025-10-01,Bengaluru,South,POS-03,,Home Goods,POS-HG-402,2,65.87,0.0,UPI,Settled,4.7,50
+RCP-20705,"Jan 08, 2025",Delhi,North,POS-07,Morning,Fresh Produce,POS-FP-301,2,14.72,0.15,UPI,Settled,4.7,50
+RCP-21046,2025-02-09,NEW DELHI,North,POS-04,Weekend-Peak,Fresh Produce,POS-FP-301,2,14.89,0.0,Store Wallet,Settled,5.0,50
+RCP-20890,27/09/2025,pune,,POS-01,morning,Personal Care,POS-PC-503,2,17.34,0.05,UPI,Settled,5.0,35
+RCP-20998,2025-10-18,Delhi,North,POS-08,Morning,home goods,POS-HG-403,2,204.0,0.0,CC,Settled,5.0,-15
+RCP-20224,2025-05-04,Delhi,North,POS-08,Afternoon ,Electronics,POS-EL-104,4, 232.34 ,0.0,Credit Card,Settled,3.2,50
+RCP-21192,2025-07-24,NEW DELHI,North,POS-08,Weekend-Peak,Apparel,POS-AP-204,1,111.38,10,UPI,settled,4.5,100
+RCP-20216,"Jul 07, 2025",Delhi,North,POS-05, MORNING ,Apparel,POS-AP-201,5,$46.84,0.0,Cash,Hold,4.3,75
+RCP-20522,2025-06-06,delhi,North,POS-08,Morning,ELECTRONICS,POS-EL-102,2,844.3,0.05,UPI,Settled,4.5,50
+RCP-20969,2025-09-28,Mumbai,West,,Evening,Personal Care,POS-PC-501,1,23.76,0.0,Debit Card,settled,4.3,75
+RCP-20895,2025-11-09,Bengaluru,South,POS-06,Weekend-Peak,Home Goods,POS-HG-403,3,$192.58,0.0,UPI,Settled,,100
+RCP-20397,20/09/2025,Bengaluru,South,,Evening,fresh produce,POS-FP-302,1,34.23,0.0,Store Wallet,Settled,,35
+RCP-20388,2025-11-18, PUNE ,West, POS-07 ,Evening, Electronics ,POS-EL-104,1,$231.58,0.0,upi,Settled,3.9,75
+RCP-20481,2025-02-26,Pune,West, POS-01 ,weekend-peak,personal care,POS-PC-502,1,58.89,0.0,Cash,settled,4.3,50
+RCP-20151,2025-09-21,Mumbai,West, POS-03 ,Morning,home goods,POS-HG-403,3,197.21,99,Wallet,Hold,4.2,35
+RCP-20544,2025/12/24,Delhi,North,POS-05,Evening,Apparel,POS-AP-201,3,,0.0,DC,Settled,4.5,
+RCP-20512,02/02/2025,Mumabi,West,POS-01,Morning,Personal Care,POS-PC-501,2,22.83,0.05,Credit Card,Refunded,4.4,75
+RCP-20785,2025-10-03,Mumabi,West,POS-07,Afternoon,Home Goods,POS-HG-402,5,70.5,0.0,Cash,Settled,4.5,50
+RCP-21053,2025-11-02, hyderabad ,South,POS-07,,Personal Care,POS-PC-503,0,17.02,,Debit Card,Settled,4.6,75
+RCP-21194,2025-04-10,Hyderabad,,POS-07,Weekend-Peak,Electronics,POS-EL-104,1,$240.91,0.15,,settled,4.4,35
+RCP-20298,2025-03-25,Mumbai,West, POS-04 ,Evening, Electronics ,POS-EL-104,2,232.8,0.1,Wallet,Settled,,20
+RCP-20153,2025-08-05,pune,West,POS-04,Evening,Home Goods,POS-HG-403,1,196.83,10%,UPI,SETTLED,3.6,130
+RCP-20840,"Jan 25, 2025",NEW DELHI,North,POS-03,Morning,Apparel,POS-AP-203,5,30.6,0.0,Debit Card,Settled,4.5,20
+RCP-21099,2025-05-08,MUMBAI,West,POS-08,Evening,Apparel,POS-AP-203,1,32.49,0.0,Credit Card,Settled,4.9,75
+RCP-20303,2025-12-09,Bengaluru,South,POS-04,Evening,Home Goods,POS-HG-402,4,71.38,0.05, UPI ,Voided,3.2,165
+RCP-20351,2025/11/03,Delhi,North,POS-08,EVENING,Fresh Produce,POS-FP-303,4,9.32,0.0,Store Wallet,SETTLED,4.2,165
+RCP-20495,2025/06/16,Pune,West,POS-03,Evening,Electronics,POS-EL-101,1,430.27,0.0,Credit Card,settled,4.5,50
+RCP-21083,"Dec 16, 2025",Bengaluru,South,,evening,Home Goods,POS-HG-403,10,197.06,0.1,Credit Card,Settled,4.5,20
+RCP-20375,"Sep 13, 2025",Bengaluru,,POS-05,Morning,Apparel,POS-AP-203,1,,0.2,,SETTLED,3.4,130
+RCP-21087,"Feb 27, 2025",Delhi,North,POS-06,EVENING,Home Goods,POS-HG-402,4,$64.62,0.05, UPI ,Settled,3.2,210
+RCP-20747,2025-04-26,Bengaluru,South,POS-04,Morning,Personal Care,POS-PC-501,5,24.88,0.2,Debit Card,Settled,3.1,210
+RCP-20170,2025/03/17,Mumbai,West, POS-03 ,Weekend-Peak,Fresh Produce,POS-FP-302,3,35.46,0.0,Debit Card,Voided,5.0,20
+RCP-20416,"Mar 30, 2025",Mumbai,West,POS-03,Evening,Home Goods,POS-HG-402,1,69.9,0.1,cash,REFUNDED,,130
+RCP-20251,01/09/2025,Hyderabad,South,POS-03, MORNING ,Electronics,POS-EL-103,1,116.88,,Cash,Settled,,50
+RCP-20996,2025-02-20,Bengaluru,South,POS-03,Weekend-Peak,APPAREL,POS-AP-201,1,49.76,0.05,UPI,Settled,4.8,75
+RCP-20609,2025-02-25,Mumbai,West,POS-06,Evening,Home Goods,POS-HG-403,-3,190.93,0.15,Debit Card,Settled,4.1,130
+RCP-20046,23/09/2025,Mumbai,West,POS-04,,Home Goods,POS-HG-401,4,129.73,0.25,Debit Card,Settled,5.0,35
+RCP-20410,"Dec 18, 2025",Mumbai,West,POS-01,Weekend-Peak,Home Goods,POS-HG-403,1,204.05,0.0,,Settled,5.0,50
+RCP-20839,2025-11-23,Bengaluru,,POS-01,Afternoon,Electronics,POS-EL-102,2,841.43,0.2,Credit Card,settled,4.6,50
+RCP-20002,16/11/2025,Bengaluru,South,POS-08,Weekend-Peak,Electronics,POS-EL-102,2,$815.76,0.1,UPI,Settled,,75
+RCP-20917,2025-04-02,Bengaluru,South,POS-07,Afternoon,Home Goods,POS-HG-401,2,133.44,99,Cash,Settled,5.0,20
+RCP-20113,2025-07-09,Mumbai,West,POS-05,Weekend-Peak,Apparel,POS-AP-202,1,79.79,0.1,Credit Card,Settled,4.2,35
+RCP-20399,2025-08-06,Mumbai,West,POS-04,EVENING,Home Goods,POS-HG-401,4,140.13,0.0,Cash,settled,,75
+RCP-20603,2025-11-28,Bengaluru,South, POS-04 , WEEKEND-PEAK,Electronics,POS-EL-104,5,244.78,0.2,UPI,Settled,4.5,35
+RCP-20278,"Sep 12, 2025", mumbai ,West,POS-06,Morning,Apparel,POS-AP-201,-3,50.06,0.0,Debit Card,Refunded,4.4,50
+RCP-20639,2025-06-12,Delhi,North,POS-03,Afternoon,Apparel,POS-AP-202,2,80.91,0.1,upi,Settled,4.5,35
+RCP-20497,09/08/2025,Delhi,North,POS-03,Afternoon,electronics,POS-EL-104,3,246.05,0.0,Debit Card,settled,3.3,130
+RCP-20591,2025-12-28,Delhi,North,POS-02,weekend-peak,Apparel,POS-AP-203,3,30.82,0.0,Cash,voided,,35
+RCP-20984,2025-02-06,Mumbai,West,POS-02,EVENING,Electronics,POS-EL-103,6,117.28,25,Credit Card,SETTLED,4.4,35
+RCP-20929,2025-03-11, hyderabad ,South,POS-07,Morning,Apparel,POS-AP-202,3,81.03,,Store Wallet,Settled,4.1,50
+RCP-20381,,Mumabi,West,POS-08,Evening,Home Goods,POS-HG-402,4,65.61,0.0,Debit Card,Settled,5.0,35
+RCP-20680,2025-11-17,Mumbai,West,POS-03,weekend-peak,Personal Care,POS-PC-503,1,17.45,0.2,UPI,Settled,4.7,35
+RCP-20739,06/06/2025,Mumbai,West,POS-05,morning,Apparel,POS-AP-203,1, 31.62 ,0.1,credit card,Settled,4.3,20
+RCP-21055,2025-07-02,Mumbai,West,,Evening,Fresh Produce,POS-FP-302,2,34.64,,upi,Settled,4.1,50
+RCP-20438,2025-03-02,Delhi,North,POS-06,Afternoon,Apparel,POS-AP-204,4,111.07,0.05,,Settled,5.0,20
+RCP-21080,2025-05-16,Bengaluru,, POS-05 ,Morning,Personal Care,POS-PC-502,4,56.15,20%,UPI,settled,4.6,50
+RCP-20972,2025-13-45,Mumbai,West,POS-04,Morning,Personal Care,POS-PC-502,1,56.07,0.2,cash,hold,4.1,20
+RCP-20647,2025-02-30,Pune,West,POS-05,Evening,Home Goods,POS-HG-402,4,66.33,0.0, UPI ,Settled,4.5,20 sec
+RCP-21127,25/11/2025,Mumbai,West,POS-03,Morning, Fresh Produce,POS-FP-303,5,$9.63,0.05,upi,SETTLED,4.3,75
+RCP-21007,03/02/2025,Bengaluru,South,POS-07,Afternoon,FRESH PRODUCE,POS-FP-302,2,36.52,0.0,Credit Card,settled,3.8,35
+RCP-21185,2025-07-08,Bangalore,,POS-05,afternoon,Apparel,POS-AP-201,3,48.21,,Debit Card,Settled,3.1,210
+RCP-20311,2025-03-24,Pune,West, POS-04 ,weekend-peak,ELECTRONICS,POS-EL-104,three,235.32,5%,Credit Card,Settled,4.5,130
+RCP-20391,30/11/2025,hyd,South,,Afternoon,Electronics,POS-EL-103,1,114.91,0.1,UPI,Hold,4.4,130
+RCP-20542,2025-02-07,Bangalore,South,POS-03,Evening,Fresh Produce,POS-FP-303,1,$9.67,0.2,UPI,Settled,3.8,
+RCP-20406,2025-07-09,Mumbai,West,POS-07,Afternoon,APPAREL,POS-AP-202,10,81.46,0.1,Debit Card,Settled,3.6,75
+RCP-20698,"Jul 09, 2025",Mumbai,West,POS-07,Morning,Home Goods,POS-HG-403,2,200.29,0.0, UPI ,Settled,4.4,35
+RCP-20103,2025-02-27,Delhi,North,POS-05,Weekend-Peak,Home Goods ,POS-HG-401,4,139.58,0.05,Debit Card,SETTLED,4.6,50
+RCP-21189,2025-07-16,Mumbai,West, POS-04 ,Afternoon,Home Goods,POS-HG-402,4,$64.70,0.05,Debit Card,settled,4.7,20
+RCP-20239,2025-06-18,bengaluru,South,POS-06,Morning,Apparel,POS-AP-202,-1,78.86,0.1,UPI,Settled,3.8,130
+RCP-20026,01/06/2025,Pune,West,POS-08,Afternoon ,Apparel,POS-AP-201,10,45.67,0.1,Cash,Settled,4.1,20
+RCP-20968,2025-05-22,Pune,West,POS-04,Morning,Home Goods,POS-HG-402,1,68.5,0.05,upi,Settled,4.4,35
+RCP-20978,,Mumbai,,POS-03,Morning,Personal Care,POS-PC-501,6,24.41,0.1,Credit Card,Settled,3.7,165
+RCP-21145,2025-02-13,Bengaluru,South,POS-08,afternoon,Fresh Produce,POS-FP-302,2,$35.07,0.15,upi,settled,4.7,50
+RCP-21009,"May 15, 2025",Mumbai,West,POS-05,Evening,Home Goods,POS-HG-403,1,190.44,0.0,Credit Card,SETTLED,4.6,35
+RCP-20560,2025/11/16,Delhi,North,,Weekend-Peak,Apparel,POS-AP-203,5,33.34,0.15,Debit Card,SETTLED,4.5,75
+RCP-21154,2025-07-26,Mumbai,West,POS-01,Evening,Apparel,POS-AP-204,2,$112.99,-0.1,Debit Card,Settled,3.9,75
+RCP-20431,2025-03-26,Bangalore,South,POS-02,Evening,Electronics,POS-EL-103,4,120.49,0.1, UPI ,Settled,4.1,75
+RCP-20772,"Aug 20, 2025",Mumbai,West, POS-07 ,Afternoon ,Apparel,POS-AP-201,4,47.96,,Credit Card,Settled,0.0,75
+RCP-20159,18/04/2025,Mumbai,West, POS-05 ,Evening,Home Goods,POS-HG-402,4,$65.33,0.1,Store Wallet,Settled,3.6,165
+RCP-20290,"Mar 16, 2025",Delhi,,POS-04,Afternoon,Electronics,POS-EL-104,2,232.99,0.15,Debit Card,settled,7.5,20
+RCP-20719,2025-07-02,Bengaluru,South,POS-06,Evening, Fresh Produce,POS-FP-301,1,13.84,0.05,Debit Card,hold,3.8,50
+RCP-20454,2025-06-10, BANGALORE ,South,POS-01,Afternoon,Apparel,POS-AP-204,1, 110.43 ,,Cash,Settled,,20
+RCP-20503,2025-12-02,Hyderabad,South,POS-01,Afternoon ,Electronics,POS-EL-103,2,112.48,,Credit Card,settled,5.0,20
+RCP-21058,23/02/2025,MUMBAI,West,POS-04,Afternoon,Electronics,POS-EL-101,1,421.42,0.25,Credit Card,settled,3.8,75
+RCP-20138,2025-09-10,Hyderabad,,POS-06,Afternoon,Apparel,POS-AP-202,2,,0.2,Credit Card,settled,4.4,20
+RCP-21014,2025-08-23,Bengaluru,South,POS-08,Evening,ELECTRONICS,POS-EL-102,2,880.68,-0.1,UPI,Settled,3.8,165
+RCP-21146,2025-10-22,Bengaluru,South,POS-04,Evening,Fresh Produce,POS-FP-301,2,14.79,0.15,store wallet,SETTLED,3.9,35
+RCP-21018,2025-02-27,Bangalore,South,POS-06,Morning,Electronics,POS-EL-104,1,241.75,0.1,UPI,Settled,3.5,165 sec
+RCP-20607,2025-04-26,Pune,West,POS-02,Afternoon,Fresh Produce,POS-FP-303,1,$9.35,0.25,debit card,settled,4.1,50
+RCP-20589,2025-12-10,MUMBAI,West,POS-01,Evening,Apparel,POS-AP-201,4,46.58,0.0,DC,Settled,4.6,35 sec
+RCP-20252,2025-05-19,Bengaluru,South,POS-07,morning,Home Goods,POS-HG-402,3,-67.78,0.25,Credit Card,settled,4.6,20
+RCP-20595,2025-02-07,Bengaluru,South,POS-06,afternoon,ELECTRONICS,POS-EL-103,500,117.46,0.1,UPI,settled,3.6,75
+RCP-21171,2025-09-03,Mumbai,West,POS-08,Morning,Fresh Produce,POS-FP-301,4,14.97,0.2,Credit Card,Settled,2.5,210
+RCP-20445,21/04/2025,Bengaluru,South,POS-01,Evening,Home goods,POS-HG-401,3,$141.38,0.05,Store Wallet,Settled,3.9,75
+RCP-20403,"Nov 10, 2025",Mumbai,West,POS-02,Weekend-Peak,Electronics,POS-EL-103,2,113.83,0.2,CASH,Settled,4.5,50 sec
+RCP-20581,17/12/2025,bengaluru,South,POS-06, MORNING ,Home Goods,POS-HG-403,4,188.11,0.15,Credit Card,Settled,3.8,100
+RCP-20246,2025-10-22,Bangalore,South,,Afternoon,electronics,POS-EL-101,3,426.76,0.0,Credit Card,Settled,5.0,50
+RCP-20146,2025-04-06,Pune,West,POS-01,Afternoon,Electronics,POS-EL-103,4,115.73,,UPI,Settled,3.3,165
+RCP-21142,2025-04-05, BANGALORE ,South,POS-06,Morning,ELECTRONICS,POS-EL-104,1,232.89,10%,UPI,VOIDED,5.0,130
+RCP-20872,2025-03-30,Mumbai,West,POS-02,Afternoon,Electronics,POS-EL-102,6,868.95,0.0,Debit Card,Refunded,4.3,75
+RCP-20985,2025-01-10,Mumbai,,POS-01,Evening,APPAREL,POS-AP-201,1,46.83,0.0,Store Wallet,VOIDED,3.0,165
+RCP-20612,2025-02-25, hyderabad ,South,POS-01,Morning,personal care,POS-PC-502,2,57.64,0.1,Credit Card,Settled,3.8,100
+RCP-20479,2025-05-01,NEW DELHI,North,POS-06,Afternoon,Electronics,POS-EL-103,2,115.36,0.05,Cash,Settled,4.9,20
+RCP-20222,20/04/2025,delhi,North,POS-07,Evening,Fresh Produce,POS-FP-303,1,-9.42,0.0,UPI,Settled,3.2,165
+RCP-20312,2025-01-24,Hyderabad,South,POS-01,Evening,Home Goods,POS-HG-401,1,128.76,0.05,UPI,Settled,4.6,35
+RCP-21115,, mumbai ,,POS-06,,fresh produce,POS-FP-302,1,$37.71,0.1, UPI ,Settled,4.5,50
+RCP-20672,2025-09-23,New Delhi,North, POS-01 ,Evening,Electronics,POS-EL-101,2,$418.45,0.25,Credit Card,Settled,4.6,35
+RCP-20178,2025-08-13,Pune,West,POS-06,Afternoon,Personal Care,POS-PC-503,3,,0.0,UPI,Settled,2.8,210
+RCP-20685,2025-11-17,Pune,West,POS-05,Afternoon,Electronics,POS-EL-103,2,110.37,0.05,Store Wallet,refunded,3.9,50
+RCP-20811,2025-10-18,Bengaluru,South,POS-05,Weekend-Peak,Electronics,POS-EL-104,2,,0.1,Credit Card,settled,4.9,50
+RCP-20036,2025/12/14, PUNE ,West,POS-01,Afternoon,Fresh Produce,POS-FP-303,3,,-0.1,Credit Card,Settled,4.1,100
+RCP-20547,01/04/2025,Mumbai,West,POS-06,Afternoon,personal care,POS-PC-502,1,56.58,0.2,Cash,Settled,4.5,50
+RCP-21026,2025-11-24,Hyderabad,South,POS-05,evening,Fresh Produce,POS-FP-303,4,9.73,0.15,UPI,Settled,4.5,20
+RCP-20635,2025-05-18,Pune,West,POS-04,Weekend-Peak,Fresh Produce,POS-FP-303,4, 9.70 ,0.05,upi,Settled,4.8,-15
+RCP-20359,"Aug 30, 2025",Hyderabad,South,POS-07,Weekend-Peak,Fresh Produce,POS-FP-303,3,9.42,0.15,UPI,SETTLED,4.7,20
+RCP-20102,18/02/2025,Mumbai,West,POS-01, WEEKEND-PEAK,Personal Care,POS-PC-501,3,23.14,,Credit Card,settled,3.7,
+RCP-20663,2025-03-23,Hyderabad,South,POS-06,Evening,Home Goods,POS-HG-403,3,204.69,0.05,UPI,Settled,5.0,20
+RCP-20892,2025-04-11,Mumbai,West,POS-06,EVENING,Apparel,POS-AP-204,2,114.32,0.15,Debit Card,settled,4.3,100
+RCP-20208,16/01/2025,Mumbai,West, POS-06 ,Weekend-Peak,Apparel ,POS-AP-203,1,32.46,0.15,UPI,Settled,4.3,35
+RCP-20012,2025/06/19,Bengaluru,South, POS-02 ,Evening,Fresh Produce,POS-FP-303,3,$9.14,0.0,debit card,Settled,4.1,100
+RCP-20457,2025-11-04,NEW DELHI,North, POS-08 ,Weekend-Peak,Apparel,POS-AP-201,2,49.3,0.1,Credit Card,Settled,4.4,75
+RCP-20184,26/04/2025,Bangalore,South,POS-01,Weekend-Peak,Personal Care,POS-PC-503,1,$17.54,0.25,Debit Card,Settled,3.6,50
+RCP-20164,13/03/2025,Mumbai,West,POS-08,, Electronics ,POS-EL-103,6,110.07,0.05,Credit Card,Voided,3.9,130
+RCP-20885,2025-02-30,Delhi,North,POS-04,weekend-peak,Electronics,POS-EL-103,6,114.5,0.1,Store Wallet,Settled,3.9,75
+RCP-21122,2025-04-19,NEW DELHI,North, POS-01 ,evening,Apparel,POS-AP-202,1,78.9,0.1,debit card,Refunded,5.0,20
+RCP-20360,2025-03-10,Mumbai,West,POS-01,Evening,Personal Care,POS-PC-501,1,$24.32,0.0,UPI,settled,4.4,50
+RCP-20050,2025-06-29,NEW DELHI,North,,evening,Electronics,POS-EL-102,1,810.55,0.0,Credit Card,Settled,4.0,20
+RCP-20193,2025-06-09,Mumbai,West,POS-05,Afternoon,Electronics,POS-EL-103,-2,117.35,0.2,Debit Card,Settled,5.0,20
+RCP-20734,11/12/2025,bengaluru,South,POS-08,Evening,Personal Care,POS-PC-502,3,60.43,0.1,Debit Card,Settled,3.7,100
+RCP-20209,2025-02-03,Bengaluru,South,POS-03,Evening,Fresh Produce,POS-FP-303,1, 9.91 ,0.15,Store Wallet,Refunded,3.7,50
+RCP-21161,23/04/2025,Mumbai,West,POS-02,morning,Personal Care,POS-PC-502,1,57.24,0.0,CASH,settled,3.8,35
+RCP-21184,2025-11-09,Bangalore,South,POS-03,Afternoon,Apparel ,POS-AP-203,2,31.64,0.0,Store Wallet,settled,3.6,130 sec
+RCP-20111,"Aug 26, 2025",Mumabi,West,POS-02,EVENING,Apparel,POS-AP-201,1,46.68,0.05,Credit Card,Voided,3.1,130
+RCP-20098,2025-12-04,Mumbai,West, POS-05 ,evening,home goods,POS-HG-401,4,137.88,-0.1,UPI,settled,4.4,35
+RCP-20922,2025-05-14,Mumbai,West,POS-04,Afternoon,Apparel,POS-AP-204,1,105.62,0.0,Debit Card,Settled,4.0,100
+RCP-20245,,Mumbai,West,POS-04,Morning,Fresh Produce,POS-FP-303,8,9.69,0.2,UPI,Refunded,5.0,50
+RCP-20023,"Jan 09, 2025",Bengaluru,South,POS-02,Weekend-Peak,Electronics,POS-EL-103,2,113.57,0.15,UPI,Settled,4.0,50
+RCP-20555,26/06/2025,bengaluru,South,POS-07,Afternoon,Fresh Produce,POS-FP-302,3,36.7,0.15,cash,Settled,4.2,75
+RCP-20349,"Dec 16, 2025",Bengaluru,South,POS-02,Afternoon,Fresh Produce,POS-FP-303,1,$9.40,,UPI,Settled,4.6,75
+RCP-21168,2025-12-17,Bengaluru,,POS-02, MORNING ,Home Goods,POS-HG-402,2,66.66,0.15,Credit Card,Hold,4.6,50
+RCP-20592,"Nov 06, 2025",Bengaluru,South,POS-01,Evening,Apparel,POS-AP-202,1,84.4,0.25,UPI,Settled,4.1,130
+RCP-20089,2025-09-17, BANGALORE ,South,POS-03,evening,Home Goods,POS-HG-402,5,66.67,0.1,Store Wallet,settled,4.5,100
+RCP-21075,2025-04-19,Bengaluru,South,POS-06,Evening,home goods,POS-HG-401,4,134.7,0.0,upi,Settled,4.4,75
+RCP-20593,2025-02-27,Mumbai,West,POS-08,Evening,Electronics,POS-EL-103,3,120.32,0.0,Cash,Settled,4.2,75
+RCP-20706,,Bengaluru,South,POS-02,Evening,Personal Care,POS-PC-502,1,58.75,99,UPI,Settled,4.5,20
+RCP-20658,2025-09-04,MUMBAI,West,POS-03,Evening,Fresh Produce,POS-FP-302,2,34.76,0.1,credit card,settled,4.0,130
+RCP-20567,2025-02-05,Hyderabad,South,POS-08,Weekend-Peak,Home Goods,POS-HG-403,4,186.61,0.0,Cash,Refunded,,35
+RCP-20233,"Apr 17, 2025",Mumbai,,POS-08,Morning,Electronics,POS-EL-102,2,884.96,5,Credit Card,Settled,4.7,75
+RCP-21051,"Aug 21, 2025",Mumbai,West,POS-06,Afternoon ,Electronics,POS-EL-101,1,$416.49,0.0,UPI,Settled,4.6,
+RCP-20470,2025-04-24,Delhi,North, POS-02 ,Afternoon,apparel,POS-AP-201,1,46.46,10%,Debit Card,Settled,5.0,20
+RCP-20664,2025-04-12,pune,West,POS-01,Evening,apparel,POS-AP-204,1,108.23,150,Credit Card,Refunded,4.5,
+RCP-21006,2025/04/08,Bengaluru,South,POS-06,evening,Electronics,POS-EL-104,1,237.64,0.15,Credit Card,Refunded,4.0,75
+RCP-20488,2025-04-21,Bangalore,South, POS-07 ,Morning,Fresh Produce,POS-FP-301,4,14.61,0.25,Store Wallet,Settled,4.3,35
+RCP-21011,2025-05-14,Pune,West,POS-08,morning,Electronics,POS-EL-103,1,$110.20,0.2,Debit Card,Settled,3.9,35
+RCP-20236,2025-08-30,delhi,North,POS-06,Evening,personal care,POS-PC-501,4,25.0,0.0,UPI,SETTLED,4.1,20
+RCP-21016,2025-12-18, mumbai ,West,POS-08,,Electronics,POS-EL-101,5,,0.2,Debit Card,Settled,3.6,130
+RCP-20097,2025-08-24,Mumbai,West,POS-01,Afternoon,Personal Care,POS-PC-502,2,57.96,0.15,Debit Card,settled,4.7,20
+RCP-20191,2025-07-04,Mumbai,West,POS-05,Weekend-Peak,Apparel,POS-AP-202,3,78.47,0.0,UPI,Settled,4.3,35
+RCP-20011,14/05/2025,Hyderabad,South,POS-08,Weekend-Peak,fresh produce,POS-FP-302,6,35.01,,UPI,Settled,2.6,165
+RCP-20967,"Mar 09, 2025",Hyderabad,South,POS-04, WEEKEND-PEAK,Home Goods,POS-HG-403,6,193.87,0.0,UPI,Settled,4.8,75
+RCP-20145,07/12/2025,Delhi,North,POS-06, WEEKEND-PEAK,Fresh Produce,POS-FP-303,1,9.82,0.0,UPI,Settled,4.8,35
+RCP-21077,2025-01-25,Mumbai,West,POS-05,Weekend-Peak,Personal Care,POS-PC-502,2,58.64,0.05,DC,Settled,4.5,35
+RCP-20559,"Jun 10, 2025",Pune,West,POS-08,,Fresh Produce,POS-FP-301,3,14.11,0.05,Credit Card,Settled,,50
+RCP-20271,2025-07-22,Delhi,North,POS-04,Morning,Personal Care,POS-PC-502,2,59.39,99,Cash,Settled,4.8,20
+RCP-20820,2025-08-18,Bengaluru,South,POS-08,Weekend-Peak,Personal Care,POS-PC-503,4,17.15,,Cash,Settled,4.0,130
+RCP-20659,2025-04-23,Delhi,,POS-03,Morning,Electronics,POS-EL-102,4,$809.02,0.05,Cash,SETTLED,3.5,130
+RCP-21086,2025-06-10,HYDERABAD,South,POS-08,Afternoon,home goods,POS-HG-401,1,128.44,0.05,Credit Card,SETTLED,3.5,75
+RCP-20485,2025-06-15,Hyderabad,South,POS-07,Morning,Electronics,POS-EL-101,2,437.36,0.1,debit card,settled,3.5,165
+RCP-20080,2025-06-18,bengaluru,South, POS-01 ,Evening,Fresh Produce,POS-FP-302,3,$35.21,0.0,Debit Card,Refunded,4.6,35
+RCP-20130,27/08/2025,Bengaluru,South,POS-07,Morning,Home Goods,POS-HG-402,2,70.01,0.1,Debit Card,Settled,4.1,50
+RCP-20812,INVALID_DATE,Hyderabad,South,POS-03,evening,Electronics,POS-EL-101,10,433.26,0.1,UPI,Settled,4.9,20
+RCP-20068,2025-11-04,Hyderabad,South,POS-08,,Apparel,POS-AP-201,1,45.73,0.0,UPI,Voided,3.5,130
+RCP-20650,2025-12-30, BANGALORE ,,POS-06,Afternoon ,Personal Care,POS-PC-501,8,$23.23,150,UPI,Settled,4.9,50
+RCP-21023,2025-10-11,Bengaluru,South, POS-04 ,Afternoon,Electronics,POS-EL-103,1,$112.84,0.25,Debit Card,voided,4.7,
+RCP-20610,2025-06-04,Mumbai,,POS-01,Evening,FRESH PRODUCE,POS-FP-301,2,14.79,0.0,Debit Card,settled,4.0,75
+RCP-20814,2025-05-17,Mumbai,West,POS-02,Afternoon,Home Goods,POS-HG-403,1,$195.44,0.05,Credit Card,Settled,3.9,75
+RCP-20220,2025-12-22,Mumbai,West,POS-04,,Personal Care,POS-PC-502,3,60.48,0.2,Credit Card,Refunded,4.9,50
+RCP-20180,"Oct 02, 2025",Delhi,North,POS-03, WEEKEND-PEAK,Personal Care,POS-PC-501,2,$24.23,0.0,UPI,settled,4.3,50
+RCP-20310,2025-12-29,Delhi,North,POS-05,Weekend-Peak,Apparel ,POS-AP-204,1,111.25,0.1,UPI,Settled,3.5,
+RCP-20816,2025-09-17,pune,West,POS-07,Evening,Personal Care,POS-PC-502,5,58.62,0.1,CC,settled,4.3,50
+RCP-20829,2025-03-24, mumbai ,West,POS-08,Weekend-Peak,Fresh Produce,POS-FP-301,1,14.6,0.0,Credit Card,Settled,4.0,
+RCP-20961,21/03/2025,Pune,West, POS-03 ,Evening,Electronics,POS-EL-104,3,225.94,0.2,Store Wallet,Settled,4.1,50
+RCP-20405,2025/05/01,delhi,North,POS-04,Afternoon,Electronics,POS-EL-104,2,239.03,0.1,UPI,settled,3.4,165
+RCP-20281,2025-05-11,Hyderabad,South,POS-05,morning,Home Goods ,POS-HG-402,1,67.62,0.0,Wallet,Settled,3.7,165
+RCP-20254,2025-02-06,Hyderabad,South,POS-04,Afternoon,Apparel,POS-AP-202,2,79.09,0.15,Cash,Settled,4.1,35
+RCP-20053,2025/12/29,Pune,West,POS-05,EVENING,Apparel,POS-AP-203,1,33.35,0.2,Debit Card,Settled,3.5,130
+RCP-20856,12/05/2025,Hyderabad,South,POS-07,Afternoon,Home Goods ,POS-HG-401,1,$139.41,0.0,UPI,Settled,4.5,50
+RCP-20562,"Apr 26, 2025",Mumabi,West,POS-07,Morning,Personal Care,POS-PC-501,8,,0.05,credit card,Settled,3.8,130
+RCP-20655,2025-10-13,Mumbai,West,POS-03,Evening,APPAREL,POS-AP-203,1,30.58,,Credit Card,settled,3.9,75
+RCP-20896,"Apr 15, 2025",Hyderabad,South,POS-01,Evening,Fresh Produce,POS-FP-303,2,9.88,,Store Wallet,Settled,4.5,75
+RCP-20697,"Feb 04, 2025",Bengaluru,South,POS-08,Evening, Fresh Produce,POS-FP-302,6,34.91,0.25,Cash,Settled,,130
+RCP-20590,2025-09-25,Pune,West, POS-07 ,Evening,Electronics,POS-EL-102,1,848.5,0.0,CC,Hold,3.0,165
+RCP-20083,25/11/2025,Bengaluru,South,POS-05,Morning,Electronics,POS-EL-102,1,822.81,0.25,Debit Card,Settled,4.1,50
+RCP-20704,2025-11-11,Hyderabad,South,POS-01,Weekend-Peak,FRESH PRODUCE,POS-FP-302,2,35.28,0.1,UPI,Settled,4.3,35
+RCP-20218,13/04/2025,Pune,West,POS-01,Evening,Home Goods,POS-HG-401,1,130.71,0.2,DC,Settled,4.7,20
+RCP-20983,2025-07-05,Delhi,North,POS-06,Weekend-Peak,Electronics,POS-EL-101,2,413.49,0.1,Cash,Settled,3.3,210
+RCP-20306,2025-01-10, BANGALORE ,South,POS-05,weekend-peak,personal care,POS-PC-503,5,17.1,0.0,Store Wallet,Settled,4.2,20
+RCP-20006,2025-12-15, mumbai ,West,POS-03,Weekend-Peak,Electronics,POS-EL-103,1,118.23,0.15,Credit Card,Settled,3.5,130 sec
+RCP-20540,"Apr 27, 2025",Bengaluru,,POS-07,Evening,Personal Care,POS-PC-501,1,23.46,0.05,Wallet,settled,3.2,165
+RCP-20789,2025-04-01,MUMBAI,West,POS-03,Evening,Apparel,POS-AP-201,8,47.65,10,Store Wallet,Settled,4.0,20
+RCP-20712,, BANGALORE ,South,POS-04,Weekend-Peak,Electronics,POS-EL-102,5,889.18,0.0,Credit Card,Refunded,4.7,75
+RCP-20357,2025-12-27,Pune,West,POS-01,Weekend-Peak,APPAREL,POS-AP-203,3,31.87,0.2,Cash,Settled,4.1,35
+RCP-21119,,Bangalore,,POS-05,Evening,Home Goods,POS-HG-402,4,-66.24,0.05,UPI,Settled,4.4,35
+RCP-20536,"Dec 14, 2025",Mumbai,West, POS-03 ,Afternoon,Electronics,POS-EL-104,500,232.15,0.15,UPI,settled,4.2,50
+RCP-20466,2025-02-30,Mumabi,West, POS-03 ,Weekend-Peak,electronics,POS-EL-103,1,$112.65,0.2,Debit Card,Settled,4.7,
+RCP-20022,30/10/2025, PUNE ,West,POS-05,Morning,Personal care,POS-PC-503,6,17.19,0.0,Cash,Settled,5.0,35
+RCP-21186,2025-09-10,Delhi,North,POS-06,,ELECTRONICS,POS-EL-104,3,239.85,,UPI,Settled,3.5,210
+RCP-20798,,Mumbai,West,POS-01,morning,Home goods,POS-HG-401,2,136.87,0.0,Debit Card,Settled,4.3,100
+RCP-20509,17/05/2025,Bengaluru,South,POS-08,Weekend-Peak,Apparel,POS-AP-203,2,30.98,25%,Credit Card,Settled,5.0,20
+RCP-20047,10/02/2025,Mumbai,West,POS-04,Weekend-Peak,Personal care,POS-PC-501,1,24.95,0.0,Debit Card,Settled,4.0,50
+RCP-20954,INVALID_DATE, BANGALORE ,South,POS-07, WEEKEND-PEAK,Electronics,POS-EL-103,4,113.08,0.15,Store Wallet,Settled,4.9,100
+RCP-20452,19/11/2025,MUMBAI,West, POS-04 ,Morning,Apparel,POS-AP-204,5,104.51,0.0,Credit Card,Settled,4.8,35
+RCP-20227,2025-10-07,delhi,North,POS-07,Morning,Personal Care,POS-PC-502,1,57.44,0.05,Credit Card,Hold,4.9,35
+RCP-20358,2025-06-16,Mumabi,,POS-05,Afternoon,electronics,POS-EL-102,2,813.02,0.0,Credit Card,settled,4.0,130
+RCP-20072,2025-05-03,Mumbai,, POS-05 ,Weekend-Peak,Apparel,POS-AP-202,2,82.41,0.0,,Settled,4.6,75
+RCP-20230,2025-03-21,Mumbai,West,POS-03,EVENING,ELECTRONICS,POS-EL-104,6,238.0,0.15,Store Wallet,Settled,,75
+RCP-21128,2025-07-29,MUMBAI,West,POS-02,,Personal Care,POS-PC-503,8,-17.4,0.0,Debit Card,Settled,4.3,-15
+RCP-20263,2025-09-03,Delhi,North,POS-04,EVENING,Personal Care,POS-PC-502,5,57.37,0.1,Store Wallet,settled,4.5,50 sec
+RCP-20948,2025-03-15,Bengaluru,South,POS-06,Weekend-Peak,Electronics,POS-EL-104,2,241.17,99,UPI,VOIDED,4.3,75
+RCP-20633,2025-02-22,Delhi,North,POS-05,Evening,Fresh Produce,POS-FP-303,1,9.52,0.2,Debit Card,refunded,4.0,20
+RCP-20198,2025-06-13,NEW DELHI,North,POS-07,Afternoon,Fresh Produce,POS-FP-301,1,14.72,0.0,Cash,Settled,4.5,75
+RCP-20506,2025-12-29,Mumbai,West, POS-04 ,Evening,Electronics,POS-EL-103,1,115.05,0.05,Store Wallet,Settled,3.9,
+RCP-20710,"Aug 16, 2025",Bengaluru,South,POS-02,EVENING,electronics,POS-EL-103,3,115.05,0.05,Credit Card,SETTLED,4.4,50
+RCP-20341,2025-07-24,Mumbai,West,POS-06,Afternoon,Personal Care,POS-PC-503,2,18.31,0.0,UPI,Settled,4.6,20
+RCP-20852,22/06/2025,Bengaluru,South,POS-06,Weekend-Peak,personal care,POS-PC-503,1,17.41,0.1,Cash,Settled,4.0,35
+RCP-20004,"Jan 22, 2025",Bengaluru,South, POS-08 ,Evening,Apparel,POS-AP-203,2,31.73,0.2,upi,Settled,3.8,50
+RCP-20541,2025-03-27,Hyderabad,South,POS-07,Afternoon ,Apparel,POS-AP-204,1,,0.05,UPI,Settled,4.9,35
+RCP-21191,2025-03-14,New Delhi,North,POS-03,Afternoon ,fresh produce,POS-FP-301,3,14.01,0.25,CC,voided,4.8,75
+RCP-20395,2025/10/15,Mumbai,West,POS-02,Morning,personal care,POS-PC-502,1,57.94,0.2,,Settled,5.0,35
+RCP-20508,"Mar 28, 2025",Mumbai,West,POS-03,Morning,APPAREL,POS-AP-203,999,31.12,0.0,CC,settled,3.1,100
+RCP-20908,"Feb 03, 2025",Pune,West,POS-06, MORNING ,apparel,POS-AP-201,1,49.34,0.25,UPI,Voided,4.7,35
+RCP-20093,16/06/2025,Pune,West, POS-05 ,,Home goods,POS-HG-402,5,66.54,0.0,Store Wallet,settled,4.3,100
+RCP-20173,2025-08-19, mumbai ,West,POS-06,Weekend-Peak, Electronics ,POS-EL-102,3,885.75,0.0,Store Wallet,Settled,4.8,20
+RCP-21022,2025-11-12,Mumbai,West,POS-02,Weekend-Peak,Personal Care,POS-PC-503,2,17.35,0.0,Credit Card,Settled,4.8,75
+RCP-21162,21/05/2025,Hyderabad,South,POS-04,,Apparel,POS-AP-202,6,81.91,-0.1,,Voided,3.9,50
+RCP-20215,20/11/2025, BANGALORE ,South,POS-05,Afternoon,Electronics,POS-EL-103,1,$109.98,0.1, UPI ,Refunded,,35 sec
+RCP-20742,2025-12-12,Mumbai,,POS-03,,Home Goods ,POS-HG-402,2,65.27,0.0,credit card,settled,,35
+RCP-20951,2025-01-15,MUMBAI,West,POS-01,Afternoon,home goods,POS-HG-403,1,187.81,0.0,DC,Settled,,35
+RCP-20048,15/05/2025,Hyderabad,South,POS-06,Evening,FRESH PRODUCE,POS-FP-302,2,37.67,0.15,,Settled,3.1,165
+RCP-20379,"Aug 18, 2025",Pune,West,POS-04,afternoon,Fresh Produce,POS-FP-302,2,$34.59,0.15,UPI,REFUNDED,4.5,35
+RCP-20924,"Dec 08, 2025",Bengaluru,South,POS-08,Morning,Fresh Produce,POS-FP-301,1, 14.90 ,0.05,UPI,Refunded,4.9,75
+RCP-20500,2025-07-20,Delhi,North,,Evening,Electronics,POS-EL-104,1,$224.63,0.0,Credit Card,Settled,4.2,50
+RCP-21035,2025-01-31, mumbai ,West, POS-07 ,Evening,APPAREL,POS-AP-201,2,47.13,,UPI,Settled,3.3,
+RCP-20543,2025-10-11,Mumbai,West,POS-06,Morning,Fresh Produce,POS-FP-302,2,36.98,,UPI,settled,4.6,35
+RCP-20420,29/10/2025, hyderabad ,South,POS-04,Afternoon,Electronics,POS-EL-104,2,229.27,0.0,UPI,Refunded,4.1,20
+RCP-20499,09/03/2025,bengaluru,South,POS-04,Evening,Fresh Produce,POS-FP-301,2,13.83,0.1,UPI,Settled,4.6,50
+RCP-20893,08/02/2025, PUNE ,West,POS-07,Morning,Fresh Produce,POS-FP-303,3,9.48,0.0,Credit Card,Settled,,75
+RCP-20677,2025-03-03,pune,West,POS-06,Afternoon,personal care,POS-PC-502,3,58.79,0.05,UPI,settled,4.0,75
+RCP-21012,2025-08-29,bengaluru,South,POS-07,Morning,Apparel ,POS-AP-203,2,33.39,0.0,Debit Card,Settled,3.9,75
+RCP-20204,2025-08-03,Bangalore,South, POS-01 ,Evening,Apparel,POS-AP-202,2,85.41,0.0,Cash,Settled,,50
+RCP-20761,"Jun 08, 2025", hyderabad ,South,POS-08,Weekend-Peak,Fresh Produce,POS-FP-303,1,9.5,0.05,UPI,refunded,4.0,75 sec
+RCP-20274,2025-02-09,Mumbai,West,POS-03,Morning,Apparel,POS-AP-202,6,$82.78,0.15,Debit Card,Settled,4.2,35
+RCP-21165,2025-01-24,Mumbai,West,POS-01,Weekend-Peak,Apparel ,POS-AP-201,3,$46.39,20,UPI,Settled,,100
+RCP-20363,2025-07-26,Delhi,North,POS-07,Afternoon,Fresh Produce,POS-FP-302,2,35.4,0.2,UPI,Hold,5.0,20
+RCP-20513,2025-12-30,bengaluru,South,POS-06,Evening,Apparel,POS-AP-202,10,79.93,0.0,UPI,Settled,5.0,35
+RCP-20912,2025-06-23,HYDERABAD,South, POS-02 ,Weekend-Peak,Apparel,POS-AP-201,3,46.63,0.0,Debit Card,Settled,4.5,75
+RCP-20616,2025-05-30,Delhi,,POS-05,afternoon,Electronics,POS-EL-104,1,231.64,0.0,UPI,Settled,,-15
+RCP-20751,2025-12-09,Bengaluru,South,POS-08,Evening,Electronics,POS-EL-101,3,-409.51,0.15,Store Wallet,Settled,4.3,50
+RCP-20437,"May 05, 2025",Bengaluru,South,POS-01,,Home Goods,POS-HG-402,3,69.69,0.05,Credit Card,Settled,4.1,75
+RCP-20907,"Mar 02, 2025",Mumbai,,POS-02,Morning,Apparel,POS-AP-203,1,31.69,0.0,UPI,Settled,4.7,50
+RCP-20520,2025/12/21,Mumbai,West,POS-02,Evening,Apparel,POS-AP-202,3,80.57,0.0,store wallet,Settled,4.3,35
+RCP-20832,2025-01-15,Mumabi,West,POS-03,Weekend-Peak,Personal Care,POS-PC-502,4,60.48,10%,Credit Card,Settled,4.1,20
+RCP-21124,"Jan 21, 2025",delhi,North,,,Personal Care,POS-PC-503,1,18.1,99,Credit Card,Settled,4.4,75
+RCP-20980,2025/07/23,Mumbai,West,POS-04, WEEKEND-PEAK,Fresh Produce,POS-FP-303,4,9.64,0.1,Credit Card,Settled,4.8,20
+RCP-20240,2025-11-26,Mumbai,West,POS-07,,personal care,POS-PC-502,3,57.58,0.15,Debit Card,Settled,5.0,35
+RCP-20106,2025-09-01,Bengaluru,South,POS-01,Evening,Apparel,POS-AP-202,2,82.86,0.0,UPI,Settled,4.2,50
+RCP-20897,2025-02-22,HYDERABAD,South,POS-04,Afternoon,Home Goods,POS-HG-402,2,65.0,0.0,,Settled,3.2,210 sec
+RCP-20344,11/08/2025,Mumbai,West,POS-01, MORNING ,Fresh Produce,POS-FP-301,2,15.06,0.0,CASH,Settled,3.5,75
+RCP-21101,"Feb 18, 2025",Delhi,North,POS-01,Evening,Apparel,POS-AP-203,1,32.71,0.1,Credit Card,Refunded,3.8,35
+RCP-20276,2025-11-18,Delhi,North, POS-06 ,Morning,Fresh Produce,POS-FP-303,2,9.51,0.1,Debit Card,Settled,3.9,35
+RCP-20060,2025-03-25,Mumbai,West,POS-07,Evening,Fresh Produce,POS-FP-301,8,$15.18,,Cash,Voided,5.0,35
+RCP-20884,23/02/2025,Delhi,North,POS-08,Weekend-Peak,Home Goods,POS-HG-403,1,190.37,,Debit Card,SETTLED,2.7,165 sec
+RCP-20372,2025-12-14,Mumbai,West,POS-07,Evening,ELECTRONICS,POS-EL-101,three,431.73,0.1,Debit Card,refunded,,35
+RCP-20137,"Nov 02, 2025", BANGALORE ,South, POS-03 ,Weekend-Peak,Apparel,POS-AP-204,3,112.48,0.1,Cash,Settled,4.2,75
+RCP-20624,2025-08-16,New Delhi,North,POS-07,Weekend-Peak,Electronics,POS-EL-101,5,432.72,0.0,Credit Card,Voided,5.0,35
+RCP-20050,2025-06-29,NEW DELHI,North,,evening,Electronics,POS-EL-102,4,810.55,0.0,Credit Card,Settled,4.0,20
+RCP-20041,2025-01-18,Delhi,North,POS-06,Weekend-Peak,Home Goods ,POS-HG-402,2,70.51,0.15,UPI,REFUNDED,4.5,50
+RCP-20478,2025-04-30,Bengaluru,South,POS-04,EVENING,Personal Care,POS-PC-502,4,57.59,25%,Credit Card,Settled,4.4,35
+RCP-20909,2025-09-18,Pune,,POS-02,Morning,Apparel,POS-AP-201,1,$50.34,0.0,Debit Card,Refunded,3.7,210
+RCP-21030,2025-12-19,Delhi,North,POS-07,Evening,APPAREL,POS-AP-201,1,49.32,0.0,Credit Card,Settled,,75
+RCP-21135,2025-01-25,Delhi,North,POS-01, MORNING ,Apparel,POS-AP-204,3,110.09,0.1,Store Wallet,refunded,4.9,20
+RCP-20733,2025-04-07,Bengaluru,,POS-02,Morning,Fresh Produce,POS-FP-301,4,14.99,0.1,UPI,Settled,4.0,100
+RCP-20317,2025-11-23,bengaluru,South,POS-07, MORNING ,home goods,POS-HG-402,2,67.87,0.15,Debit Card,Voided,4.9,
+RCP-20937,10/08/2025,Mumbai,West,,Morning,electronics,POS-EL-104,3,239.5,0.0,UPI,settled,4.7,20
+RCP-20576,2025-08-16,Bengaluru,South,POS-02,Afternoon,Home Goods ,POS-HG-402,1,66.1,10,Debit Card,settled,4.6,20
+RCP-20974,07/06/2025,Delhi,North,POS-05,Morning,Electronics,POS-EL-101,8,$410.45,0.1,UPI,Voided,4.6,20
+RCP-20076,, mumbai ,West,POS-04,evening,Apparel,POS-AP-201,10,47.75,0.25,Credit Card,Refunded,5.0,50
+RCP-20600,2025-07-02,Mumbai,West,POS-02,Morning,Personal Care,POS-PC-502,three,60.6,0.15,UPI,Settled,4.7,20
+RCP-20864,2025-06-17, PUNE ,West,POS-05,Afternoon,Electronics,POS-EL-101,1,415.93,-0.1,Cash,Settled,3.8,50
